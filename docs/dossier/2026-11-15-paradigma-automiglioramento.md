@@ -221,6 +221,19 @@ altrimenti i mantra non hanno su che cosa agire — e quattro stadi
 dell'interiorizzazione, il terzo dei quali è riordinare da sé la conoscenza che
 c'è già.
 
+Diciottesimo testo teorico (16 novembre), su un materiale portato da F. — i
+lavori in cui dentro un trasformatore è stato identificato un algoritmo:
+[`2026-11-16-definire-e-isolare-un-circuito.md`](2026-11-16-definire-e-isolare-un-circuito.md)
+— la **scala dell'evidenza** in quattro gradini (risposta, rappresentazione,
+intervento, circuito validato) e il metodo della coppia minima. Due conferme:
+le sette classi di un circuito ricostruito sono le operazioni della teoria, e
+quel circuito **è l'esclusione** postulata nel documento sull'accoppiamento.
+Una correzione: un circuito non è ciò che lavora ma ciò che *lavorerebbe* (le
+teste di riserva). I luoghi derivati; lo stesso algoritmo in molte reti. E la
+**definizione** che mancava alla serie: fedeltà, completezza, minimalità,
+portata, specie. In un sistema articolato la traccia non è il circuito: è la
+materia da cui ricavarlo.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
