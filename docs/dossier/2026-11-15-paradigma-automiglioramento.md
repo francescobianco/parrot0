@@ -144,6 +144,18 @@ di un LLM; con il dubbio dichiarato che le due non siano separabili. Chiude la
 linea del «punto più esposto»: oltre restano domande sulla lingua, non sulla
 teoria.
 
+Dodicesimo testo teorico:
+[`2026-11-15-esatto-e-graduato.md`](2026-11-15-esatto-e-graduato.md) —
+l'obiezione sulla separabilità, scomposta in tre. Le due vie sono distinte, e
+nessuna fa a meno dell'altra; ma il giudizio graduato che serve a *leggere* non
+sta nella casella irraggiungibile: **l'ambiguità propone la propria
+dimensione**, e i casi non ambigui rispondono. Ciò che resta fuori portata è
+ciò che non decide fra letture — che cosa è naturale dire. Profilo corretto:
+buon lettore, ragionatore affidabile, parlante rigido. Lo svantaggio di un
+sistema articolato è nel **parlare**, non nel capire — più severo, per un
+interlocutore. I profili di un sistema articolato e di un LLM risultano
+speculari.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
