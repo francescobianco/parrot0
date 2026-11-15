@@ -132,6 +132,18 @@ contributo marginale mediato sugli ordini, non l'ablazione di una voce) e
 aggiunge la *monotonia della struttura*. Resta una domanda sola, quantitativa:
 quanto sono alti i gradini che la lingua offre.
 
+Undicesimo testo teorico:
+[`2026-11-15-altezza-dei-gradini.md`](2026-11-15-altezza-dei-gradini.md) —
+«altezza» era una grandezza dove ne servono due: quanto un gradino rende ogni
+volta, e a quanti casi si applica. Quattro caselle; un passo discreto ne vede
+bene tre (grammatica; fatti e riferimenti, uno per uno; tendenze lungo le
+dimensioni che il suo reticolo ha) e non la quarta: **ciò che è basso e largo
+lungo dimensioni che nessuno ha proposto** — senso comune, plausibilità, tatto.
+Profilo previsto: comprensione *esatta* forte, *graduata* debole, il contrario
+di un LLM; con il dubbio dichiarato che le due non siano separabili. Chiude la
+linea del «punto più esposto»: oltre restano domande sulla lingua, non sulla
+teoria.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
