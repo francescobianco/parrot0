@@ -183,6 +183,19 @@ Dove si spezza per un sistema articolato: nucleare a un livello richiede il
 generatore del livello sopra, e al livello lento manca — da cui *l'apprendimento
 come lettura di livello superiore*.
 
+Quindicesimo testo teorico:
+[`2026-11-15-apprendimento-come-lettura.md`](2026-11-15-apprendimento-come-lettura.md)
+— leggere, tolto ciò che si legge: elementi, generatore, configurazione
+assestata, residuo. Una **torre a tre piani** con una regola: *l'esito di un
+piano è il generatore del piano sotto*; in cima il nucleo fisso. Al secondo
+piano gli elementi sono **episodi**, la frase è **la conversazione**, le parole
+funzionali sono il **metalinguaggio**, la grammatica è il **contratto della
+lezione**, l'ambiguità è l'**attribuzione del merito**. Trovano posto tre cose
+che il progetto trattava come capacità a sé: la *memoria profonda*
+(l'arricchimento del secondo piano), il *sogno* (il secondo piano che legge
+senza interlocutore, su episodi riproposti e mescolati), la *rilettura*. I tre
+pilastri nominati da F. all'inizio hanno ciascuno un posto.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
