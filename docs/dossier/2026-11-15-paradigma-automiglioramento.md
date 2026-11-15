@@ -208,6 +208,19 @@ costa meno man mano che si sa. Il seme è la prudenza del nucleo. E la
 conclusione: il terzo piano di parrot0 esiste ed è **fuori da parrot0** — è
 `MANTRA.md`. È il contenuto esatto di «interiorizzare il supervisore» (§1.3).
 
+Diciassettesimo testo teorico (16 novembre):
+[`2026-11-16-mantra-come-schemi-di-formazione.md`](2026-11-16-mantra-come-schemi-di-formazione.md)
+— i ventisei mantra letti uno per uno. Hanno **tre destini**: circa metà
+diventano schemi di formazione; quattro sono condotta del primo piano; un terzo
+esiste perché il substrato non ha una proprietà, e in un mezzo che la ha *si
+dissolve*. Un dizionario dalla lingua di chi costruisce a quella del sistema, e
+la traduzione dei principali in condizione, mossa, misura, ciascuno con una
+forma dicibile. Un mantra è *il verdetto dell'economia, anticipato al primo
+caso*. Una precondizione — il sistema deve compiere le proprie formazioni,
+altrimenti i mantra non hanno su che cosa agire — e quattro stadi
+dell'interiorizzazione, il terzo dei quali è riordinare da sé la conoscenza che
+c'è già.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
