@@ -120,6 +120,18 @@ velocità; *crescere abbondante, scegliere per merito, potare tardi*. Il punto
 esposto si riduce a una frase: le due dinamiche scendono la stessa quantità,
 non è detto che scendano nello stesso posto. È una domanda sul paesaggio.
 
+Decimo testo teorico:
+[`2026-11-15-paesaggio.md`](2026-11-15-paesaggio.md) — che cosa rende benigno
+un paesaggio non è la continuità ma come le parti della soluzione
+interagiscono: **i sostituti sono innocui, i complementi sono le trappole**; i
+complementi graduati si salgono alternando, quelli tutto-o-niente fermano
+chiunque. Poiché la lingua è stata imparata per piccoli passi, i suoi
+complementi sono graduati — proprietà della lingua, non del mezzo. Corregge il
+nono in due punti («lo stesso posto» è equivalenza di funzione; il merito è il
+contributo marginale mediato sugli ordini, non l'ablazione di una voce) e
+aggiunge la *monotonia della struttura*. Resta una domanda sola, quantitativa:
+quanto sono alti i gradini che la lingua offre.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
