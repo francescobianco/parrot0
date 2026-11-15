@@ -65,6 +65,17 @@ decisione, con uscita nota (assestare presto e ritirare per dipendenze).
 Quattro condizioni di trasferibilità, e una regione intermedia — coerenza
 sbagliata — che è probabilmente dove vive un sistema nutrito a mano.
 
+Quinto testo teorico:
+[`2026-11-15-chiusura-sotto-astrazione.md`](2026-11-15-chiusura-sotto-astrazione.md)
+— i prodotti dell'accoppiamento sono un **reticolo**, non una partizione
+(correzione al terzo testo); le chiusure sono tre (verticale, orizzontale, di
+secondo ordine) e insieme danno la ricorsione; la condizione sul mezzo è un
+**formato unico**; ciò che decide quali astrazioni tenere è l'**economia**
+(si tiene ciò che accorcia), che è la strozzatura senza la ristrettezza; e la
+chiusura non è un meccanismo in più ma l'accoppiamento applicato fra piani. La
+teoria si riduce a tre cose: un mezzo a formato unico, un movimento, un
+criterio di permanenza.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
