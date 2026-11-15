@@ -45,6 +45,15 @@ sotto quattro condizioni) e la **comprensione grammaticale** trattata come
 primo caso con la teoria dei flussi. Quel testo corregge la teoria in un punto
 (l'attesa va con i luoghi aperti, non dopo) e vi aggiunge un principio (P9).
 
+Terzo testo teorico:
+[`2026-11-15-ancoraggio-accoppiamento-scala.md`](2026-11-15-ancoraggio-accoppiamento-scala.md)
+— l'ancoraggio al significato come secondo autoproblema (che risulta essere lo
+stesso, a risoluzione più fine: una sola partizione per posto); **L6** come
+apprendimento per accoppiamento, in cui nessuno dei due poli è noto; il
+*circuito di accoppiamento* come candidato a circuito di base; perché la sua
+natura di soluzione è visibile solo oltre una soglia di scala; e la risposta
+alla domanda sulla natura dell'algoritmo.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
