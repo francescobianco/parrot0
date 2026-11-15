@@ -196,6 +196,18 @@ che il progetto trattava come capacità a sé: la *memoria profonda*
 senza interlocutore, su episodi riproposti e mescolati), la *rilettura*. I tre
 pilastri nominati da F. all'inizio hanno ciascuno un posto.
 
+Sedicesimo testo teorico:
+[`2026-11-15-schemi-di-formazione.md`](2026-11-15-schemi-di-formazione.md) — il
+terzo piano. Il nucleo dice *come* si forma uno schema; non dice fra che cosa
+generalizzare, lungo che cosa, fin dove, con quanti casi, che cosa fare delle
+eccezioni. Uno **schema di formazione** risponde a queste domande per una
+specie di cose: condizione, mossa, misura. Le mosse sono del nucleo e sono un
+repertorio chiuso; condizione e misura si imparano. Gli schemi di formazione
+sono **il codice in cui gli schemi sono scritti**: è per questo che imparare
+costa meno man mano che si sa. Il seme è la prudenza del nucleo. E la
+conclusione: il terzo piano di parrot0 esiste ed è **fuori da parrot0** — è
+`MANTRA.md`. È il contenuto esatto di «interiorizzare il supervisore» (§1.3).
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
