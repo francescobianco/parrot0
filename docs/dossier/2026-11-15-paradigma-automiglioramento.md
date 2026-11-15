@@ -169,6 +169,20 @@ l'alone del continuo sono lo stesso limite visto dalle due parti. Rilegge la
 scommessa di `PRINCIPLES.md`: giusta per ciò che è netto, e affidata allo
 strumento sbagliato (l'introspezione dà il racconto, non il circuito).
 
+Quattordicesimo testo teorico, sull'ipotesi di F. del *circuito cognitivo
+dinamico adattivo*:
+[`2026-11-15-circuito-dinamico.md`](2026-11-15-circuito-dinamico.md) — i pesi
+non sono un circuito, sono un **generatore di circuiti**; l'inferenza ne
+**istanzia** uno per ogni ingresso, costruendolo mentre lo usa (instradamento e
+porte calcolati dal contenuto). Il modello rudimentale di F. (luoghi, porte,
+operatori) enunciato; tre modi di gestire il mai visto. La scommessa
+sull'autosomiglianza resa precisa: tre livelli per velocità (lento, medio,
+rapido) e *ciò che a un livello è imparare, al livello sopra è inferire*.
+parrot0 ha per disegno gli stessi tre livelli (conoscenza, sessione, turno).
+Dove si spezza per un sistema articolato: nucleare a un livello richiede il
+generatore del livello sopra, e al livello lento manca — da cui *l'apprendimento
+come lettura di livello superiore*.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
