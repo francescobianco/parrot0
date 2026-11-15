@@ -87,6 +87,17 @@ Corregge il quinto: **un LLM ha due formati**, campo e pesi; il formato unico
 pieno — campo e memoria nello stesso formato — è una proprietà che un LLM non
 ha, e l'ultima sezione dice perché potrebbe essere impossibile.
 
+Settimo testo teorico:
+[`2026-11-15-illeggibilita-dei-pesi.md`](2026-11-15-illeggibilita-dei-pesi.md)
+— «illeggibile» copriva quattro cose (presente, presentabile, articolata,
+tracciabile); l'illeggibilità dei pesi non è un libro chiuso ma l'assenza di un
+libro: una disposizione che ammette molte scomposizioni, nessuna canonica. Il
+formato unico pieno del sesto testo è **indebolito**: due forme, *sorgente*
+(schemi) e *derivato* (ciò che è veloce), con una legge — *nessuna
+disposizione orfana*. E dichiara l'ipotesi scomoda dell'intera serie: che la
+non-articolazione sia un vantaggio solo, e che ricostruirlo pezzo per pezzo
+non lo ricostruisca.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
