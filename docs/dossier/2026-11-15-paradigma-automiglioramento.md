@@ -54,6 +54,17 @@ apprendimento per accoppiamento, in cui nessuno dei due poli è noto; il
 natura di soluzione è visibile solo oltre una soglia di scala; e la risposta
 alla domanda sulla natura dell'algoritmo.
 
+Quarto testo teorico:
+[`2026-11-15-soglia-nel-mezzo-discreto.md`](2026-11-15-soglia-nel-mezzo-discreto.md)
+— il punto più esposto del terzo. Conclusione: «discreto» era la parola
+sbagliata. Le cascate locali discrete hanno soglie (dimostrato); ciò che il
+continuo dà e il discreto non ha è il *legame per somiglianza*, che ha un
+corrispondente (la classe, prodotto dello stesso circuito, se il circuito
+ricade sui propri prodotti); la differenza residua è il momento della
+decisione, con uscita nota (assestare presto e ritirare per dipendenze).
+Quattro condizioni di trasferibilità, e una regione intermedia — coerenza
+sbagliata — che è probabilmente dove vive un sistema nutrito a mano.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
