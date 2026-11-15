@@ -76,6 +76,17 @@ chiusura non è un meccanismo in più ma l'accoppiamento applicato fra piani. La
 teoria si riduce a tre cose: un mezzo a formato unico, un movimento, un
 criterio di permanenza.
 
+Sesto testo teorico:
+[`2026-11-15-formato-unico.md`](2026-11-15-formato-unico.md) — il formato è
+definito dal circuito, non dalla sintassi; sette proprietà più una negativa
+(il formato non fissa i posti); la forma minima è lo **schema**, una
+configurazione parzialmente specificata, di cui occorrenza, cornice, classe,
+attributo, licenza, contrasto, regolarità e lezione sono gradi di
+specificazione; due operazioni lo lasciano chiuso (specificare, generalizzare).
+Corregge il quinto: **un LLM ha due formati**, campo e pesi; il formato unico
+pieno — campo e memoria nello stesso formato — è una proprietà che un LLM non
+ha, e l'ultima sezione dice perché potrebbe essere impossibile.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
