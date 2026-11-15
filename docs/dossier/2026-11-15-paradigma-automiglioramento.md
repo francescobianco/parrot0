@@ -37,6 +37,14 @@ vale la teoria**; in particolare la tabella d'ordine in fondo al §0 è superata
 dall'ordine di costruzione del §7.5 della teoria. Da questo punto la sessione
 non ha toccato codice.
 
+Il passo successivo, sempre teorico, è
+[`2026-11-15-autoproblemi-e-grammatica.md`](2026-11-15-autoproblemi-e-grammatica.md):
+la premessa sugli **autoproblemi** (un problema la cui soluzione è la capacità
+di risolverlo; equazione di punto fisso; risolvibile solo per approssimazioni,
+sotto quattro condizioni) e la **comprensione grammaticale** trattata come
+primo caso con la teoria dei flussi. Quel testo corregge la teoria in un punto
+(l'attesa va con i luoghi aperti, non dopo) e vi aggiunge un principio (P9).
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica

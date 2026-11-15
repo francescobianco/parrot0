@@ -503,6 +503,16 @@ cui le proprietà del mezzo si presuppongono.
 | VI | **attesa**: luoghi aperti posti prima del dato | senza attesa non c'è segnale interno |
 | VII | **consolidamento**: il ricorrente scende in profondità | è la costruzione vera; presuppone tutti i precedenti |
 
+> **Correzione (stesso giorno), da
+> [`2026-11-15-autoproblemi-e-grammatica.md`](2026-11-15-autoproblemi-e-grammatica.md)
+> §8.** L'attesa non è lo stadio VI: è una proprietà del luogo aperto, e va
+> **insieme allo stadio III**. Nel caso della grammatica è l'attesa a dare la
+> specie a una parola ignota, cioè a rendere possibile la prima lettura. Lo
+> stesso documento aggiunge un principio, **P9 — residuo informativo** (*ogni
+> flusso che non arriva lascia nel campo la forma di ciò che gli è mancato*), e
+> mostra che P1–P6 sono le condizioni sotto cui un autoproblema è risolvibile
+> per approssimazione.
+
 Gli stadi I–V costruiscono un mezzo in cui i circuiti *possono esistere*. Gli
 stadi VI–VII sono ciò che li fa *nascere*. Un sistema arrivato allo stadio V
 senza VI e VII è un sistema che ragiona bene con i circuiti che qualcuno gli
