@@ -156,6 +156,19 @@ sistema articolato è nel **parlare**, non nel capire — più severo, per un
 interlocutore. I profili di un sistema articolato e di un LLM risultano
 speculari.
 
+Tredicesimo testo teorico, linea nuova (domanda di F. sull'inferenza che negli
+LLM emerge al livello aggregato):
+[`2026-11-15-inferenza-macroscopica.md`](2026-11-15-inferenza-macroscopica.md)
+— eseguire, descrivere e sintetizzare sono tre cose. Per **eseguire** un
+circuito emerso il continuo non serve; **descriverlo** come circuito è una
+teoria efficace, valida dove il livello macroscopico è *chiuso* e non
+nell'alone; per **sintetizzarlo** il continuo dà la **nucleazione** — una
+struttura che comincia a esistere senza che nessuno l'abbia proposta. Tutta la
+dinamica dei testi precedenti è invece di *proposta*. Il limite del discreto e
+l'alone del continuo sono lo stesso limite visto dalle due parti. Rilegge la
+scommessa di `PRINCIPLES.md`: giusta per ciò che è netto, e affidata allo
+strumento sbagliato (l'introspezione dà il racconto, non il circuito).
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
