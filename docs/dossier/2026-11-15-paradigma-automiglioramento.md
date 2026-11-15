@@ -110,6 +110,16 @@ documenti sulla forma del punto fisso, quasi niente sull'iterazione — e una
 biforcazione: trovare una dinamica discreta, oppure usare la forma per rendere
 articolata una competenza nata altrove.
 
+Nono testo teorico:
+[`2026-11-15-dinamica-discreta.md`](2026-11-15-dinamica-discreta.md) — la
+prima strada. Una sola quantità che ogni passo fa calare (la **lunghezza**: è
+la stessa che un LLM riduce); il merito per **ablazione**, che è la derivata di
+un sistema fatto di voci e attraversa i piani da sé; due sorgenti di mosse, la
+ricorrenza e l'**arresto** («il residuo è il gradiente»); tre cicli a tre
+velocità; *crescere abbondante, scegliere per merito, potare tardi*. Il punto
+esposto si riduce a una frase: le due dinamiche scendono la stessa quantità,
+non è detto che scendano nello stesso posto. È una domanda sul paesaggio.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
