@@ -17,6 +17,28 @@
 
 ---
 
+## 0-bis. Seconda correzione di F.: il lavoro è la teoria, non il codice
+
+*(dopo aver letto il §0)* F.: *«nessuna misura ci può accorciare la distanza dal
+nostro obiettivo; la misura è una falsa speranza oltre che inutile; il problema
+è concettuale: manca una teoria generale della costruzione della cognizione e
+del ragionamento attraverso flussi … il tuo difetto è pensare a un problema di
+coding in cui attraverso segnali di rinforzo costruire le parti mancanti»*.
+
+Ha ragione su due punti che il §0 non aveva visto. Il §0 propone ancora, al
+passo 5 e al punto F, **una misura** come arbitro; e l'intero §1 descrive un
+*ciclo* senza dire di che cosa sia fatto il mezzo in cui quel ciclo dovrebbe
+girare. La teoria è in
+[`2026-11-15-teoria-dei-flussi.md`](2026-11-15-teoria-dei-flussi.md); contiene
+anche l'argomento per cui una misura sul comportamento non può guidare la
+costruzione (§1.1 di quel testo: ogni segnale sul comportamento è soddisfatto a
+costo minimo da una scorciatoia). **Dove questo dossier e la teoria divergono,
+vale la teoria**; in particolare la tabella d'ordine in fondo al §0 è superata
+dall'ordine di costruzione del §7.5 della teoria. Da questo punto la sessione
+non ha toccato codice.
+
+---
+
 ## 0. Conclusioni di alto livello, e un'autocritica
 
 *(scritto dopo la domanda di F. a metà sessione: «ti vedo lavorare nel
