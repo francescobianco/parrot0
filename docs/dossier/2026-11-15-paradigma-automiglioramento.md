@@ -1,0 +1,517 @@
+# Dossier — il paradigma di automiglioramento (sessione del 15 novembre 2026)
+
+> **Che cos'è questo file.** Il resoconto vivo di una sessione di lavoro, tenuto
+> aggiornato mentre procede. Richiesta di F.: studiare il progetto e fare gli
+> upgrade che rendono parrot0 un interlocutore paragonabile a un LLM, lavorando
+> in profondità; poi, a sessione avviata: *«non siamo al livello di problema
+> meccanicistico ma al livello di design della cognizione automatica … se parti
+> da un'analisi delle abilità attuali rischi di ricondurre il progetto a un
+> compendio mai colmabile di limiti non superati; la questione è inquadrare il
+> progetto in un paradigma di automiglioramento usando memoria profonda, abilità
+> essenziali costruttiviste e pattern comportamentali dinamici e addestrabili»*.
+>
+> **Stato dell'albero di partenza:** `gen510-riparazioni@212fd900`.
+> **Ordine di lettura:** §0 le conclusioni e l'autocritica · §1
+> l'interpretazione · §2 che cosa ne discende · §3 il lavoro fatto, con le
+> misure · §4 ciò che resta · §5 metodo e fonti.
+
+---
+
+## 0. Conclusioni di alto livello, e un'autocritica
+
+*(scritto dopo la domanda di F. a metà sessione: «ti vedo lavorare nel
+particolare cercando di sbloccare abilità del primo livello: siamo certi di
+stare facendo la cosa giusta?»)*
+
+**No, non del tutto — e la deriva va detta.** Avevo scritto il paradigma (§1) e
+poi ho scelto come primo circuito il primo esempio fallito del piano sintetico
+(«and of Italy?»). È esattamente il movimento da cui F. aveva messo in guardia:
+partire da un'abilità mancante. Il circuito è servito da **sonda**, ma al terzo
+passo stavo scrivendo quaranta righe di predicati `resume_guess_*` per far
+*proporre* a parrot0 la lettura di **un** fenomeno: un'autocorrezione cablata
+sull'istanza, cioè il contrario di ciò che il §1 afferma. L'ho tolta (§3.5).
+
+**Che cosa regge, di ciò che è stato fatto, al livello giusto:**
+
+1. *Un reperto strutturale, non un'abilità* (§3.1). Nella KB viva la memoria
+   della sessione era **spenta**: costruita a gen506h, provata dove l'orologio
+   parte da zero, morta dove parrot0 vive. Nessuna suite lo vedeva.
+2. *Uno strato, non un'abilità* (§3.4). La porta dopo il dispatch
+   (`turn_continuation/2`) è la stazione «riporre lo stesso bisogno» del ciclo:
+   tre piani la chiedevano con tre nomi.
+3. *La ripresa* (§3.2) **è** un'abilità di primo livello. Vale come prova che
+   una capacità nuova si compone da abilità costruttive esistenti senza C, e
+   come ciò che ha fatto trovare (1). Non di più.
+
+**Le conclusioni, in ordine di importanza:**
+
+**A. Il progetto non manca di capacità: manca di chiusura.** Il corpus ha già
+quasi ogni stazione del ciclo di automiglioramento; ciò che manca è che il
+ciclo lo percorra parrot0 e non chi lo addestra (§1.3).
+
+**B. Il difetto dominante è «costruito, verificato altrove, spento dal vivo».**
+In una sola sessione, seguendo un solo turno, ne sono usciti tre casi: la
+memoria di sessione (un orologio), la diagnosi dell'arresto che parla a
+`/debug` e non all'interlocutore, un `if` nel C che vieta ogni seguito dopo un
+muro. Il corpus li chiama «organi spenti» e ne elenca decine *per ammissione
+dei piani stessi*. Finché questo è vero, **aggiungere abilità ha rendimento
+basso**: si aggiungono organi a un corpo in cui gli organi non sono collegati.
+
+**C. Ne segue che il lavoro giusto non è una lista di abilità, è un censimento
+di vitalità.** Per ogni stazione del ciclo: *è viva nella KB viva?* Chi la
+produce, chi la consuma, si accende in una chat reale? È un lavoro di
+rilevatori (specie + rilevatore, `fenomenologia-dei-difetti`), non di circuiti,
+ed è misurabile dall'interno — che è ciò che lo rende un passo verso
+l'autonomia e non un'altra campagna.
+
+**D. Il meccanismo generale dell'autocorrezione non è ancora scritto, e non va
+scritto per fenomeno.** La forma generale è: *una forma di turno che fallisce
+per un solo pezzo, in una classe insegnabile, è una proposta di lezione*
+(`lesson_near_miss/2` è il seme che esiste). Vale per ogni forma della KB, e
+ognuna delle 1466 `turn_form` ne diventa sorgente. Scriverlo per le riprese
+sarebbe stato il mantra #22 al contrario: un caso senza il circuito.
+
+**E. La latenza è un vincolo del paradigma, non un dettaglio.** Il ciclo si
+paga in letture annidate (riporre = rileggere). Con un turno base a ~0,7–1 s e
+un boot a 18 s (§3.3), ogni stazione interiorizzata costa un secondo
+all'interlocutore. Il paradigma scala solo se il turno base scende: quel
+lavoro (`np_closer`, `answer_frame`, tre viste al boot) è una precondizione,
+non manutenzione.
+
+**F. Che cosa non so.** Se il grado di autonomia (§1.5) salga davvero quando si
+riaccendono le stazioni: è una tesi, non una misura. Si falsifica con una sola
+prova: una conversazione reale condotta da un modello locale (`llm-challenge`),
+contando per ogni arresto quante stazioni compie parrot0 da solo, prima e dopo.
+Se riaccendere stazioni non muove quel numero, questa interpretazione è
+sbagliata e va corretta, non difesa.
+
+**La proposta d'ordine che ne esce** (sostituisce l'elenco per abilità):
+
+| passo | che cos'è | perché prima |
+|---|---|---|
+| 1 | censimento di vitalità delle stazioni del ciclo nella KB viva | dice dove il corpo è scollegato; rende onesto tutto il resto |
+| 2 | il turno base sotto i 300 ms, il boot sotto 1 s | senza, ogni stazione costa un secondo |
+| 3 | l'arresto parla all'interlocutore (la diagnosi di `/debug turn` come mossa) | è già calcolata: va solo girata |
+| 4 | la proposta di lezione dal quasi-riuscito, **generale sulle forme** | è l'autocorrezione, una volta sola |
+| 5 | la misura del grado su conversazioni reali | falsifica o conferma A–D |
+
+---
+
+## 1. L'interpretazione
+
+### 1.1 Da dove viene
+
+Sono stati letti per intero i 94 documenti di `docs/plans/` (4,2 MB, tredici
+filoni), `MANTRA.md`, `PRINCIPLES.md`, `docs/autocorrezione.md`. Tredici
+rapporti di studio, uno per filone, hanno estratto framework, leggi, correzioni
+di F. e meccanismi — non i limiti. Ciò che segue è la riduzione di quei rapporti
+a **una** lettura; ogni affermazione porta la fonte nel §5.
+
+Il reperto che decide la lettura è questo: **tredici filoni scritti in mesi
+diversi, con nomi diversi, arrivano alle stesse sei frasi.**
+
+| la frase | dove ricompare (nomi diversi dello stesso oggetto) |
+|---|---|
+| **La lacuna è un arresto dell'inferenza, non un'assenza nella KB** | `information_need/4` (autocrescita), ruolo `missing` di un frame (multi-hop), `Gap` del kernel tipizzato (coding-agent), `turn_gap_kind → turn_gap_remedy` (llm-challenge), residuo della lettura (frontier D14), «forma ≠ risposta» (universal-comprehension) — **sette tassonomie, mai unificate** |
+| **Prima della capacità, l'oggetto condiviso** | D33/D35/D37, il cassetto senza maniglia, «una IR, N consumatori», la porta del «chi», «la lettura del turno che nessuno fa», mantra #23 |
+| **Leggere non è credere; lo stato è una vista** | fase pura di lettura, letture versionate, tabellone delle questioni, ritenzione per ragioni, `issue_state` |
+| **Si aggiunge uno strato, non si cancella e non si isola** | dimenticare è uno strato, mondi come contesti, mantra #25, sostegni (`read_support`), provenienze |
+| **La condotta è conoscenza: nominabile, insegnabile, ritirabile** | mantra #16/#17/#21, `faculty_yield`, `move_policy`, la mossa come conseguenza inferita, carattere come contenuto di due mondi |
+| **La crescita si misura sullo strumento, non sulla risposta** | catena di insegnabilità e «vitalità», radice/circolo/riga a mano, «una risposta in più o uno strumento in più?», M moltiplica e W somma |
+
+Sei frasi dette tredici volte non sono un backlog: sono **un solo ciclo visto
+da sei lati**.
+
+### 1.2 Il ciclo unico
+
+Ogni atto cognitivo di parrot0 — leggere un turno, rispondere, ricevere una
+lezione, leggere una pagina, correggersi — è lo stesso movimento:
+
+```
+   attesa ──► assimilazione ──► esito = prova  ⊕  residuo tipato
+     ▲         (leggere con                         │
+     │          ciò che si ha)                      ▼
+ consolidamento ◄── riequilibrio ◄── accomodamento ◄── mossa
+ (strato, sostegno,   (si ripone lo    (candidato in     (inferita dallo stato:
+  promozione o         STESSO bisogno;  uno strato,       rispondere, qualificare,
+  ritiro)              transfer,        con sostegno)     chiedere, leggere, rimandare)
+                       contrasto)
+```
+
+È il ciclo costruttivista nella sua forma operazionale, senza nessun richiamo a
+vita o coscienza: **assimilare** è leggere l'ingresso con gli schemi che si
+possiedono; il **residuo** — ciò che la lettura non spiega — è lo squilibrio;
+**accomodare** è modificare lo schema (una forma, una distinzione, un ponte, una
+condotta); **riequilibrare** è riporre lo stesso bisogno e vedere che ora si
+chiude. Il turno è l'oracolo di se stesso (`autocorrezione.md` §13: la verifica
+è il ripasso del turno).
+
+I livelli della scala già scritta (L0–L5 × A0–A3, `train-the-learning-process`)
+non sono abilità diverse: sono **lo stesso ciclo applicato a oggetti diversi** —
+un fatto (L0), una classe (L1), un'occorrenza (L2), l'uso ordinario (L3), una
+condotta (L4), una struttura o un mondo (L5), e infine il modo stesso di
+imparare (A3). «Comprensione, metacomprensione e autocrescita sono lo stesso
+ciclo» è scritto in `apprendimento-assistito.md:598-615`; qui diventa il
+principio d'ordine.
+
+### 1.3 Che cosa manca all'autonomia: il ciclo c'è, ma lo chiude qualcun altro
+
+Il rapporto sul processo di apprendimento contiene la frase più importante di
+tutto lo studio, detta quasi di passaggio: *il ciclo completo R1–R8 è eseguito
+dall'agente esterno, non da parrot0*. Chi diagnostica la specie del difetto,
+sceglie il rimedio, formula la lezione, ripone il turno, fa l'ablazione, salva —
+è il supervisore (F., o l'agente che lavora nel repository).
+
+parrot0 **possiede già quasi ogni stazione** del ciclo:
+
+| stazione | esiste | a chi è rivolta oggi |
+|---|---|---|
+| specie della lacuna | `turn_gap_kind/2`, `gap-kinds.p0` | a `/debug turn` |
+| rimedio per specie | `turn_gap_remedy/2`, `arrests.p0` | a `/debug turn` |
+| «semi che puoi piantare» | `debug.p0` | al supervisore, in italiano |
+| prova a secco di una lettura | `p0_try_reading` | al lettore delle lezioni |
+| rilettura | `reread(…)`, radice dal gen511 | alle forme insegnate |
+| domanda in coda, sì/no, ritiro | `bridges.p0` | **all'interlocutore** — l'unico ciclo chiuso da parrot0 |
+| questione aperta che sopravvive | `issues.p0` | al dispatch |
+
+La diagnosi è calcolata e **parla al supervisore**; all'interlocutore arriva
+«I don't understand that yet.». La distanza da un interlocutore autonomo non è
+(solo) capacità mancante: è **la direzione in cui il ciclo è cablato**.
+
+Da qui l'interpretazione, in una riga:
+
+> **Autonomia cognitiva = interiorizzazione del supervisore.** Ogni passo che
+> oggi compie chi addestra parrot0 deve diventare una mossa che parrot0 inferisce
+> dal proprio stato, scritta in KB, insegnabile e ritirabile come ogni altra
+> condotta. La KB viva non si costruisce aggiungendo conoscenza: si costruisce
+> **chiudendo cicli** — e ogni struttura che entra deve dichiarare la sua
+> stazione nel ciclo.
+
+È la forma «sociale» del costruttivismo: ciò che prima accade *fra* maestro e
+discente accade poi *dentro* il discente. È anche esattamente ciò che
+`autocorrezione.md` §13 chiama «l'autocorrezione fatta in due», portato alla
+sua conseguenza.
+
+### 1.4 I tre pilastri, come li legge questo ciclo
+
+**Memoria profonda — è ciò che rende il ciclo ripetibile.** Non un archivio:
+ogni cosa ricordata conserva *contenuto, atto, contesto e derivazione*
+(`lettura-della-prosa`, M1–M3), ha un indirizzo, e resta finché una **ragione**
+la cita (`retention_reason/1`). Tre scale dello stesso patrimonio: la sessione
+(«la sessione è il prompt», `discourse.p0` §6), la conoscenza conservata con i
+suoi sostegni, la fonte esterna rileggibile. Il ciclo ne ha bisogno in due
+punti: per *riporre lo stesso bisogno* (serve che la domanda sia rimasta un
+oggetto) e per *ritirare un sostegno invece di una conclusione*.
+
+**Abilità essenziali costruttiviste — sono poche, e sono quelle che il ciclo
+usa su se stesso.** Dai rapporti, l'insieme minimo convergente:
+
+1. *leggere in una rappresentazione comune dichiarando copertura e residuo*;
+2. *chiamare e ispezionare* la conoscenza come dato (`apply/2`, `kb_clause/4`);
+3. *ridire e rileggere* (`reread`: il rientro nella stessa pipeline — è ciò
+   che `thinking.md` chiama pensiero);
+4. *depositare ciò che si è visto* (i sensori riflessivi: `paradox_event`,
+   `turn_outcome`, `inference_incomplete`);
+5. *scrivere in uno strato con un sostegno* e ritirarlo;
+6. *tenere aperta una questione* e riconoscere la mossa che la chiude.
+
+Tutto il resto si **costruisce** da queste: una forma di turno è (1)+(3); una
+lezione è (1)+(5); l'autocorrezione è (4)+(3)+(5); la ripresa di una domanda è
+(6)+(3). Il test costruttivista di una capacità nuova: *di quali di queste sei è
+fatta?* Se la risposta è «di nessuna, è un lettore nuovo», è un'esplorazione con
+scadenza (mantra #24).
+
+**Pattern comportamentali dinamici e addestrabili — sono le mosse del ciclo,
+scelte dallo stato.** Una condotta non è un piano con un ingresso: è la
+conseguenza di stato + obiettivo + ipotesi aperte (`train-the-smart-agent`).
+Addestrabile significa tre cose insieme: ha un nome pronunciabile, una lezione
+la cambia dal turno dopo, la ritrattazione la riporta indietro.
+
+### 1.5 La misura che ne discende
+
+Se l'autonomia è interiorizzazione del ciclo, la misura non è il wall-rate né
+il punteggio di un giudice: è **quante stazioni del ciclo compie parrot0 da
+solo su un arresto reale**.
+
+| grado | che cosa fa parrot0, sull'arresto di un turno |
+|---|---|
+| 0 | muro generico |
+| 1 | nomina la specie giusta dell'arresto |
+| 2 | consegna il rimedio: la domanda, o la frase che lo insegnerebbe |
+| 3 | alla risposta dell'interlocutore, installa e **ripone da solo** il turno |
+| 4 | trasferisce: il gemello mai visto ora passa |
+| 5 | ritira quando la lezione viene smentita, e sa dire perché non lo sa più |
+| 6 | trova il rimedio senza interlocutore (legge, inferisce) e lo tiene in quarantena |
+
+È la «scala di giudizio» di `train-the-smart-agent` applicata non alla scena ma
+al ciclo. Non sostituisce le misure esistenti: dice **quale colonna guardare**.
+
+---
+
+## 2. Che cosa ne discende per il lavoro
+
+1. **Non si aggiunge una capacità senza la sua stazione.** Per ogni struttura
+   nuova: chi la produce, chi la consuma, con quale frase si insegna, come si
+   ritira, quale arresto la segnala quando manca. Una struttura con una di
+   queste caselle vuota è un *organo spento* (`universal-code-comprehension`).
+2. **Prima di costruire, si cerca l'organo spento.** Lo studio ne ha contati
+   decine: predicati progettati senza consumatore, e — peggio — consumatori
+   scritti e scollegati. Il §3.1 è il primo caso trovato in questa sessione, ed
+   è istruttivo perché era invisibile a tutta la suite.
+3. **L'ordine è quello del ciclo, non quello delle capacità.** Prima la
+   memoria che rende riponibile un bisogno (§3.1, §3.2), poi l'arresto che
+   parla all'interlocutore (§4.1), poi il ripasso automatico (§4.2), poi la
+   quarantena e il ritiro. La generazione aperta resta per ultima, come nel
+   piano sintetico: comporre bene prima di aver letto produce errori convincenti.
+4. **Ogni circuito si chiude in KB, e il C perde o resta fermo.** Il C riceve
+   solo correzioni di meccanica (un orologio, uno scope).
+
+---
+
+## 3. Il lavoro fatto
+
+### 3.1 Un organo spento: la memoria della sessione non esisteva nella KB viva
+
+**Sintomo di partenza.** «what is the capital of France?» → «Paris.» →
+«and of Italy?» → «I don't understand that yet.» (il primo esempio del piano
+sintetico, riprodotto a `212fd900`).
+
+**Che cosa si è trovato seguendo `/debug` e non il sintomo.** `discourse.p0` §6
+(«la sessione è il prompt», gen506h) archivia ogni turno finito sotto lo scope
+`turn_N` perché una regola possa quantificare su due turni. Nella KB viva non
+funzionava **niente** di quello strato, per tre difetti di meccanica:
+
+| difetto | effetto | cura |
+|---|---|---|
+| lo scope prendeva il nome da `b->turns`, la KB legge `turn_counter` = `turns + turn_base` (l'orologio portato da `clock_top/1`, ~150 nella KB viva) | `previous_turn` → `turn_151`, l'archivio scriveva `turn_1`; la recenza vedeva ogni turno vecchio di 150 e lo faceva scadere subito | lo scope usa lo stesso numero che la KB legge |
+| `turn_outcome`, `turn_topic`, `turn_module`, `turn_register` erano archiviati e poi ritirati per intero (`kb_retract_pred`) | «il turno prima era una domanda risolta?» non aveva dove leggersi | si azzera ciò che non è un turno archiviato (`turn_fact_reset`) |
+| un turno annidato (`reread`, una clausola ridetta) faceva avanzare l'orologio e archiviava il turno esterno **a metà** | dopo una rilettura `previous_turn` puntava a un mezzo turno con l'input del turno prima | orologio e archivio sono del turno detto dall'interlocutore (`respond_depth <= 1`) |
+
+È la forma ricorrente D33/D35/D37 — *due percorsi che devono accordarsi e non
+condividono l'oggetto su cui accordarsi* — e l'oggetto qui era **un numero**.
+Era verde dove l'orologio parte da zero (i banchi), spento dove parrot0 vive.
+Bilancio C: +36 righe circa in `src/brain/99-registry.c`, tutte meccanica di
+scope; nessuna parola, nessuna condotta.
+
+**Misura (sonda via test-engine, KB viva).** Prima: `turn_input`,
+`turn_reply`, `turn_outcome`, `turn_module` solo su `current_turn`. Dopo:
+presenti anche sotto lo scope del turno precedente, e `previous_turn` punta a
+quello scope.
+
+### 3.2 La ripresa: una domanda risolta resta un oggetto (KB pura)
+
+**Il principio.** Un frammento («and of Italy?») porta un referente e nessun
+predicato; il predicato sta nella domanda del turno prima. Non serve un lettore
+nuovo: si **ridice** quella domanda col referente nuovo e la si **rilegge** come
+turno intero. Abilità costruttive usate: (6) la questione che resta + (3) il
+rientro. Risponde chiunque avrebbe risposto alla domanda piena, o un muro onesto.
+
+**Dove.** `kb/core/discourse.p0` §9 — una forma di turno (`question_resumed`),
+due atti già esistenti (`op(match, …)` poi `reread({result})`), una vista
+(`resumed_question/2`). **Zero righe di C.**
+
+**Che cosa è insegnabile parlando:** quali parole aprono una ripresa
+(`elliptic_opener_cue/1`), quali esiti lasciano una domanda riprendibile
+(`resumable_outcome/1`), quali parole del frammento non sono il referente
+(`stopword/1`).
+
+**Tre correzioni fatte strada facendo, ognuna un caso della regola «prima
+l'oggetto condiviso»:**
+
+1. *Una ripresa non si poteva riprendere* («and of Italy?» → «what about
+   germany?»): il turno prima era un frammento. Ora la ripresa annota la domanda
+   intera che ha ridetto (`turn_question_at/2`) e `turn_asked/2` la restituisce.
+2. *Il vecchio referente non si trovava.* La prima versione lo cercava nella
+   storia del discorso (`entity_mentioned/2`), che raccoglie i candidati **per
+   maiuscola**: «Paris» in «where is Paris?» non c'era, «germany» minuscolo
+   nemmeno. Ora si legge dalla **IR del turno di prima** conservata sotto il suo
+   scope: l'ultimo nodo token della domanda (`resume_old/2`). Lettore e ripresa
+   si accordano sul nodo, non su una lista parallela.
+3. *La forma tardiva non arrivava.* «what about germany?» era preso dalle
+   facoltà di contenuto prima delle forme tardive; la forma è precoce e resta
+   onesta perché rivendica solo se la rilettura tiene.
+
+**Misura in chat (KB viva, 15 novembre):**
+
+| scambio | prima (`212fd900`) | dopo |
+|---|---|---|
+| capital of France? → «and of Italy?» | muro | **Rome.** |
+| … → «what about germany?» → «and japan?» (riprese di riprese) | muro | **Berlin.** · **Tokyo.** |
+| who wrote Hamlet? → «and Macbeth?» | muro | **William shakespeare.** |
+| where is Paris? → «and Rome?» → «and tokyo?» | muro | **Italy and lazio.** · **Japan.** |
+| how many legs does a spider have? → «and a dog?» | — | **A dog has 4 legs.** |
+| is a whale warm-blooded? → «and a snake?» (percorso preesistente) | ok | ok, invariato |
+| «and then what happened?», «and you?» | — | non rubati |
+| «and what is the capital of Spain?» (domanda piena con «and») | Madrid. | Madrid. |
+
+**La prova causale (insegna → usa → trasferisci → ritira), detta in chat:**
+
+```
+> what of Italy?                                   I don't understand that yet.
+> "what of" is a follow up opener                  Learned: "what of" is a follow up opener.
+> what is the capital of France?                   Paris.
+> what of Italy?                                   Rome.
+> what of japan?                                   Tokyo.          ← mai visto
+> forget that "what of" is a follow up opener      I no longer treat «"what of"» as a follow up opener.
+> what is the capital of France?                   Paris.
+> what of Italy?                                   I don't understand that yet.
+```
+
+La maniglia pronunciabile è `class_surface(elliptic_opener_cue, follow up
+opener)`; il cricchetto è `tests/p0t/conversation/question_resumed.p0t`
+(quattro test, con la crescita a runtime e il suo ritiro).
+
+**Non regressione, puntuale.** I tre banchi che già esercitavano riprese
+ellittiche per altre vie passano invariati: `mix_place_containment` 7,
+`mix_property_inheritance` 11, `mix_household_safety` 9.
+
+**Limiti dichiarati (aperti, non finti):** referente di più parole; domanda di
+prima con due referenti (va *chiesto* quale, non indovinato); ripresa della
+relazione («and the population?»); ripresa a distanza di più turni; il
+frammento nudo («Italy?»), che ha già il suo arresto tipato
+(`frame_residue(_, missing_relation)`, `arrests.p0`) ed è il punto in cui
+ripresa e autocorrezione si toccano. Vedi §4.
+
+### 3.2-bis La ripresa a distanza: l'ultima domanda risolta, non il turno prima
+
+Fra la domanda e la sua ripresa può stare altro (un grazie, una lezione, un
+turno non capito). La sorgente è l'ultima **domanda** che ha avuto risposta: la
+annota un contabile dopo la risposta (`question_settled_at/1`), l'unico momento
+in cui forza del turno ed esito sono entrambi noti; il suo turno resta in
+memoria *per questa ragione* (`retention_reason(resumable_question)`: una
+ragione di ritenzione è una riga, `discourse.p0` §6bis). KB pura.
+
+```
+> what is the capital of France?   Paris.
+> thanks                           You're welcome!
+> what of Spain?                   Madrid.
+```
+
+### 3.4 Il seguito del turno: parrot0 ripone da solo ciò su cui si era fermato
+
+**È il primo passo del supervisore portato dentro** (§1.3, grado 3 della scala
+§1.5). Fino a oggi: un turno si arresta, chi addestra dice la lezione, e poi
+*chi addestra* ripone la domanda per vedere se ora si legge. Adesso:
+
+```
+> what is the capital of France?        Paris.
+> what of Italy?                        I don't understand that yet.
+> "what of" is a follow up opener       Learned: "what of" is a follow up opener.
+                                        So, back to what you asked: Rome.
+```
+
+**Come è fatto.** *Una porta in C, la condotta in KB.* Dopo la risposta, al
+livello esterno, `turn_done` chiede alla KB `turn_continuation(current_turn,
+Frase)`; se c'è una frase se la ridice come turno annidato e ne tiene l'esito
+**solo se regge** (lo stesso criterio di `reread`); la composizione passa da
+`response_template(turn_continued, …)`. Tutto ciò che decide sta in
+`discourse.p0` §10:
+
+| che cosa | dove | si cambia parlando? |
+|---|---|---|
+| quali esiti sono un arresto | `unsatisfying_outcome/2` (già in `meta.p0`) | sì, è una classe di fatti |
+| che cosa conta come «ha insegnato» | `turn_taught/1` — il turno ha scritto conoscenza nuova (`kb_turn_act/4`) | regola KB |
+| come si dice il seguito | `response_template(turn_continued, …)`, en/it | sì (`a reply for`) |
+
+**Perché la porta è una sola e generale.** `initiative.md` conta nove siti che
+reimplementano l'iniziativa perché *manca lo strato dopo il dispatch*;
+`continue-as-resumption.md` chiede la mossa che riprende l'incompiuto;
+`thinking.md` chiama pensiero il rientro nella stessa pipeline. Sono tre nomi
+dello stesso posto: «dopo aver risposto, c'è altro da fare in questo turno?».
+`turn_continuation/2` è quel posto; oggi ha una clausola (riporre dopo una
+lezione), domani onorare un'offerta o proseguire un'impresa sono righe.
+
+**Bilancio C.** +40 righe in `turn_done` (`src/brain/99-registry.c`): una
+domanda alla KB, un turno annidato, un template. Nessuna parola, nessuna
+condizione di condotta.
+
+**Limiti dichiarati.** Il seguito ripone solo il turno immediatamente
+precedente; non distingue ancora una lezione pertinente da una che non c'entra
+(ripone comunque, e tace se non regge: costa un turno annidato); la risposta
+composta deve stare in un termine (512 byte) o resta solo la prima parte.
+
+### 3.3 Reperto di misura: il boot costa 18–21 s, a HEAD
+
+Non è un effetto di questa sessione (misurato su una copia pulita di
+`212fd900`: 17,5 s), ed è il motivo per cui `make test-engine` fallisce
+(«no socket after 15s») e `make soft-test` non parte. `PARROT0_BOOT_TRACE=1`
+dice dove va il tempo, tutto nel congelamento delle viste:
+
+| sito | costo | nota |
+|---|---|---|
+| `view_pair` | 10,6 s, 323 chiamate | l'enumerazione a coppie delle viste binarie |
+| `finite_reading_verb_form` | 5,3 s, ricostruita ≥ 5 volte | si sporca a ogni vista da cui dipende: ordine di congelamento |
+| `self_trait_key` | 5,2 s, **incompleta** | esaurisce il budget di 500 000 passi: la vista non si congela mai (L5, imprint) |
+
+Non curato in questa sessione (nota in memoria del 2 ottobre: F. aveva chiesto
+di non inseguire la lentezza del boot attribuendola al risparmio energetico).
+Lo si registra perché due dei tre siti non dipendono dalla macchina: una vista
+che finisce il budget e una vista ricostruita cinque volte sono difetti con un
+nome. Finché resta, la verifica si fa a motore già avviato.
+
+---
+
+### 3.5 Un circuito tolto: «intendevi questo?» scritto per un fenomeno solo
+
+Provato e **rimosso** nella stessa sessione. Davanti a un apri-ripresa
+sconosciuto («what of Italy?») parrot0 formulava l'ipotesi e la chiedeva
+(«Did you mean: what is the capital of italy?»); il «yes» avrebbe installato
+l'apri-ripresa. La domanda usciva giusta. Tolto per tre ragioni: (1) era
+un'autocorrezione cablata su un fenomeno — quaranta righe `resume_guess_*` —
+mentre la forma generale è una sola per tutte le forme (§0, D); (2) il «yes»
+veniva preso dallo strato dell'iniziativa: per tenerlo serviva una questione
+sul tabellone, cioè altra macchina per un caso; (3) aveva rivelato che il mio
+primo criterio di «ha insegnato» era falso (ogni annotazione di servizio
+contava come lezione, e dopo un muro *qualunque* turno riponeva la domanda) —
+quello è corretto e resta (`turn_taught/1` esclude `turn_scratch/1`).
+
+Resta come reperto utile: **un `if` nel C** (`last_module != "fallback"`,
+`turn_done`) vieta a `turn_reply_follows/2` di aggiungere qualunque cosa dopo
+un muro. È una condotta compilata (mantra #17) ed è il motivo per cui nessuna
+regola KB può oggi far dire a un muro «intendevi…?». Non l'ho toccato: va
+spostato in KB insieme al meccanismo generale, non prima.
+
+---
+
+## 4. Ciò che resta
+
+L'ordine è quello del §0 (tabella in fondo). Qui solo i residui *di questa
+sessione*, perché non si perdano:
+
+- **Tempo.** La ripresa sulle capitali costa ~1,08 s contro il tetto di 1 s
+  del banco (7 righe rosse di solo tempo in `question_resumed.p0t`, 14 asserti
+  di contenuto verdi). Il profilo dice che è il turno base letto due volte
+  (`np_closer` 364 ms, `answer_frame` 361 ms a profilo acceso), non il
+  circuito. Non ho alzato il tetto.
+- **Banchi con numeri di turno assoluti.** `retention.p0t` e
+  `dialogue_board.p0t` scrivono `turn_2`, `bookmark(nota, 1)`: valevano quando
+  l'orologio partiva da zero. Erano già rossi a `212fd900` (retention 16/10)
+  per il difetto del §3.1; con la cura l'archivio è coerente con l'orologio
+  (~150 nella KB viva) e i numeri assoluti del banco no (13/13). È debito del
+  banco, da riscrivere relativo a `turn_counter`; annotato in `TEST_TODO.md`.
+- **Limiti della ripresa**, elencati al §3.2. Non li inseguo: sono casi.
+- **La suite intera non è stata lanciata** (politica di F.); `make soft-test`
+  non parte per il boot (§3.3).
+
+---
+
+## 5. Metodo e fonti
+
+**Come si è lavorato.** Lettura integrale del corpus per filoni (13 rapporti);
+poi un solo circuito, scelto perché è la stazione «riporre lo stesso bisogno»
+del ciclo; diagnosi con `/debug trace`, `/debug turn` e sonde `!mcp kb.match`
+nel test-engine prima di ogni modifica; cura in KB; verifica in chat sulla KB
+viva. La suite intera non è stata lanciata (politica dei test di F.).
+
+**Fonti delle frasi del §1** (file in `docs/plans/` salvo diversa indicazione):
+arresto e autocorrezione preliminare — `docs/autocorrezione.md` §0, §13,
+`autocrescita.md` §0a; oggetto condiviso — `frontier-kb-natural-dialogue.md`
+(D33–D37), `apprendimento-assistito.md:690-770`; leggere ≠ credere, residuo —
+`frontier-kb-natural-dialogue.md:3875-4010`; strato — `l3-upgrade.md:2069-2104`,
+`one-kb.md`; condotta — `MANTRA.md` #16–#21, `train-the-smart-agent.md:44-51`;
+strumento vs risposta — `quadro-preliminare-kb-viva.md:800-801`,
+`radici-insegnabilita.md`; ciclo eseguito dall'agente esterno —
+`train-the-learning-process.md` (R1–R8); stesso ciclo a più livelli —
+`apprendimento-assistito.md:598-615`; scala L×A —
+`train-the-learning-process.md:2508-2532`; tre modalità di memoria —
+`integrazione-cognitiva-operativa.md:217-246`.

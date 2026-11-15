@@ -1,5 +1,21 @@
 # TEST_TODO — le decisioni aperte della migrazione a `.p0t`
 
+**memoria di sessione e numeri di turno assoluti (2026-11-15)**: l'archivio dei
+turni (`turn_N`, discourse.p0 §6) prendeva il nome da `b->turns` mentre la KB
+legge `turn_counter` = turns + l'orologio portato (`clock_top/1`, ~150 nella KB
+viva): la memoria di sessione era spenta dal vivo e `conversation/retention.p0t`
+era gia' rossa a `212fd900` (16 passati, 10 falliti, copia pulita). Curato
+l'orologio (dossier `docs/dossier/2026-11-15-paradigma-automiglioramento.md`
+§3.1) gli scope sono coerenti col contatore, e i banchi che scrivono numeri
+ASSOLUTI (`turn_2`, `bookmark(nota, 1)`, `issue_turn(choice_plc, 2)`) restano
+rossi per un'altra ragione: `retention.p0t` 13/13, `dialogue_board.p0t` 31/24
+(quest'ultimo non confrontato con HEAD, e con molte righe di solo tempo). Da
+riscrivere relativi a `turn_counter`, non da rendere verdi togliendo l'orologio.
+`conversation/question_resumed.p0t` (nuovo): 14 asserti di contenuto verdi, 7
+righe rosse di solo tempo (ripresa sulle capitali 1,07–1,10 s, tetto 1 s: due
+letture del turno base). `make test-engine` fallisce a HEAD («no socket after
+15s»): il boot costa 18–21 s, tutto in `kb_views_warm` (stesso dossier §3.3).
+
 **Costo del turno, misurato (2026-09-13, 23:07)**: «what is the opposite of hot»
 in un motore nuovo via MCP: **1.1–1.2 s con la KB di `2a5eabc5`** (prima delle
 campagne mix di oggi), **1.2–1.3 s a HEAD**. Spegnendo uno alla volta i lettori

@@ -4013,6 +4013,45 @@ static size_t turn_done(Brain *b, const char *canon, const char *input,
     }
     if (b && b->kb && strcmp(b->last_module, "fallback") != 0)
         machinery_gap_close(b, canon);
+    /* 15 novembre 2026 — IL SEGUITO DEL TURNO (lo strato dopo il dispatch).
+     *
+     * Una risposta puo' non essere l'ultima cosa che il turno deve fare: una
+     * lezione appena arrivata puo' aver reso leggibile la domanda su cui
+     * parrot0 si era fermato, e riporla e' il passo che finora faceva chi lo
+     * addestra (dossier 2026-11-15, §1.3). Qui c'e' UNA domanda alla KB —
+     * `turn_continuation(current_turn, Frase)`: c'e' una frase da ridirsi
+     * adesso? — e la meccanica: ridirsela come turno annidato, tenere il
+     * seguito solo se regge (lo stesso criterio di `reread`), comporlo con la
+     * risposta attraverso un template. QUANDO un turno abbia un seguito, quale
+     * frase, e come si dica, e' conoscenza (discourse.p0 §10): una ragione
+     * nuova domani — riprendere un'impresa, onorare un'offerta — e' una riga. */
+    if (b && b->kb && out && *out && b->respond_depth == 1) {
+        char follow[1][KB_TERM_LEN];
+        const char *fq[2] = { "current_turn", NULL };
+        if (kb_match(b->kb, "turn_continuation", fq, 2, follow, 1) == 1) {
+            char fb[KB_TERM_LEN]; snprintf(fb, sizeof fb, "%s", follow[0]);
+            const char *said = kb_dequote(fb);
+            char first[P0_TURN_MAX]; snprintf(first, sizeof first, "%s", out);
+            char inner[P0_TURN_MAX]; inner[0] = '\0';
+            p0_trace(b, "follow", "re-posing «%s»", said);
+            char *outer_view = b->active_turn_norm; b->active_turn_norm = NULL;
+            size_t rn = *said ? brain_respond(b, said, inner, sizeof inner) : 0;
+            b->active_turn_norm = outer_view;
+            int holds = rn && inner[0] && !reply_is_wall(b, inner);
+            p0_trace(b, "follow", "%s: %.120s", holds ? "holds" : "does not hold", inner);
+            if (holds) {
+                KbResponseSlot sl[2] = { { "reply", first }, { "answer", inner } };
+                char joined[P0_TURN_MAX];
+                if (kb_response_slots(b, "turn_continued", sl, 2, joined, sizeof joined) && *joined)
+                    put(joined, out, out_size);
+                else
+                    put(first, out, out_size);
+            } else {
+                put(first, out, out_size);
+            }
+            snprintf(b->last_reply, sizeof b->last_reply, "%s", out);
+        }
+    }
     /* 16 settembre 2026 — LA CONDOTTA SULL'ESPRESSIONE (insegnamento
      * super-umano, U1). Prima che la risposta lasci il motore — UNA volta, al
      * livello esterno, cosi' i turni annidati non la trasformano due volte —
@@ -8155,6 +8194,21 @@ static void scope_clear(Brain *b, const char *scope, const char *list_pred) {
     free(preds);
 }
 
+/* Azzerare un fatto di turno senza toccare i turni archiviati: si ritirano le
+ * righe il cui scope non e' citato da `turn_archived/2`. Chi resti archiviato
+ * lo decide la KB (`turn_expired/1`); qui solo scope. */
+static void turn_fact_reset(Brain *b, const char *pred) {
+    char (*sc)[KB_TERM_LEN] = NULL; size_t n = 0;
+    const char *q[2] = { NULL, NULL };
+    if (!kb_match_all(b->kb, pred, q, 2, &sc, &n)) { free(sc); return; }
+    for (size_t i = 0; i < n; i++) {
+        const char *aq[2] = { sc[i], NULL }; char seen[1][KB_TERM_LEN];
+        if (kb_match(b->kb, "turn_archived", aq, 2, seen, 1) > 0) continue;
+        kb_retract_match(b->kb, pred, (const char *[]){ sc[i], NULL }, 2);
+    }
+    free(sc);
+}
+
 /* gen506h — LA SESSIONE E' IL PROMPT (discourse.p0 §6).
  *
  * A inizio turno, prima che i fatti di `current_turn` vengano azzerati, si
@@ -8164,7 +8218,14 @@ static void scope_clear(Brain *b, const char *scope, const char *list_pred) {
  * contengano ne' perche' restino. */
 static void session_archive_turn(Brain *b) {
     if (!b || !b->kb || b->turns < 2) return;
-    unsigned long done = b->turns - 1;
+    /* 15 novembre 2026 — LO STESSO OROLOGIO CHE LA KB LEGGE. Lo scope prendeva
+     * il nome da `b->turns` e la KB legge `turn_counter` = turns + turn_base
+     * (l'orologio portato da una sessione salvata, `clock_top/1`): nella KB
+     * viva `previous_turn` puntava a `turn_151` mentre l'archivio scriveva
+     * `turn_1`, ogni turno scadeva subito (la recenza lo vedeva vecchio di
+     * 150 turni) e nessuna regola a due turni poteva tenere. Era verde solo
+     * dove l'orologio parte da zero. Due percorsi, un oggetto: il numero. */
+    unsigned long done = b->turns - 1 + b->turn_base;
     char scope[32]; snprintf(scope, sizeof scope, "turn_%lu", done);
     int prev = kb_origin(b->kb);
     kb_set_origin(b->kb, KB_REFLECTIVE);
@@ -8307,7 +8368,16 @@ static size_t brain_respond_dispatch(Brain *b, const char *input, char *out, siz
             if (timespec_get(&b->start_ts, TIME_UTC) == TIME_UTC)
                 b->has_start_ts = 1;
         }
-        b->turns++;
+        /* 15 novembre 2026 — UNA RILETTURA NON E' UNA MOSSA DEL DIALOGO. Un
+         * turno annidato (`reread`, una clausola ridetta) faceva avanzare
+         * l'orologio della sessione e archiviava sotto turn_N il turno esterno
+         * A META' (con l'input del turno prima ancora addosso): `previous_turn`
+         * dopo una rilettura puntava a un mezzo turno, e cio' che il turno
+         * esterno annotava col proprio numero non ritrovava piu' il suo scope.
+         * L'orologio e l'archivio sono del turno che l'interlocutore ha detto;
+         * gli azzeramenti qui sotto restano di ogni lettura. */
+        int dialogue_turn = b->respond_depth <= 1;
+        if (dialogue_turn) b->turns++;
         b->turn_frame[0] = '\0';   /* gen363: provenance is per-turn */
         /* gen434 — LO STATO DEL TURNO E' UN FATTO, e i fatti di turno si
          * azzerano qui, prima di tutto: e' l'unico punto che ogni turno
@@ -8321,7 +8391,7 @@ static size_t brain_respond_dispatch(Brain *b, const char *input, char *out, siz
          * un'origine sbagliata di uno (misurato: issue_turn 0 al turno 1). Il
          * motore ha un solo contatore e lo pubblica all'ingresso del turno; la
          * KB lo legge (previous_turn, exchange_turn, issue_turn), non lo tiene. */
-        if (b->kb) {
+        if (b->kb && dialogue_turn) {
             char n[24]; snprintf(n, sizeof n, "%lu", b->turns + b->turn_base);
             int prev = kb_origin(b->kb);
             kb_set_origin(b->kb, KB_REFLECTIVE);
@@ -8336,12 +8406,18 @@ static size_t brain_respond_dispatch(Brain *b, const char *input, char *out, siz
         }
         /* gen506h: il turno finito resta, sotto turn_N; gen506j: chi cade lo
          * dice la KB, con l'orologio gia' sul turno nuovo. */
-        if (b->kb) session_archive_turn(b);
+        if (b->kb && dialogue_turn) session_archive_turn(b);
         if (b->kb) {
-            kb_retract_pred(b->kb, "turn_outcome");
-            kb_retract_pred(b->kb, "turn_topic");
-            kb_retract_pred(b->kb, "turn_module");
-            kb_retract_pred(b->kb, "turn_register");
+            /* L'esito, il tema, la facolta' e il registro sono dichiarati di
+             * turno (`turn_scoped/2`) e appena archiviati sotto turn_N: qui si
+             * azzera cio' che NON e' un turno archiviato (il turno corrente e
+             * gli scope di clausola), non la memoria appena scritta. Prima il
+             * ritiro prendeva l'intero predicato, e «il turno prima era una
+             * domanda risolta?» non aveva dove leggersi. */
+            turn_fact_reset(b, "turn_outcome");
+            turn_fact_reset(b, "turn_topic");
+            turn_fact_reset(b, "turn_module");
+            turn_fact_reset(b, "turn_register");
             kb_retract_pred(b->kb, "turn_surface_repair");
             kb_retract_pred(b->kb, "turn_focus");
             kb_retract_pred(b->kb, "turn_focus_input");

@@ -579,3 +579,161 @@ turn_form_reply(repair_order_en2, repair_reply).
 turn_form_reply(repair_order_en3, repair_reply).
 response_template(repair_reply, "{result}").
 response_template(repair_reply, it, "{result}").
+
+% ── 9. LA RIPRESA: UNA DOMANDA RISOLTA RESTA UN OGGETTO (15 novembre 2026) ──
+%
+% «what is the capital of France?» → «Paris.» → «and of Italy?» → muro. Non
+% mancava niente di cio' che serve a rispondere: mancava che la domanda appena
+% risolta restasse QUALCOSA a cui un frammento potesse attaccarsi. Il §4 ricorda
+% cio' che e' stato detto, il tabellone cio' che e' rimasto aperto; una domanda
+% chiusa bene spariva — e con lei la possibilita' di rifarla su un'altra cosa.
+%
+% La ripresa non e' un lettore nuovo. Il frammento porta UN referente e nessun
+% predicato; il predicato sta nella domanda del turno prima, che la sessione
+% conserva (`turn_input/2` sotto lo scope del turno, §6). Si ridice quella
+% domanda con il referente nuovo al posto del vecchio e la si RILEGGE come un
+% turno intero (`reread`, la radice del gen511): risponde chiunque avrebbe
+% risposto alla domanda piena — fatto, calcolo, lettura, o un muro onesto. La
+% forma rivendica il turno solo se la rilettura tiene.
+%
+% Che cosa e' conoscenza qui, e si insegna parlando:
+%   - quali parole aprono una ripresa      `elliptic_opener_cue/1` (property-questions.p0)
+%   - quali esiti lasciano una domanda riprendibile   `resumable_outcome/1`
+%   - quali parole del frammento non sono il referente  `stopword/1`
+% Che cosa viene dalla lettura e non da una lista: il vecchio referente e' un
+% nodo della IR del turno di prima (`resume_old/2`).
+% Limiti dichiarati (non coperti, e non finti): il referente di piu' parole
+% («and of New Zealand?»), la domanda di prima con DUE referenti (quale dei due
+% si sostituisce e' un'ambiguita' da chiedere, non da indovinare), la ripresa
+% della RELAZIONE invece che del referente («and the population?»), la ripresa
+% a distanza di piu' di un turno.
+machinery(resumable_outcome).
+machinery(resumed_question).
+machinery(resume_referent).
+machinery(resume_other_referent).
+machinery(resume_pair).
+machinery(elliptic_opener_surface).
+turn_scratch(resume_pair).
+turn_reset(resume_pair).
+resumable_outcome(answered).
+elliptic_opener_surface($S, $S) :- elliptic_opener_cue($S).
+% Il referente del frammento: la sola parola piena del turno.
+resume_referent($T, $W) :- turn_word($T, $W), naf(stopword($W)), naf(resume_other_referent($T, $W)).
+resume_other_referent($T, $W) :- turn_word($T, $V), dif($V, $W), naf(stopword($V)).
+% La domanda ridetta. Il vecchio referente e' una cosa nominata nel discorso
+% (`entity_mentioned/2`) che sta fra le parole della domanda di prima: lo prova
+% la sostituzione stessa, che deve cambiare il testo.
+resumed_question($Fragment, $Text) :-
+    resume_rewrite($Text), turn_counter($N), assert(turn_question_at, $N, $Text).
+% La riscrittura, da sola: serve anche a chi la PROPONE senza ancora usarla (§11).
+machinery(resume_rewrite).
+resume_rewrite($Text) :-
+    resume_source($P), turn_asked($P, $Q),
+    resume_referent(current_turn, $New),
+    resume_old($P, $Old), dif($Old, $New),
+    assert(resume_pair, $Old, $New),
+    map_words($Q, resume_pair, $Text), dif($Text, $Q).
+% Il VECCHIO referente si legge dalla IR del turno di prima, che la sessione
+% conserva sotto il suo scope (§6): e' l'ultimo token della domanda — in una
+% domanda il referente chiude la frase («the capital of FRANCE», «who wrote
+% HAMLET», «where is PARIS»). Non dalla storia del discorso
+% (`entity_mentioned/2`): quella raccoglie i candidati per maiuscola e non per
+% lettura, e «Paris» in «where is Paris?» non c'era (misurato). Lettore e
+% ripresa si accordano sullo stesso oggetto, il nodo.
+machinery(resume_old).
+machinery(resume_token_after).
+resume_old($P, $Old) :-
+    input_node($P, $I, node(token, token, $Parent), $Range), naf(resume_token_after($P, $I)),
+    input_node_surface($P, $I, $Old).
+resume_token_after($P, $I) :- input_node($P, $J, node(token, token, $Parent), $Range), gt($J, $I).
+% Che cosa un turno ha CHIESTO: le sue parole, oppure — se era a sua volta una
+% ripresa — la domanda intera che ha ridetto. Senza questo una ripresa non si
+% puo' riprendere («and of Italy?» → «what about Germany?»): il turno prima
+% sarebbe un frammento. Il fatto porta il NUMERO del turno, come
+% `property_asked/2` e `issue_turn/2`: non ha bisogno di essere azzerato a ogni
+% turno (`turn_reset/1` ritirerebbe anche i turni archiviati) e non si salva.
+machinery(turn_question_at).
+machinery(turn_asked).
+machinery(turn_resumed).
+turn_scratch(turn_question_at).
+turn_resumed($P) :- turn_archived($P, $K), turn_question_at($K, $Q).
+turn_asked($P, $Q) :- turn_archived($P, $K), turn_question_at($K, $Q).
+turn_asked($P, $Q) :- turn_input($P, $Q), naf(turn_resumed($P)).
+turn_form(question_resumed, 1, named(elliptic_opener_surface, opener)).
+turn_form(question_resumed, 2, rest(fragment)).
+turn_form_act(question_resumed, "op(match, resumed_question, [fragment, free])").
+turn_form_act(question_resumed, "reread({result})").
+% Precoce: un frammento non ha predicato, e le facolta' di contenuto lo leggono
+% ciascuna a modo suo («what about germany?» non arrivava nemmeno alle forme
+% tardive). La forma resta onesta perche' rivendica solo se la rilettura tiene.
+turn_form_priority(question_resumed, early).
+% La classe ha una superficie pronunciata (`class_surface/2`, grammar.p0): un
+% apri-ripresa nuovo si dice — «"what of" is a follow up opener» — e si ritira
+% con «forget that "what of" is a follow up opener».
+class_surface(elliptic_opener_cue, follow up opener).
+
+% ── 9bis. QUALE DOMANDA SI RIPRENDE: L'ULTIMA RISOLTA, NON IL TURNO PRIMA ────
+% Fra la domanda e la sua ripresa puo' stare altro: un grazie, una lezione, un
+% turno che non si e' capito. La sorgente e' l'ultima DOMANDA che ha avuto
+% risposta — forza `question`, esito riprendibile — e lo annota il contabile
+% dopo la risposta, l'unico momento in cui forza ed esito sono entrambi noti.
+% Il suo turno resta in memoria per questa ragione (§6bis: una ragione di
+% ritenzione e' una riga), anche oltre la finestra di recenza: e' la sola
+% domanda del passato che un frammento puo' ancora riaprire.
+machinery(question_settled_at).
+machinery(question_settled_after).
+machinery(resume_source).
+turn_scratch(question_settled_at).
+after_reply_bookkeeper(question_settled).
+turn_after_reply($T, question_settled) :-
+    turn_illocution(current_turn, question), turn_outcome(current_turn, $O), resumable_outcome($O),
+    turn_counter($N), assert(question_settled_at, $N).
+question_settled_after($K) :- question_settled_at($J), gt($J, $K).
+resume_source($P) :- question_settled_at($K), naf(question_settled_after($K)), turn_archived($P, $K).
+retention_reason(resumable_question).
+turn_retained($T) :- retention_reason(resumable_question), resume_source($T).
+
+% ── 10. IL SEGUITO DEL TURNO: RIPORRE CIO' CHE SI ERA FERMATO ────────────────
+%
+% Il passo che finora faceva chi addestra parrot0. Un turno si arresta; il
+% turno dopo insegna qualcosa; il supervisore ripone la domanda per vedere se
+% ora si legge. Qui quel passo e' di parrot0: dopo la risposta alla lezione il
+% motore chiede `turn_continuation/2` (una porta sola, 99-registry.c) e, se c'e'
+% una frase, se la ridice. Il seguito entra nella risposta solo se REGGE: una
+% lezione che non c'entrava lascia la risposta com'era, e nessuno ha mentito.
+%
+%   > what of Italy?                       I don't understand that yet.
+%   > "what of" is a follow up opener      Learned: … So, back to what you asked: Rome.
+%
+% Tutto cio' che decide e' qui e si insegna o si ritira:
+%   - quali esiti sono un arresto          `unsatisfying_outcome/2` (meta.p0)
+%   - che cosa conta come «ha insegnato»   `turn_taught/1`
+%   - come si dice                         `response_template(turn_continued, …)`
+% La verifica dell'autocorrezione (docs/autocorrezione.md §13.5 punto 4) e' il
+% ripasso del turno: e' esattamente questo, fatto da chi ha imparato.
+machinery(turn_continuation).
+machinery(turn_taught).
+turn_continuation(current_turn, $Text) :-
+    previous_turn($P), turn_outcome($P, $O), unsatisfying_outcome($O, $Kind),
+    turn_counter($N), naf(turn_question_noted($N)),
+    turn_taught(current_turn), turn_input($P, $Text).
+% (`turn_question_noted`: il turno ha gia' ridetto lui una domanda — una ripresa,
+% un'ipotesi confermata — e non c'e' un secondo seguito da dare.)
+% Ha insegnato: il turno ha scritto conoscenza nuova (un atto di sessione) che
+% non sia stato del dialogo. Senza la seconda meta' ogni turno «insegnava»: le
+% annotazioni di servizio (`turn_scratch/1`) sono atti di sessione anche loro, e
+% dopo un muro QUALUNQUE turno riponeva la domanda (misurato in chat).
+turn_taught($T) :- kb_turn_act($Pred, $Args, pos, new), naf(turn_scratch($Pred)).
+response_template(turn_continued, "{reply} So, back to what you asked: {answer}").
+response_template(turn_continued, it, "{reply} Quindi, tornando a quello che avevi chiesto: {answer}").
+
+% Una domanda riposta dal seguito (§10) e' la domanda di QUESTO turno: senza
+% annotarla, la ripresa successiva leggerebbe come «cio' che e' stato chiesto»
+% la lezione che l'ha sbloccata.
+after_reply_bookkeeper(question_reposed).
+turn_after_reply($T, question_reposed) :-
+    turn_continuation(current_turn, $Text), turn_illocution(current_turn, question),
+    turn_outcome(current_turn, $O), resumable_outcome($O),
+    turn_counter($N), naf(turn_question_noted($N)), assert(turn_question_at, $N, $Text).
+machinery(turn_question_noted).
+turn_question_noted($N) :- turn_question_at($N, $Q).

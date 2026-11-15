@@ -1,0 +1,66 @@
+# LA RIPRESA — una domanda risolta resta un oggetto (discourse.p0 §9,
+# docs/dossier/2026-11-15-paradigma-automiglioramento.md §3.2).
+#
+# «what is the capital of France?» → «Paris.» → «and of Italy?» era un muro: la
+# domanda appena risolta non restava niente a cui un frammento potesse
+# attaccarsi. La ripresa ridice la domanda del turno prima col referente nuovo e
+# la rilegge come turno intero; risponde chi avrebbe risposto alla domanda piena.
+#
+# Conoscenza usata: solo quella che la KB viva ha gia' (capitali, autori,
+# luoghi). Nessuna entita' inventata. Il terzo test e' la crescita a runtime con
+# la sua ritrattazione: senza di essa i primi due sarebbero un golden.
+[mock live]
+!set PARROT0_SESSION=
+!set PARROT0_PROFILE=kb/profiles/agi.p0
+!set PARROT0_LANG=en
+!reset
+
+[test a fragment resumes the question just answered, across question families]
+> what is the capital of France?
+< Paris.
+> and of Italy?
+< Rome.
+> who wrote Hamlet?
+<~ shakespeare
+> and Macbeth?
+<~ shakespeare
+> where is Paris?
+< France.
+> and tokyo?
+< Japan.
+
+[test a resumption can itself be resumed]
+> what is the capital of France?
+< Paris.
+> and of Italy?
+< Rome.
+> what about germany?
+< Berlin.
+> and japan?
+< Tokyo.
+
+[test a full question that only begins like a resumption is not rewritten]
+> what is the capital of France?
+< Paris.
+> and what is the capital of Spain?
+< Madrid.
+
+[test an opener is taught by speech, transfers, and is withdrawn]
+> what is the capital of France?
+< Paris.
+> what of Italy?
+<! Rome
+> "what of" is a follow up opener
+<~ Learned
+> what is the capital of France?
+< Paris.
+> what of Italy?
+< Rome.
+> what of japan?
+< Tokyo.
+> forget that "what of" is a follow up opener
+<~ no longer
+> what is the capital of France?
+< Paris.
+> what of Italy?
+<! Rome
