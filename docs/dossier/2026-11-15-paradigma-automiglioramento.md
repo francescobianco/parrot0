@@ -98,6 +98,18 @@ disposizione orfana*. E dichiara l'ipotesi scomoda dell'intera serie: che la
 non-articolazione sia un vantaggio solo, e che ricostruirlo pezzo per pezzo
 non lo ricostruisca.
 
+Ottavo testo teorico:
+[`2026-11-15-ipotesi-scomoda.md`](2026-11-15-ipotesi-scomoda.md) — l'ipotesi
+resa precisa e messa alla prova. Nella forma «i corrispondenti non cooperano»
+**cade**: nella teoria ridotta somiglianza, pertinenza, propagazione
+dell'apprendimento e grado sono letture di un solo oggetto, il reticolo degli
+schemi con i sostegni (condizione: *unicità della struttura*). Ne sopravvive
+una più dura: che gli LLM abbiano risolto **il modo di arrivare** alla
+comprensione, non la sua forma. Contiene un'autocritica della serie — sei
+documenti sulla forma del punto fisso, quasi niente sull'iterazione — e una
+biforcazione: trovare una dinamica discreta, oppure usare la forma per rendere
+articolata una competenza nata altrove.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
