@@ -7,7 +7,9 @@
 >
 > **Seguito.** Il primo incarico è svolto nel
 > [capitolo 28](2026-12-13-quale-esperienza-cercare.md), che risponde
-> in parte alla domanda finale di questa pagina.
+> in parte alla domanda finale di questa pagina. I capitoli 29–43
+> percorrono le sei fasi sulla carta. Lo stato di ciascuna è nel
+> [capitolo 41](2026-12-13-la-teoria-in-una-pagina.md), §4.
 
 La missione è portare parrot0 a reggere il confronto con un LLM di
 frontiera nella conversazione e nel ragionamento, con la propria

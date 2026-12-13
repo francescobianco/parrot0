@@ -1,11 +1,12 @@
 # Dossier — il paradigma di automiglioramento (sessione del 15 novembre 2026)
 
-> **Da dove riprendere.** Il [capitolo 27, Stop and go](2026-12-13-stop-and-go.md)
-> raccoglie il piano dei prossimi lavori, dal primo dubbio che parrot0
-> dovrebbe scoprire da sé al confronto con un interlocutore di frontiera.
-> Il [capitolo 28](2026-12-13-quale-esperienza-cercare.md) ne svolge il
-> primo incarico. Il lavoro successivo è la fase 2, il giro intero
-> scritto sulla carta (§11 del capitolo 28).
+> **Da dove riprendere.** Dalla
+> [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
+> (capitolo 41). Riassume i capitoli 28–40, dice che cosa è dimostrato
+> e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
+> a sei fasi è nel [capitolo 27, Stop and go](2026-12-13-stop-and-go.md).
+> I capitoli 28–37 sono stati corretti dopo due revisioni
+> indipendenti, e ciascuno elenca che cosa è cambiato.
 
 > **Che cos'è questo file.** Il resoconto vivo di una sessione di lavoro, tenuto
 > aggiornato mentre procede. Richiesta di F.: studiare il progetto e fare gli
@@ -333,18 +334,115 @@ passare dal supervisore a parrot0 e come riconoscere quel passaggio.
 Il prossimo incarico riguarda la scelta di un'esperienza capace di
 distinguere spiegazioni che finora hanno funzionato altrettanto bene.
 
-Ventottesimo testo (13 dicembre),
+Ventottesimo testo (13 dicembre, corretto dopo revisione),
 [`2026-12-13-quale-esperienza-cercare.md`](2026-12-13-quale-esperienza-cercare.md).
-Generalizzare è dichiarare che certe differenze non contano. Il debito
-di una generalizzazione è l'elenco di quelle mai viste da sole, e si
-calcola dalla differenza fra lo schema in uso e il suo genitore
-prudente. La seconda spiegazione viene quindi dalla formazione stessa.
-Un uso è a credito quando il caso presente soddisfa lo schema e non il
-genitore. Per le congiunzioni si dimostra che le conferme simili ai
-sostegni valgono zero e che un controesempio insegna solo se differisce
-in una cosa. Il titolo a chiedere viene dalla decisione dell'altro. Un
-debito aperto trasforma la prosa ordinaria in prova. Restano fornite
-da noi le caratteristiche con cui si descrivono i casi.
+L'esperienza lascia in piedi più regole, e lo schema in uso è una di
+loro. Il debito sono i casi su cui si dividono. Un uso è a credito
+quando il caso presente cade lì, ed è la condizione ordinaria di ogni
+trasferimento. Merita lavoro per tre ragioni dichiarate. Per le
+congiunzioni, con soli casi favorevoli, si dimostra che le conferme
+simili non eliminano niente e che un caso contrario dice quale
+condizione conta solo se differisce in una cosa. Il titolo a chiedere
+viene dalla decisione dell'altro. Un debito aperto trasforma la prosa
+ordinaria in prova.
+
+Ventinovesimo testo,
+[`2026-12-13-giro-intero.md`](2026-12-13-giro-intero.md). Un motore
+solo, riempire un luogo aperto che ha titolo, da sei sorgenti. Undici
+stazioni, con ciò che il progetto dichiara già e ciò che manca. Il
+controllo del titolo un luogo alla volta è sbagliato, e quello esatto
+costa. Il giro non è chiuso. All'ingresso e alla formazione resta
+qualcuno che sa dove guardare.
+
+Trentesimo testo,
+[`2026-12-13-origine-delle-caratteristiche.md`](2026-12-13-origine-delle-caratteristiche.md).
+Il campo di un episodio. Le candidate a spiegare le eccezioni sono ciò
+che sta in tutte e in nessun caso conforme. La stima vale per le
+presenze e per voci né rare né comuni. Riconoscere la stessa voce in
+due episodi è già un vocabolario.
+
+Trentunesimo testo,
+[`2026-12-13-correggere-il-modo-di-imparare.md`](2026-12-13-correggere-il-modo-di-imparare.md).
+Sei cautele note come casi di una regola. Ciò che non varia fra i
+sostegni non è assolto. La robustezza come minimo insieme di ritiri.
+Una cautela va cercata contando, non per intersezione. La scala della
+regia esterna.
+
+Trentaduesimo testo,
+[`2026-12-13-cercare-in-una-conoscenza-che-cresce.md`](2026-12-13-cercare-in-una-conoscenza-che-cresce.md).
+Il lavoro di un turno deve dipendere da ciò che il turno apre. Due
+condizioni, e la seconda, sui luoghi derivati, è la più incerta.
+L'esperienza ordina e non esclude. Una prova positiva compilata non
+contrae debiti propri.
+
+Trentatreesimo testo,
+[`2026-12-13-dire-quando-molte-risposte-sono-giuste.md`](2026-12-13-dire-quando-molte-risposte-sono-giuste.md).
+Dire come leggere per conto di un altro, dichiarato come assunzione.
+Il contenuto è la derivazione meno ciò che l'altro ha. Il carico dei
+luoghi aperti per l'ordine. Un'ipotesi sulla variazione che resta
+fissato il contenuto.
+
+Trentaquattresimo testo,
+[`2026-12-13-imparare-da-cio-che-i-testi-tacciono.md`](2026-12-13-imparare-da-cio-che-i-testi-tacciono.md).
+Ciò che un testo suppone nel lettore si ritrova nella forma dei suoi
+buchi. Accomodare è formare. Contro la deriva di chi impara leggendo
+il conteggio non regge e il contrasto sì, in un modello favorevole.
+
+Trentacinquesimo testo,
+[`2026-12-13-quando-la-risposta-e-lontana.md`](2026-12-13-quando-la-risposta-e-lontana.md).
+Un ragionamento lungo come passi limitati rivolti a sé stessi.
+Risolvere il nuovo ripercorrendo il vecchio e riparando dove si rompe.
+Che la difficoltà si sposti sulla disposizione dei passi è una
+congettura.
+
+Trentaseiesimo testo,
+[`2026-12-13-quando-la-regola-non-decide-sempre.md`](2026-12-13-quando-la-regola-non-decide-sempre.md).
+La variabilità è ciò che resta dopo le distinzioni che convengono.
+Quanti casi servono per credere a una distinzione scelta fra molte.
+Una nuova eccezione aggiorna un conto e non crea candidate.
+
+Trentasettesimo testo,
+[`2026-12-13-che-cosa-conta-come-paragonabile.md`](2026-12-13-che-cosa-conta-come-paragonabile.md).
+Il confronto come profilo previsto per famiglie. Prove per variazione.
+La seconda condizione di riuscita come andamento a sistema congelato.
+Quanto materiale serve per la parola «paragonabile».
+
+Trentottesimo testo,
+[`2026-12-13-che-cosa-non-si-impara.md`](2026-12-13-che-cosa-non-si-impara.md).
+Un criterio per decidere che cosa sta nel nucleo. Otto voci, di cui
+quattro sono obblighi di conservazione. Ciò che è scritto a mano vale
+come lezione dell'autore, con robustezza uno, e può essere
+riguadagnato.
+
+Trentanovesimo testo,
+[`2026-12-13-due-nuclei-a-confronto.md`](2026-12-13-due-nuclei-a-confronto.md).
+Anche in un trasformatore le operazioni sono fisse e le condizioni
+apprese. La differenza è quanto è stato appreso, la somiglianza e
+l'assestamento sotto molti vincoli. Ciò che si costruisce intorno a
+un modello corrisponde alle voci aggiunte al nucleo.
+
+Quarantesimo testo,
+[`2026-12-13-quanto-bisogna-leggere.md`](2026-12-13-quanto-bisogna-leggere.md).
+Imparare da un caso vale un fattore e non un ordine di crescita, e
+solo per chi conserva gli episodi. La scala di una persona è
+raggiungibile, quella di un modello no. Tre misure da fare per prime.
+
+Quarantunesimo testo,
+[`2026-12-13-la-teoria-in-una-pagina.md`](2026-12-13-la-teoria-in-una-pagina.md).
+La sintesi, il controllo di unicità della struttura, lo stato di
+ciascuna affermazione, i problemi rimasti in ordine, cinque esiti che
+farebbero cadere la teoria.
+
+Quarantaduesimo testo,
+[`2026-12-13-da-dove-viene-la-mossa.md`](2026-12-13-da-dove-viene-la-mossa.md).
+Formare è riempire un luogo che attende uno schema. La specie del
+vuoto decide la mossa. Il debito è il resto della lista dei candidati.
+
+Quarantatreesimo testo,
+[`2026-12-13-laltro-come-contesto.md`](2026-12-13-laltro-come-contesto.md).
+Il modello dell'interlocutore come contesto separato. Attribuire per
+classe è un prestito, cioè un uso a credito. Un prestito smentito
+ritira anche le frasi scelte contando su di esso.
 
 ---
 
