@@ -496,6 +496,13 @@ indipendenti. Concordano dove c'è una richiesta, divergono dove
 l'utente riferisce senza chiedere. Due regole: prima la dominanza poi
 la reversibilità, e quando un resoconto obbliga.
 
+Cinquantaduesimo testo,
+[`2026-12-13-e-la-stessa-cosa.md`](2026-12-13-e-la-stessa-cosa.md).
+Quando due menzioni sono la stessa cosa. Un'identità è un ponte che si
+ritira, non una fusione. Servono più bit del logaritmo delle cose a
+cui la menzione potrebbe riferirsi. Una contraddizione fra menzioni
+legate è prima un dubbio sul legame.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
