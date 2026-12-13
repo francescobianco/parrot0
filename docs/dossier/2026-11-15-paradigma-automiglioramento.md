@@ -234,6 +234,90 @@ teste di riserva). I luoghi derivati; lo stesso algoritmo in molte reti. E la
 portata, specie. In un sistema articolato la traccia non è il circuito: è la
 materia da cui ricavarlo.
 
+Diciannovesimo testo teorico (13 dicembre), sulla conoscenza viva come
+nucleo generativo di parrot0,
+[`2026-12-13-conoscenza-viva-e-stato.md`](2026-12-13-conoscenza-viva-e-stato.md).
+Due storie con la stessa risposta possono richiedere giudizi diversi dopo
+lo stesso seguito. Il testo definisce lo stato sufficiente rispetto ai
+seguiti ammessi e mostra come, in un frammento finito, si ricavano le
+distinzioni mancanti risalendo dalle conseguenze alle premesse. La
+congettura è che gli usi già presenti nella KB possano generare questi
+seguiti e orientare così la formazione della IR, il richiamo del passato
+e la revisione degli stessi criteri di apprendimento. Resta aperto come
+scegliere composizioni fertili nel mondo aperto.
+
+Ventesimo testo (13 dicembre),
+[`2026-12-13-pertinenza-e-scelta.md`](2026-12-13-pertinenza-e-scelta.md).
+La pertinenza dipende anche dall'impegno in corso. Quando più mosse
+sono legittime, ogni coppia di letture può ammettere una risposta comune
+senza che ce ne sia una per tutte. Con k mosse bastano al più k situazioni
+per testimoniare l'impedimento, anche in un mondo infinito. Risalendo
+dalle condizioni di validità di due mosse si ricava la forma di una
+domanda utile e si può cercare nella KB chi sia in grado di rispondervi.
+Rimane aperta l'origine degli impegni impliciti.
+
+Ventunesimo testo (13 dicembre),
+[`2026-12-13-origine-del-compito.md`](2026-12-13-origine-del-compito.md).
+Il fine della persona, la questione in discussione e l'impegno di chi
+risponde possono variare separatamente. Dalle differenze che si possono
+lasciare irrisolte si ricostruiscono, sotto ipotesi esplicite, le regioni
+massimali su cui una risposta comune è possibile. Restano indeterminati
+il verso della preferenza e il valore relativo delle mosse. Una proposta
+di parrot0 può generare un compito condiviso, e l'assenso successivo non
+prova che quel compito fosse già nell'intenzione iniziale.
+
+Ventiduesimo testo (13 dicembre),
+[`2026-12-13-giudizio-graduato.md`](2026-12-13-giudizio-graduato.md).
+Due formulazioni equivalenti alla fine della lettura possono rendere
+possibili azioni diverse durante la lettura. Un uso della conoscenza
+offre così un criterio per ordinare ciò che si dice. In un modello
+finito si ricava quando una preferenza regge per ogni costo di attesa
+ammesso e quanto si impara da un confronto esplicito. Episodi oggi
+ininfluenti sulla scelta possono diventare decisivi per rivederne il
+criterio. Restano aperti il giudizio di naturalezza a parità di usi e
+la ricostruzione di ciò che il destinatario sa già fare.
+
+Ventitreesimo testo (13 dicembre),
+[`2026-12-13-prospettiva-altrui.md`](2026-12-13-prospettiva-altrui.md).
+La prova con cui parrot0 attribuisce un ragionamento può usare fatti
+ignoti a chi lo compie. In un modello finito si ricavano dalle capacità
+le distinzioni che devono essere accessibili alla persona. Si determina
+anche quando nessuna distribuzione delle informazioni spiega insieme
+ciò che sa fare e ciò che le riesce impossibile, se si suppone che
+sappia combinare liberamente i dati. Resta da capire come emerga in
+parrot0 la composizione mancante quando nessuno ne ha indicato le parti.
+
+Ventiquattresimo testo (13 dicembre),
+[`2026-12-13-formazione-della-composizione.md`](2026-12-13-formazione-della-composizione.md).
+Prima di conoscere la risposta si può già sapere come dovrebbe cambiare
+se si rinominassero degli oggetti. In un albero di corrispondenze
+biunivoche questo vincolo individua le parti necessarie e, con almeno
+tre alternative, determina la funzione che le compone. Per operazioni
+a più argomenti una legge più forte permette di cercare le composizioni
+anche quando danno lo stesso esito. Una risposta può essere univoca
+per ragioni estranee al compito. Resta da capire come si imparino le
+variazioni che il compito autorizza.
+
+Venticinquesimo testo (13 dicembre),
+[`2026-12-13-variazioni-legittime.md`](2026-12-13-variazioni-legittime.md).
+Dal controllo di un piano si possono ricavare variazioni che conservano
+la riuscita. Quando il criterio è noto solo in parte, si può imparare
+quali esiti accettati ne rendano accettabili altri. Il testo determina
+quando l'esistenza di una soluzione per ciascun criterio ancora possibile
+garantisce un piano comune. La distinzione fra conservare una possibilità
+e conservare una garanzia ritorna nella revisione delle prove di parrot0.
+Resta da costruire la situazione alternativa con tutte le sue conseguenze.
+
+Ventiseiesimo testo (13 dicembre),
+[`2026-12-13-mondi-alternativi.md`](2026-12-13-mondi-alternativi.md).
+La storia accaduta e le sue alternative possono condividere leggi ancora
+ignote. Per meccanismi deterministici si ricava un controllo congiunto
+sulle sole applicazioni incontrate. Si può così stabilire che un valore
+rimanga identico anche ignorando quale sia. In una rete monotona bastano
+due valutazioni per calcolare gli estremi. Un solo effetto di verso
+opposto può rendere ingannevole il loro accordo. Resta da capire quando
+cercare una differenza causale che nessun episodio ha ancora rivelato.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
