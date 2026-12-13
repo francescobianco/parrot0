@@ -16,7 +16,7 @@
 | **Schema in uso** | La compatibile con cui si risponde. La sceglie l'economia fra i candidati | 28, §2. 42, §4 |
 | **Debito** | I casi su cui lo schema in uso risponde e almeno un'altra compatibile risponde diversamente. Ha due specie. Ciò che lo schema ha lasciato cadere, e ciò che ha tenuto senza che un caso lo imponga | 28, §2 |
 | **Genitore prudente** | La più specifica delle generalizzazioni dei casi favorevoli. È il seme del sedicesimo testo. Anche preferirlo è una scommessa | 28, §2 |
-| **Uso a credito** | Un uso in cui le compatibili non concordano sul caso presente. È la condizione ordinaria di ogni trasferimento | 28, §3 |
+| **Uso a credito** | Un uso in cui le compatibili non concordano sul caso presente. È la condizione ordinaria di quasi ogni trasferimento | 28, §3 |
 | **Quasi-contrasto** | Un caso trovato in memoria che starebbe nella casella giusta, di cui manca l'esito | 28, §4.1 |
 | **Campo di un episodio** | Tutto ciò che la lettura ha collocato nella stessa situazione | 30, §1 |
 | **Voce** | Un elemento del campo. Riconoscere la stessa voce in due episodi è già un vocabolario | 30, §1 |
@@ -26,7 +26,7 @@
 | **Cautela** | Ciò che accompagna le formazioni fallite più spesso delle riuscite. Va contata, non intersecata | 31, §4 |
 | **Vuoto che attende uno schema** | Un arresto in cui manca una classe, una relazione o una spiegazione. La sua specie decide la mossa | 42, §1–2 |
 | **Lista dei candidati** | Ciò che le sorgenti offrono per un vuoto. Quello in uso più gli altri, che sono il debito | 42, §4 |
-| **Debito di ricerca** | Di una lettura riuscita. Le letture non tentate perché la prima è andata bene | 46, §1 |
+| **Debito di ricerca** | Ciò che non è stato tentato perché una scelta per ordine o per risorsa è andata bene. Il capitolo 32 lo dice delle derivazioni, il 46 delle letture | 32, §5. 46, §1 |
 | **Resto** | Una parola piena rimasta senza posto in una lettura che ha soddisfatto l'obbligo | 46, §2 |
 | **Misura** | La scelta, a ogni uso, di un punto della lista dei candidati. Non è una proprietà dello schema formato | 50, §1 |
 | **Passo mancante** | Una premessa rimasta vuota e un fatto rimasto senza uso, detti della stessa cosa. Il legame fra i due è il più piccolo fatto che chiuderebbe la derivazione | 53, §1 |
@@ -42,7 +42,7 @@
 | **Titolo** | Un dubbio ha titolo quando una decisione in corso cambia secondo come lo si scioglie | 28, §7 |
 | **Titolo a chiedere** | In più, la decisione è dell'altro o gli è dovuta, la memoria tace, e l'altro può saperlo | 28, §7 |
 | **Titolo largo e stretto** | Largo, esiste un modo di fissare il resto per cui la risposta cambia. Stretto, cambia tenendo il resto all'ipotesi corrente | 44, §2 |
-| **Grado del titolo** | La grandezza del più piccolo insieme con titolo stretto che contiene un dubbio. Il grado più basso fra i dubbi di una risposta è la sua robustezza | 44, §2 |
+| **Grado del titolo** | La grandezza del più piccolo insieme con titolo stretto, da cui niente si può togliere, che contiene un dubbio. Il grado più basso è la robustezza della risposta rispetto ai suoi dubbi, che non è quella rispetto alle origini | 44, §2 |
 | **Dire la divisione** | Enunciare i due rami di un dubbio invece di chiedere | 28, §7 |
 | **Tre assenze** | Non c'è. Non l'ho trovato fin dove ho guardato. Non ho cercato | 32, §2 |
 | **Residuo di una ricerca** | Dove una ricerca interrotta si è fermata. Un luogo aperto | 32, §2.1 |
@@ -64,8 +64,8 @@
 | **Occasione di scelta** | Due forme che rendono lo stesso contenuto. Il termine è del ventiduesimo testo | 22, §8. 33, §4 |
 | **Ciò che uno dice** | Entra nel suo contesto come cosa sostenuta, e nel mondo del sistema come episodio che sostiene il contenuto con origine quella persona | 49, §5.1 |
 | **Identità proposta** | Un ponte fra due menzioni che restano distinte. Ha origine e si ritira. Chiede più bit del logaritmo delle cose a cui la menzione potrebbe riferirsi | 52, §2–3 |
-| **Dominanza** | Ciò che cade con un errore contiene ciò che cade con l'altro. Si decide senza pesi, e viene prima della reversibilità | 47, §3. 51, §4.1 |
-| **Posta** | Che cosa cade, fra gli impegni dell'altro, con un esito, e se si può rimettere | 47, §1–2 |
+| **Dominanza** | Uno dei due errori non fa cadere niente. Si decide senza pesi né frequenze, e viene prima della reversibilità. La sola inclusione ordina i costi e non decide | 47, §3. 51, §4.1 |
+| **Posta** | Che cosa cade, fra gli impegni dell'altro, per colpa di un consiglio sbagliato, e se si può rimettere | 47, §1–2 |
 | **Secondo indirizzo** | La ritrovabilità di una lettura a partire dal suo contenuto. È ciò che rende dicibile uno schema letto | 48, §1 |
 
 ## Contare
@@ -88,7 +88,7 @@
 | **Criterio del regresso** | Una capacità sta nel nucleo se ogni modo di acquisirla la adopera già | 38, §2 |
 | **Ciò che vale per ogni lettore** | Seconda ragione per stare nella struttura. Una distinzione che ogni lettore deve rispettare non si affida a ciascuno | 38, §4 |
 | **Obblighi di conservazione** | Le voci 5–8 del nucleo. Registrazione, luogo aperto, risorsa e residuo, ritiro come strato | 38, §3 |
-| **Unicità della struttura** | Ogni conto deve potersi rifare dai registri. Il termine e la condizione sono dell'ottavo testo | 8, §3.1. 41, §2 |
+| **Unicità della struttura** | Nessuna seconda struttura risponde per conto proprio (ottavo testo). Ne segue che ogni conto deve potersi rifare dai registri (capitolo 41) | 8, §3.1. 41, §2 |
 | **Verifica all'uso** | Il ritiro aggiunge uno strato. Che le origini valgano ancora si controlla quando un prodotto viene usato | 44, §5 |
 
 ## Termini da non confondere
@@ -99,6 +99,13 @@
 - **Titolo.** Nel capitolo 28 è un diritto ad agire su un dubbio. Nel
   29 e nel 44 è la dipendenza di una risposta da un luogo. I due sensi
   coincidono quando la risposta decide un'azione.
+- **Debito.** Nel capitolo 28 è un insieme di casi. Nel 44 la parola
+  è usata anche per il dubbio, cioè un caso presente che cade in un
+  debito. Nel 46 è di ricerca.
+- **Robustezza.** Nel capitolo 31 si conta sulle origini. Nel 44 sui
+  dubbi. È la stessa funzione su due insiemi diversi.
+- **Seme.** Nel sedicesimo testo è il genitore prudente da cui si
+  parte. Dal capitolo 38 è ciò che è scritto a mano.
 - **Registro.** Nei capitoli 31 e 33 è un conto di esiti o di scelte.
   Non è una struttura a parte. È una lettura degli episodi (41, §2).
 - **Residuo.** Nei primi testi è ciò che una lettura non spiega. Nel

@@ -219,6 +219,46 @@ contenga, e che le voci abbiano una specie.
 
 ## 7. Dove questo capitolo può essere sbagliato
 
+Una revisione indipendente ha trovato questi punti, che lascio
+dichiarati.
+
+- L'apertura esagera. Il capitolo 28 parte proprio da storie in cui
+  niente si arresta. E usare uno schema noto su un caso nuovo è già,
+  di solito, un uso a credito. Ciò che il capitolo aggiunge è
+  l'estensione alle letture del debito di ricerca che il capitolo 32,
+  §5, dava alle derivazioni scelte per ordine o per risorsa.
+- Il dodicesimo testo non dice che cercare più letture sia
+  impraticabile. Dice che le letture concorrenti possono restare nel
+  campo, tutte. Il lettore che si ferma alla prima è un'assunzione di
+  questo capitolo.
+- Un debito che ogni lettura ha non informa. Informa solo insieme al
+  grado. E la lettura della domanda in corso è sempre un punto unico
+  di caduta, sicché «grado uno merita un secondo tentativo» vale per
+  ogni domanda. Va inteso così. Per ogni domanda, un secondo tentativo
+  di lettura quando c'è un segnale.
+- Il resto è la riga «riempitivi noti che avanzano» del capitolo 42,
+  §2, che là è una specie di arresto. La differenza è che qui
+  l'obbligo è già soddisfatto e l'arresto non ferma niente.
+- Nell'esempio di Roma i resti sono «ne» e l'articolo, che non sono
+  parole piene, e l'articolo senza nome è un posto vuoto, cioè un
+  arresto vero. L'esempio mostra una lettura che ha ignorato un
+  arresto, non una senza arresti. E sono due casi di un segnale solo,
+  non due segnali.
+- Nel §4 i gruppi candidati sono pochi, ma scegliere fra loro una
+  copertura piccola resta il problema difficile del capitolo 30, §7.
+  Una causa con una sola eccezione non riceve un gruppo. E un gruppo
+  definito da una voce ha quella voce in tutti i suoi casi per
+  costruzione, sicché la stima del capitolo 30 non si applica dentro
+  il gruppo.
+- Nel §5 «tre confronti» vale per gli orari. Persone e luoghi hanno
+  solo uguale o diverso. Il conto è dunque per eccesso. Suppone anche
+  frequenze vicine a un mezzo e rapporti indipendenti, e i rapporti
+  d'ordine non lo sono. Per la stessa protezione che cinquanta
+  candidate hanno con quattro casi per parte ne servono sei, cioè due
+  in più.
+- Suppone che le voci siano allineate per ruolo da un episodio
+  all'altro. È il problema del vocabolario del capitolo 30, §1.
+
 - I cinque segnali del §2 li ho scelti io, ragionando sui capitoli
   recenti. Non c'è un argomento che siano tutti, né che siano
   frequenti negli errori veri.

@@ -30,8 +30,11 @@ Restringo il problema al caso che i capitoli usano più spesso.
 
 Una risposta candidata ha alcune derivazioni trovate. Ciascuna usa
 soltanto regole e fatti positivi. Alcuni degli schemi che usa sono, per
-il caso presente, usi a credito. Ogni uso a credito è un debito con
-due esiti. Lo schema regge su questo caso, oppure no.
+il caso presente, usi a credito. Di ciascuno non si sa se lo schema
+regge su questo caso oppure no. Chiamo qui **dubbio** questa incognita
+a due esiti. Il capitolo 28 chiama debito l'insieme dei casi su cui le
+compatibili si dividono. Un dubbio è un caso presente che cade in un
+debito. Dove più sotto scrivo «debito» per brevità, intendo questo.
 
 La risposta è **sostenuta** quando almeno una derivazione ha tutti i
 propri debiti che reggono. Una derivazione è una congiunzione dei suoi
@@ -42,8 +45,9 @@ cui dipende.
 
 ## 2. Due nozioni di titolo, e che cosa sono
 
-Il capitolo 29 dava una definizione, e nel controesempio ne usava
-un'altra. Vanno separate.
+Il capitolo 29 dava una definizione, e mostrava che una scorciatoia
+non la rispetta. La scorciatoia è però una nozione utile per conto
+suo. Vanno separate.
 
 **Titolo in senso largo.** Un insieme S ha titolo se esiste un modo di
 fissare gli altri debiti per cui la risposta cambia al variare di S. È
@@ -84,8 +88,9 @@ derivazioni indipendenti, ciascuna con un debito suo.
 Ne vengono quattro conseguenze.
 
 **Il titolo in senso largo costa poco.** Basta scorrere le dipendenze
-delle derivazioni trovate. È lineare, e per esso il controllo un luogo
-alla volta è esatto. Il capitolo 29 diceva che il controllo esatto è
+delle derivazioni trovate, dopo aver scartato le superflue, che costa
+il quadrato del loro numero. Per esso basta un luogo alla volta,
+purché letto sulle dipendenze e non all'ipotesi corrente. Il capitolo 29 diceva che il controllo esatto è
 esponenziale. Lo è sulla tabella delle combinazioni. Non lo è quando
 si hanno le derivazioni, perché sono loro a dire da che cosa la
 risposta dipende.
@@ -96,13 +101,21 @@ di ogni derivazione. Per una risposta con molte vie sono molti.
 **Il titolo in senso stretto li ordina.** Un debito che da solo fa
 cadere la risposta viene prima. Uno che la fa cadere solo insieme ad
 altri due viene dopo. La grandezza è il più piccolo insieme con titolo
-stretto che lo contiene. Chiamiamola **grado del titolo**. Grado uno,
-il dubbio conta da solo. Grado tre, conta se altre due cose vanno
-storte insieme.
+stretto che lo contiene e da cui non si può togliere niente senza
+perdere il titolo. Chiamiamola **grado del titolo**. Grado uno, il
+dubbio conta da solo. Grado tre, conta se altre due cose vanno storte
+insieme. Senza la clausola «da cui non si può togliere niente» la
+definizione è degenere. Ogni debito avrebbe per grado la robustezza, o
+la robustezza più uno. Trovare il più piccolo di questi insiemi è un
+problema di copertura, difficile in generale, come il capitolo 31, §3,
+diceva della robustezza.
 
-**Robustezza e titolo sono la stessa grandezza letta da due lati.** La
-robustezza di una risposta è il grado più basso fra i suoi debiti. Chi
-calcola l'una ha l'altra. Il capitolo 31 diceva che confermare e
+**Robustezza e titolo sono la stessa funzione su due insiemi di
+base.** Il più piccolo insieme che colpisce ogni derivazione. Il
+capitolo 31 la calcola sulle origini. Qui è calcolata sui dubbi. Le
+due possono differire. Una derivazione senza dubbi può poggiare su
+un'origine sola. La robustezza di una risposta rispetto ai suoi dubbi
+è il grado più basso fra loro. Il capitolo 31 diceva che confermare e
 rivedere guardano lo stesso numero. Ora sono tre. Anche decidere di
 che cosa occuparsi.
 
@@ -115,16 +128,21 @@ contrario può costare una risposta sbagliata.
 Il calcolo del §2 è esatto rispetto alle derivazioni trovate. L'errore
 viene da quelle non trovate, e ha un verso.
 
-- Una derivazione in più non può togliere il titolo largo a nessun
-  debito. Può darlo a debiti nuovi, i suoi.
-- Una derivazione in più può solo alzare il grado di un debito. Chi
-  era critico da solo può non esserlo più, se la nuova via non passa
-  di lì.
+- Una derivazione in più non abbassa mai la robustezza della
+  risposta. A ricerca incompleta la robustezza è sottostimata. È il
+  verso che costa lavoro e non risposte.
+- Il titolo largo di un debito può cambiare nei due versi. Lo perde
+  se una via più corta rende superflue tutte le derivazioni che lo
+  contengono. Lo acquista se stava solo in una derivazione scartata
+  come superflua e una via non trovata passa di lì.
+- Il grado di un singolo debito può scendere, se la nuova via passa
+  per quel debito. Con le vie {a,b}, {a,c}, {a,e}, il debito b ha
+  grado tre. Una via non trovata {b,x} lo porta a due.
 
-Dunque, a ricerca incompleta, **il grado è sottostimato**. I debiti
-sembrano più urgenti di quanto sono. È il verso che costa lavoro e non
-risposte. Per i debiti delle derivazioni trovate l'errore pericoloso
-non c'è.
+Dunque il verso buono vale per la risposta intera e non per i singoli
+debiti. Un debito può sembrare meno urgente di quanto è. La prima
+stesura diceva il contrario, e una revisione l'ha smentita per
+enumerazione, con migliaia di controesempi.
 
 C'è per un'altra via, e il §4 la nomina.
 
@@ -171,8 +189,11 @@ insieme.
 Si divide in tre conti.
 
 **Scrivere.** Ogni passo di una derivazione annota da che cosa
-dipende. È un costo fisso per passo. Il lavoro di registrare è
-proporzionale al lavoro fatto, e non lo cambia di ordine.
+dipende. Annotare i passi immediati è un costo fisso per passo.
+Portare le origini ultime, come si chiede più sotto, non lo è. Ogni
+passo deve unire gli insiemi delle sue premesse, e con più derivazioni
+alternative deve tenerne una famiglia, che può crescere molto. È il
+costo noto dei sistemi che de Kleer descrive.
 
 **Lo spazio.** Cresce con tutto ciò che il sistema ha fatto e letto.
 Non è limitato dal turno, e non può esserlo. Il
@@ -194,7 +215,16 @@ Il conflitto si scioglie separando due momenti.
 Ritirare è aggiungere uno strato che dice «questa origine non vale
 più». Niente altro viene toccato. Quando un prodotto sta per essere
 usato, si guarda se le sue origini valgono ancora. Il costo è il
-numero delle sue origini, e fa parte del lavoro del turno che lo usa.
+numero delle sue origini. Fa parte del lavoro del turno che lo usa, ma
+non è limitato da ciò che il turno apre.
+
+Due cose la verifica all'uso non raggiunge, e chiedono una
+propagazione in avanti dal ritirato. Ciò che è già stato detto, che
+non viene più «usato» e a cui una correzione è dovuta (capitolo 32,
+§4, capitolo 43, §4). E la stazione 11, che si apre quando un sostegno
+viene meno. Per queste il ritiro deve poter trovare ciò che ne
+dipendeva fra le cose dette. Sono poche rispetto a tutto ciò che è
+derivato, e hanno un indice loro.
 
 Perché funzioni servono due cose.
 
@@ -205,13 +235,16 @@ Perché funzioni servono due cose.
   al titolo.
 - **Ogni forma conservata perché rifarla costa porta la data in cui è
   stata fatta.** Un conto, un ordine, una forma compilata. All'uso si
-  guarda quali ritiri sono avvenuti dopo quella data, e si corregge
-  solo per quelli. Il costo è il numero dei ritiri recenti, non la
-  grandezza del conto.
+  guarda quali ritiri sono avvenuti dopo quella data. Correggere solo
+  per quelli chiede di sapere quanti degli episodi contati dipendevano
+  da ciascuno. O lo si è conservato per origine, o lo si trova
+  percorrendo i dipendenti, che è il lavoro che si voleva evitare. Un
+  ordine non si corregge a pezzi.
 
-È la condizione che il capitolo 41, §2, poneva per l'unicità della
-struttura. Ogni conto deve potersi rifare dai registri. Qui si
-aggiunge come farlo senza rifarlo ogni volta.
+Questo è più debole della condizione del capitolo 41, §2. Là un conto
+conservato decade con le sue dipendenze. Qui, fra il ritiro e l'uso,
+il conto resta com'era e si sa soltanto che è da controllare. È un
+compromesso, e i suoi costi restano aperti. Non è una soluzione.
 
 Il lavoro rimandato non scompare. Ciò che non viene mai usato resta
 non verificato, e può restarlo. Ciò che conviene rivedere per intero,
@@ -227,10 +260,13 @@ visibile, e non deve toccare a chi legge ricordarsi di controllare.
 ## 6. Che cosa cambia nei capitoli precedenti
 
 - **Capitolo 29, §5.** Il controllo esatto del titolo non è
-  esponenziale quando si hanno le derivazioni. La versione comoda è
-  sbagliata per il titolo stretto ed è giusta per quello largo. La
-  frase «in generale il titolo va stimato» va ristretta ai casi del
-  §4.
+  esponenziale quando si hanno le derivazioni. La versione comoda, un
+  luogo alla volta all'ipotesi corrente, coincide con il titolo
+  stretto dei singoli e non si estende agli insiemi. Per il titolo
+  largo basta un luogo alla volta letto sulle dipendenze. La frase «in
+  generale il titolo va stimato» resta vera per i casi del §4, che
+  sono la maggior parte di quelli del capitolo 29. Il titolo stretto
+  vale come ordine. Non autorizza a ignorare i dubbi di grado alto.
 - **Capitolo 31, §3.** La robustezza riceve un secondo uso. Ordina i
   dubbi.
 - **Capitolo 32, §1.** La seconda condizione, sui luoghi derivati,

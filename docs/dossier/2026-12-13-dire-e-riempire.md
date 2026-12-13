@@ -133,6 +133,28 @@ indici. Il [capitolo 44](2026-12-13-titolo-e-robustezza.md), §5, dice
 che lo spazio non è il vincolo. Lo è che nessun indice venga percorso
 per intero in un turno.
 
+### 4.1 Riserve dopo una revisione indipendente
+
+- Il secondo indirizzo è necessario e non sufficiente. Dà il
+  ritrovamento. Il capitolo 33 rivisto mette la differenza fra leggere
+  e dire nella selezione, e dice che la classe delle forme equivalenti
+  non ha un confine dato. «Con quello, vale» era troppo.
+- «La forma più usata» confonde due conti che il ventiduesimo testo e
+  il capitolo 33, §4, tengono distinti. Quante volte una forma è
+  comparsa, e quante è stata scelta quando un'altra era possibile.
+  Conta il secondo.
+- La tabella del §2 omette due sorgenti, l'interlocutore e il mondo, e
+  il ripiego su un antenato del capitolo 33.
+- «Gli schemi che contengono una parola sono pochi» è falso per le
+  parole frequenti. L'indirizzo per contenuto ha lo stesso problema.
+- Riprendere le parole dell'altro non conviene quando il suo termine è
+  sbagliato, o è proprio ciò di cui chiede.
+- La colpa che il §3 attribuisce alla fusione di due forme non è una
+  riga della tabella del capitolo 31. Una reazione inattesa differisce
+  per molte cose insieme, e serve un caso che ne isoli una.
+- Conservare la forma con il contenuto è una richiesta dei capitoli 30
+  e 34 sugli episodi, più che della voce 5 del capitolo 38.
+
 ## 5. Che cosa cambia nei capitoli precedenti
 
 - **Capitolo 33, §1.** La simmetria fra leggere e dire non è una

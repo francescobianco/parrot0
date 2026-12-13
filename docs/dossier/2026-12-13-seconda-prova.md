@@ -123,10 +123,11 @@ che per un'azione che si disfa si dicono entrambi i rami. Al turno 2
 le due regole si applicano insieme e danno esiti diversi.
 
 L'ordine è questo. La tabella del capitolo 50 vale dove la dominanza
-tace. Se provare da soli non fa cadere niente di ciò che l'utente ha
-detto, e andare dal meccanico fa cadere «non spendere», si consiglia
-di provare. La reversibilità serve solo quando nessun insieme contiene
-l'altro.
+tace. La dominanza, dopo la correzione del capitolo 47, è il caso in
+cui uno dei due errori non fa cadere niente. Qui è così. Provare da
+soli a vuoto non fa cadere niente di ciò che l'utente ha detto, e
+andare dal meccanico fa cadere «non spendere». Si consiglia di
+provare. La reversibilità serve negli altri casi.
 
 Resta la riserva che entrambi i lettori hanno fatto. Che una
 regolazione si disfi non è fra le sei cose tenute. Un sistema senza

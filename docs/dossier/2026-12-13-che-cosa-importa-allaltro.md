@@ -1,7 +1,7 @@
 # 47. Che cosa importa all'altro
 
 > **Statuto.** Quarantasettesimo testo della serie. Affronta un punto
-> che tre capitoli hanno rimandato con la stessa frase. La posta, cioè
+> che tre capitoli hanno rimandato. La posta, cioè
 > quanto vale per chi deve decidere un esito rispetto a un altro. Lo
 > lasciavano aperto il [ventunesimo testo](2026-12-13-origine-del-compito.md),
 > il [capitolo 36](2026-12-13-quando-la-regola-non-decide-sempre.md),
@@ -16,8 +16,8 @@ un dubbio quando una decisione ne dipende. Non dice quanto. Due dubbi
 possono cambiare entrambi una decisione, e uno riguardare il colore di
 una copertina e l'altro un treno perso.
 
-Il capitolo 36 arrivava allo stesso punto da un'altra parte. Sette
-volte su dieci il banco è aperto. Chi può aspettare dieci minuti si
+Il capitolo 36 arrivava allo stesso punto da un'altra parte. Una cosa
+che riesce sette volte su dieci. Chi può aspettare dieci minuti si
 regola in un modo. Chi perde il treno in un altro. Il conto è lo
 stesso. Cambia ciò che è in gioco.
 
@@ -58,9 +58,10 @@ forse no, se è l'ultimo. Buttare un impasto non si disfa. Tenerlo un
 altro giorno sì.
 
 Che un atto si possa disfare è conoscenza sul mondo, della specie che
-si impara. L'[indagine](../../kb/core/inquiry.p0) dichiara già la
-preferenza che ne segue. Un'osservazione sicura prima di un'azione
-irreversibile.
+si impara. L'intestazione dell'[indagine](../../kb/core/inquiry.p0)
+riporta la richiesta del piano di preferire un'osservazione o una
+prova all'azione irreversibile. Il file dichiara le azioni che
+separano i mondi candidati.
 
 Si lega a una regola che la serie ha per tutt'altro. Il
 [capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md),
@@ -70,14 +71,21 @@ ritarda. Un filtro sbagliato acceca.
 > **Un'azione che si può disfare è un ordine. Un'azione irreversibile
 > è un filtro sul futuro.**
 
-La stessa prudenza vale. A parità del resto, prima ciò che lascia
-aperte più strade.
+È un'analogia, non una derivazione. La stessa prudenza vale. A parità
+del resto, prima ciò che lascia aperte più strade.
 
 ## 3. Quando si può decidere senza pesi
 
 Davanti a una risposta incerta ci sono due modi di sbagliare.
 Consigliare di sì quando era no, e di no quando era sì. Per ciascuno
-si può leggere, nel contesto dell'altro, che cosa cadrebbe.
+si può leggere, nel contesto dell'altro, che cosa cade per colpa del
+consiglio. Cioè che cosa cade con l'azione sbagliata e non sarebbe
+caduto, nello stesso stato del mondo, con quella giusta.
+
+Il [ventiduesimo testo](2026-12-13-pertinenza-e-scelta.md), §3, aveva
+già la proposizione che segue, e il consiglio di dare entrambe le
+informazioni quando non decide. Qui è applicata agli impegni
+dell'altro.
 
 **Proposizione.** Se tutto ciò che cade con il primo errore cade anche
 con il secondo, il secondo errore non costa meno del primo, qualunque
@@ -91,15 +99,22 @@ minore della somma su una sua parte. □
 e rischia di trovare il banco chiuso perde, andando, un viaggio. Non
 andando, perde il libro per oggi. Se ha detto che il libro gli serve
 per l'esame di domani, non andare fa cadere l'esame e andare a vuoto
-no. I due insiemi non sono uno dentro l'altro, e la proposizione tace.
-Se invece ha detto che passa di lì comunque, andare a vuoto non fa
-cadere niente. Decide senza numeri.
+no. I due insiemi, il viaggio da una parte e il libro con l'esame
+dall'altra, non sono uno dentro l'altro, e la proposizione tace. Se
+invece ha detto che passa di lì comunque, andare a vuoto non fa cadere
+niente. Decide senza numeri.
 
-Tre esiti sono possibili.
+La proposizione confronta i costi. Non dice quanto è probabile
+ciascun errore. Un errore che costa meno ma capita molto più spesso
+può pesare di più. Si decide senza pesi e senza frequenze in un caso
+solo. Quando uno dei due errori non fa cadere niente.
+
+Quattro esiti sono possibili.
 
 | Che cosa cade nei due errori | Che cosa si può fare |
 |---|---|
-| Un insieme contiene l'altro | Consigliare contro l'errore più costoso. Nessun peso serve |
+| Uno dei due non fa cadere niente | Consigliare l'azione che rischia solo quello. Né pesi né frequenze servono |
+| Un insieme contiene l'altro, e nessuno è vuoto | L'ordine dei costi è noto. La scelta dipende ancora da quanto è probabile ciascun errore, ed è il conto del capitolo 36 |
 | Nessuno dei due contiene l'altro, e uno solo ha cose che non si rimettono | Dire entrambi, segnalando ciò che non si rimette. Proporre prima l'azione che si può disfare |
 | Nessuno dei due contiene l'altro, e non c'è differenza di reversibilità | Dire entrambi con ciò che ciascuno fa cadere. Decide l'altro, che conosce i propri pesi |
 
@@ -110,8 +125,10 @@ capitolo 28, con le conseguenze al posto delle premesse.
 
 ## 4. Che cosa la posta cambia nel resto
 
-La posta, letta così, è una grandezza ordinale e parziale. Basta a
-regolare quattro cose che i capitoli lasciavano fisse.
+La posta, letta così, è una grandezza ordinale e parziale. Dà un
+verso a quattro cose che i capitoli lasciavano fisse. Non dà i
+numeri. Quanti bit di margine, quanto è «di più» fra due insiemi che
+non si contengono, restano misure da imparare.
 
 **Il margine di una soglia.** Il capitolo 36 e il
 [capitolo 45](2026-12-13-somiglianze-senza-nome.md) chiedono che una
@@ -135,7 +152,9 @@ la decisione che fa cadere di più.
 
 ## 5. Da dove vengono gli impegni dell'altro
 
-Per le quattro vie del capitolo 43, §2.
+Per vie simili a quelle del capitolo 43, §2, che sono detto, mostrato,
+ricevuto e prestato. Qui la terza non serve, e se ne aggiunge una dal
+ventunesimo testo.
 
 - **Li ha detti.** «Ho una riunione alle nove.»
 - **Li ha mostrati.** Ha chiesto tre volte dello stesso treno.
@@ -173,6 +192,17 @@ che cadono.
 da un treno. La lettura per classe ne dà una parte. Il resto si scopre
 quando l'altro corregge. «No, non è per la riunione. È che non voglio
 guidare di notte.»
+
+### 6.1 Che cosa è cambiato rispetto alla prima stesura
+
+Una revisione indipendente ha trovato che la tabella del §3 non
+seguiva dalla proposizione. L'inclusione ordina i costi e non decide
+il consiglio, perché ignora le frequenze dei due errori. Decide solo
+l'insieme vuoto, che è la dominanza nel senso di Wald. L'esempio del
+libro usava già, senza dirlo, gli insiemi di ciò che cade per colpa
+del consiglio, e ora la definizione lo dice. La proposizione era nel
+ventiduesimo testo. L'inclusione vale fra gli insiemi noti, in gran
+parte prestati per classe. Una dipendenza non vista la rompe.
 
 ## 7. Precedenti e debiti
 

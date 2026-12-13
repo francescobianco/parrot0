@@ -57,8 +57,12 @@ somma dei bit delle voci comuni. Una voce rara pesa molto. Una comune
 quasi niente.
 
 Lo stesso capitolo dà la soglia. Scegliere un episodio fra n costa
-log₂ n bit. Un episodio vicino va creduto quando ciò che condivide
-con il caso supera quel costo con un margine. Altrimenti fra tanti
+log₂ n bit. Un episodio vicino va creduto simile quando ciò che
+condivide con il caso supera quel costo con un margine. Simile, non
+predittivo. La soglia dice che la somiglianza non è un caso. Non dice
+che le voci comuni siano quelle da cui l'esito dipende. L'esito di un
+episodio è un caso solo, e per il capitolo 36 non basta a tenere una
+distinzione. Altrimenti fra tanti
 episodi uno che somiglia per caso si trova sempre. È il termine
 log₂ m del capitolo 36, con gli episodi al posto delle distinzioni.
 
@@ -76,13 +80,14 @@ lo vieta.
 
 Non serve. Ogni voce del caso ha un indirizzo, e a quell'indirizzo
 stanno gli episodi che la contengono. Si parte dalle voci più rare del
-caso, che hanno i cassetti più piccoli e i bit più alti. Un episodio
-che non condivide nessuna voce rara non può superare la soglia. Le
-voci comuni, che hanno cassetti enormi, si possono non aprire.
+caso, che hanno i cassetti più piccoli e i bit più alti. È il modo di
+cercare del capitolo 32, §1. Ci si può fermare quando la somma dei bit
+delle voci non ancora aperte è sotto la soglia. Da lì in poi nessun
+episodio nuovo può superarla. I cassetti non aperti sono una ricerca
+interrotta, e lasciano il loro residuo.
 
-Il costo è la somma dei cassetti delle voci rare del caso. Dipende da
-ciò che il turno porta. È l'unica operazione di questa serie in cui la
-disuguaglianza delle frequenze aiuta invece di pesare.
+Il costo è la somma dei cassetti aperti. Dipende da ciò che il turno
+porta.
 
 ## 4. Un conto
 
@@ -113,9 +118,25 @@ Tre modi di rispondere.
 
 Che cosa si legge.
 
-**Il vicino in bit risponde prima.** Con pochi episodi risponde a metà
-in più dei casi rispetto alle regole formate, senza sbagliare di più.
-È la rigidità dei primi tempi, ridotta.
+**Il vicino in bit risponde prima.** Con trenta episodi risponde in
+venti punti in più dei casi rispetto alle regole formate, senza
+sbagliare di più.
+
+Una revisione ha mostrato che il confronto, così, è deciso dalla
+costruzione. Le regole chiedono tre episodi e il vicino uno. Con una
+regola formata da un episodio solo, a trenta episodi si risponde nel
+93% dei casi con il 73% di giusti. Il «prima» è dunque il fattore r
+del [capitolo 40](2026-12-13-quanto-bisogna-leggere.md), formare da un
+caso, e non una proprietà della somiglianza. Ciò che il peso in bit dà
+davvero è precisione a parità di copertura. 56% di risposte con l'89%
+di giuste, contro 63% e 76% per una regola da due episodi.
+
+Altre tre cose non dichiarate. L'esito nel mondo simulato è uno fra
+due, e chi tira a caso fa 50%. A trenta episodi un quinto delle
+risposte del vicino viene da un episodio di un'altra specie, e il
+margine di tre bit non basta a escluderle. Con sette bit risponde nel
+37% dei casi e sbaglia una volta su cento. E le voci proprie non sono
+esclusive. Un quinto è condiviso da più specie.
 
 **Il vantaggio si chiude.** A tremila episodi i due modi coincidono.
 Le classi, alla fine, vengono formate. L'antenato al momento serve
@@ -140,7 +161,7 @@ Nella struttura della serie una parola ha un profilo. L'insieme dei
 posti che ha occupato. Due parole che hanno occupato gli stessi posti
 hanno qualcosa in comune, e il
 [sedicesimo testo](2026-11-15-schemi-di-formazione.md) ne fa una
-mossa, il ruolo. Formare il ruolo richiede una decisione. Prima di
+mossa, la classe. Formare la classe richiede una decisione. Prima di
 quella decisione, la sovrapposizione dei profili è già lì, e si misura
 con la stessa moneta. Un posto raro condiviso vale molto.
 
@@ -158,11 +179,14 @@ Un vicino trovato così è una proposta. Tre regole dei capitoli
 precedenti dicono che farne.
 
 **Ordina, non esclude.** È la regola del capitolo 32, §3.1. Il vicino
-dice da dove cominciare.
+dice da dove cominciare. La soglia però è un filtro, e come ogni
+filtro va registrata come perdita. Gli episodi sotto soglia restano
+candidati non guardati.
 
 **È un uso a credito dichiarato.** Rispondere con l'esito di un
-episodio simile è usare un antenato formato da due casi. Il debito è
-tutto ciò che i due casi non condividono. La risposta lo deve dire.
+episodio simile è usare un antenato formato da due casi. Il debito è,
+come minimo, ciò che l'episodio conservato aveva e il caso presente
+non ha. La risposta lo deve dire.
 «In un caso simile è andata così. Somigliava per questo e per
 questo.»
 
