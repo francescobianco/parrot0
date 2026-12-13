@@ -533,6 +533,13 @@ osservata è una sola e riguarda le dipendenze di un consiglio dato.
 Ciò che distingue il sistema descritto non è che cosa risponde a un
 turno, ma che cosa gli resta dopo.
 
+Cinquantasettesimo testo,
+[`2026-12-13-dove-la-differenza-non-ce.md`](2026-12-13-dove-la-differenza-non-ce.md).
+Prova mirata con criteri scritti prima: quattro lettori, due senza i
+capitoli, tutti soddisfano i criteri. Ritira il caso del capitolo 56.
+Sulla carta si confronta solo la condotta, e lì teoria e modello
+prudente coincidono. Ciò in cui differirebbero chiede di costruire.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica

@@ -186,7 +186,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Quindici capitoli scritti dopo questa pagina riprendono
+**Seguito.** Sedici capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -245,6 +245,11 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   differenza osservata riguarda le dipendenze di ciò che si è detto.
   Ciò che è proprio della teoria è quello che resta dopo un turno, non
   la risposta al turno.
+- Il [capitolo 57](2026-12-13-dove-la-differenza-non-ce.md) corregge
+  il 56 con una prova mirata. Con la conversazione davanti, un lettore
+  senza capitoli fa tutto ciò che la teoria chiede. La differenza
+  attesa sta in ciò che dura oltre una conversazione, e sulla carta
+  non si prova.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
