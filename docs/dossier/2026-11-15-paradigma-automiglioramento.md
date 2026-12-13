@@ -489,6 +489,13 @@ La misura è la scelta, a ogni uso, di un punto della lista dei
 candidati. Senza esperienza la sceglie la posta. Quanti esiti servono
 per impararla, e da dove vengono senza un interlocutore.
 
+Cinquantunesimo testo,
+[`2026-12-13-seconda-prova.md`](2026-12-13-seconda-prova.md). Una
+storia scritta da chi non conosce la teoria, percorsa da due lettori
+indipendenti. Concordano dove c'è una richiesta, divergono dove
+l'utente riferisce senza chiedere. Due regole: prima la dominanza poi
+la reversibilità, e quando un resoconto obbliga.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica

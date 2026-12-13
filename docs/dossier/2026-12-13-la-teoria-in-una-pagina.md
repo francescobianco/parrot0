@@ -186,7 +186,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Nove capitoli scritti dopo questa pagina riprendono
+**Seguito.** Dieci capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -224,6 +224,10 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 - Il [capitolo 50](2026-12-13-le-misure-prima-dellesperienza.md) dice
   che cosa fa il sistema prima di avere le misure. La misura è scelta
   a ogni uso, e senza esperienza la sceglie la posta.
+- Il [capitolo 51](2026-12-13-seconda-prova.md) ripete la prova con
+  una storia scritta da altri e due lettori indipendenti. Su una
+  richiesta esplicita con dipendenze registrate le risposte
+  coincidono. Su ciò che non è stato chiesto no.
 
 La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
 
