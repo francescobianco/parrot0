@@ -142,8 +142,17 @@ Il primo testo lo chiamava il problema più profondo. Un vettore mai
 visto ma vicino a uno visto segue lo stesso percorso. Un simbolo non
 ha vicini.
 
-Che cosa ha messo la serie al posto della vicinanza? Tre cose, e
-nessuna è una grandezza continua.
+Che cosa ha messo la serie al posto della vicinanza? L'[ottavo
+testo](2026-11-15-ipotesi-scomoda.md), §3, ha già dato la risposta di
+principio. Due cose sono simili quando hanno antenati comuni
+nell'ordine degli schemi, e ciò che si impara da un caso passa a ciò
+che condivide con esso degli antenati. Somiglianza, grado, pertinenza
+e propagazione sono domande rivolte a un solo ordine. Quel testo
+poneva una condizione, l'unicità della struttura. Nessuna seconda
+struttura deve rispondere per conto proprio a una di quelle domande.
+
+I capitoli da 28 in poi hanno aggiunto tre modi di interrogare
+quell'ordine. Nessuno è una grandezza continua.
 
 | Ciò che la vicinanza dà | Il surrogato | Dove |
 |---|---|---|
@@ -167,6 +176,13 @@ solo per ciò che era presente negli episodi.
 
 Non credo che la teoria, così com'è, chiuda questo punto. Lo tiene
 aperto con un nome.
+
+C'è poi una verifica che i capitoli recenti devono a quello antico.
+Hanno introdotto registri, conti, robustezze, carichi. Se ciascuno
+diventa una tabella a parte, l'ipotesi scomoda dell'ottavo testo
+ritorna. Più oggetti che possono non accordarsi. Il
+[capitolo 41](2026-12-13-la-teoria-in-una-pagina.md) fa il controllo,
+grandezza per grandezza.
 
 ### 3.3 Molti vincoli insieme
 

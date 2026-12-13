@@ -1,0 +1,242 @@
+# 41. La teoria in una pagina
+
+> **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
+> Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
+> cosa è argomentato e che cosa è solo assunto, e fa un controllo che
+> i capitoli recenti dovevano
+> all'[ottavo testo](2026-11-15-ipotesi-scomoda.md). I capitoli 28–32
+> sono stati corretti dopo una revisione indipendente. I capitoli
+> 33–37 erano in revisione mentre scrivevo, e ciò che ne riporto può
+> cambiare.
+
+Il [capitolo 27](2026-12-13-stop-and-go.md) chiedeva di fermarsi a
+studiare finché non si fosse descritto un giro intero senza lasciare
+all'autore una scelta decisiva. Tredici capitoli dopo conviene vedere
+che cosa c'è in mano.
+
+## 1. La pagina
+
+**Che cosa si vuole.** Un sistema che ragioni in modo paragonabile a
+un modello di frontiera, la cui conoscenza sia tutta in una forma che
+il sistema stesso può leggere, correggere e ritirare.
+
+**L'idea.** Capire, ricordare, ragionare, chiedere, dire e imparare
+sono un atto solo. Riempire un luogo aperto da una sorgente, tenendo
+scritto da dove viene il riempitivo. Cambiano la sorgente e il piano a
+cui si lavora. Al primo piano si leggono frasi. Al secondo si leggono
+episodi, e ne escono schemi. Al terzo si leggono formazioni, e ne
+escono modi di imparare.
+
+**Che cosa muove il sistema quando niente si arresta.** Ogni schema
+formato dice più dei casi da cui viene. L'esperienza lascia in piedi
+più regole, e lo schema in uso è una di loro. Dove quelle regole si
+dividono c'è un debito. Quando un caso presente cade lì, l'uso è a
+credito, e il caso che pagherebbe il debito ha una forma calcolabile.
+È l'esperienza da cercare.
+
+**Che cosa lo trattiene.** Un dubbio merita lavoro solo se una
+decisione in corso ne dipende. Merita il tempo di un altro solo se la
+decisione è sua, la memoria tace e l'altro può saperlo. Tutto il resto
+resta aperto con una forma, e una frase qualsiasi può chiuderlo più
+tardi.
+
+**Che cosa lo fa migliorare.** Ogni formazione è registrata con i suoi
+casi e il suo esito. Le formazioni fallite si leggono come episodi.
+Ciò che accompagna i fallimenti più spesso dei successi diventa una
+cautela. Una lezione dell'interlocutore dà subito ciò che il conto
+darebbe dopo molti casi.
+
+**Che cosa lo tiene veloce.** Il lavoro di un turno deve dipendere da
+ciò che il turno apre. L'esperienza ordina i candidati e non ne
+esclude nessuno. Ogni ricerca termina e lascia scritto dove si è
+fermata.
+
+**Che cosa è fisso.** Otto cose, nessuna delle quali contiene una
+parola o un fatto. Il formato, le due operazioni, l'economia, il
+rientro, e quattro obblighi di conservazione. Tutto il resto è dato.
+Ciò che è scritto a mano vale come una lezione dell'autore non ancora
+messa alla prova.
+
+**Che cosa si promette.** Ragionamento paragonabile, su ciò che si
+impara strada facendo e deve restare. Non l'estensione di ciò che un
+modello ha letto. La scala raggiungibile è quella della lingua che
+incontra una persona.
+
+## 2. Il controllo dovuto all'ottavo testo
+
+L'ottavo testo aveva mostrato che somiglianza, grado, pertinenza e
+propagazione possono essere domande rivolte a una sola struttura,
+l'ordine degli schemi con i loro sostegni. E aveva posto una
+condizione. Qualunque seconda struttura che risponda per conto proprio
+a una di quelle domande fa tornare il rischio di più oggetti che non
+si accordano.
+
+I capitoli 28–40 hanno introdotto una dozzina di grandezze. Per
+ciascuna va chiesto se è una lettura della struttura unica, arricchita
+dalla registrazione del capitolo 38, o una tabella a parte.
+
+| Grandezza | Capitolo | Di che cosa è una lettura | Giudizio |
+|---|---:|---|---|
+| Regole compatibili, debito | 28 | I casi registrati di uno schema e l'ordine sopra di lui | Lettura |
+| Uso a credito | 28 | Il caso presente contro le compatibili | Lettura |
+| Titolo | 28, 29 | Le derivazioni dell'obbligo sotto riempitivi alternativi | Lettura, ma costosa. La stima che la sostituisce rischia di diventare una struttura sua |
+| Campo di un episodio | 30 | Ciò che la lettura ha collocato insieme | Lettura, se la collocazione è registrata |
+| Robustezza | 31 | Le origini dei sostegni | Lettura |
+| Registro degli esiti per specie di debito | 31 | Le formazioni registrate con il loro esito, contate | Lettura, **se resta un conto fatto quando serve**. Una tabella aggiornata a parte è una seconda struttura |
+| Ordine dei candidati | 32 | Gli usi registrati di ogni schema, contati | Come sopra |
+| Residuo di una ricerca | 32 | Un luogo aperto | Lettura |
+| Forme compilate | 32 | Derivazioni conservate, con le loro dipendenze | Lettura, se decadono con le sorgenti. È la condizione del settimo testo |
+| Carico dei luoghi aperti | 33 | I luoghi aperti nel campo dell'altro | Lettura di un modello dell'altro, che la serie non ha ancora costruito per intero |
+| Registro delle convenzioni di espressione | 33 | Gli usi letti, contati per occasione | Come il registro del 31 |
+| Conto per casella | 36 | Gli episodi di una classe, contati | Lettura |
+| Copertura | 40 | Gli usi che trovano uno schema | È una misura di chi osserva. Non sta nel sistema |
+
+Il controllo passa a una condizione, e la stessa condizione compare
+quattro volte.
+
+> **Ogni conto deve poter essere rifatto dai registri.** Un numero
+> conservato perché rifarlo costa è una forma compilata. Deve portare
+> le proprie dipendenze e decadere con esse.
+
+Se un ritiro toglie dieci episodi e il conto che li comprendeva resta
+com'era, il sistema ha due strutture che non si accordano. È
+esattamente il caso che l'ottavo testo temeva, e la teoria recente lo
+rende facile da produrre. Nessun capitolo lo aveva detto.
+
+Due righe non passano pulite.
+
+**Il titolo.** Calcolarlo esattamente costa troppo. Stimarlo vuol dire
+avere un secondo modo di rispondere a «conta?», che può sbagliare in
+silenzio.
+
+**Il modello dell'altro.** Il carico del capitolo 33 e il titolo a
+chiedere del 28 leggono ciò che l'altro sa e ciò che deve decidere. Il
+[ventitreesimo testo](2026-12-13-prospettiva-altrui.md) dice come
+tenerlo. Nessun capitolo recente dice come si forma e si corregge con
+gli stessi strumenti del resto. È il lavoro teorico più evidente fra
+quelli rimasti.
+
+## 3. Che cosa è dimostrato, che cosa no
+
+| Affermazione | Capitolo | Statuto |
+|---|---:|---|
+| Con soli casi favorevoli e regole congiuntive, le compatibili concordano esattamente sui casi che soddisfano il genitore prudente | 28 | Dimostrato, e controllato per enumerazione da due programmi indipendenti |
+| Un caso contrario dice quale condizione conta solo se differisce in una cosa | 28 | Dimostrato nello stesso modello |
+| Trascurare un insieme di luoghi senza titolo non cambia la risposta | 29 | Segue dalla definizione. Il controllo a un luogo alla volta è sbagliato, con controesempio |
+| L'impedimento vero è sempre fra le candidate | 30 | Dimostrato sotto ipotesi forti. Uno solo, presente, conservato |
+| Le voci estranee cadono a velocità esponenziale | 30 | Dimostrato per voci indipendenti. Lento per le voci rare |
+| La robustezza è un minimo insieme di ritiri | 31 | Definizione. Riguarda le dipendenze note |
+| Una prova positiva compilata non contrae debiti propri | 32 | Dimostrato. Falso per prove che poggiano su assenze |
+| Una distinzione conviene quando risparmia più di quanto costa nominarla | 36 | Argomentato. La relazione con la stima del 30 è dimostrata nel modello |
+| Imparare da un caso vale un fattore e non un ordine | 40 | Dimostrato in un modello a soglia, controllato per conto diretto |
+| Le specie di debito sono un repertorio chiuso | 28 | **Ipotesi**, da controllare mossa per mossa |
+| Ogni stato intermedio si può dire | 29 | **Requisito**, mostrato su quattro stazioni |
+| L'attesa basta come indirizzo | 32 | **Solo per attese semplici** |
+| Il nucleo ha otto voci e nessun'altra | 38 | **Argomentato** con un criterio sufficiente e non necessario |
+| Le condizioni si possono imparare in numero sufficiente leggendo | 39 | **Assunzione portante.** Niente la sostiene se non l'esempio delle persone, che hanno anche un mondo |
+| Le somiglianze che servono vengono nominate in tempo | 39 | **Aperta.** È il punto in cui la teoria è più esposta dal primo testo |
+
+Le ultime due righe sono la teoria. Tutto il resto è ciò che serve
+perché, se quelle due reggono, il sistema lo sappia sfruttare.
+
+## 4. Le fasi del capitolo 27, a che punto sono
+
+| Fase | Che cosa chiedeva | Sulla carta |
+|---:|---|---|
+| 1 | Riconoscere da sé il caso che distinguerebbe due spiegazioni | Fatto dentro una classe fissata di regole (28). Restano scelte dell'autore la classe, quale schema è in uso, e la mossa che ha formato lo schema |
+| 2 | Scrivere il giro intero | Scritto dalla stazione 3 in poi (29). **Non chiuso.** All'ingresso e alla formazione resta qualcuno che sa dove guardare |
+| 3 | Imparare dalla prosa ordinaria | Descritto che cosa un testo offre e che cosa tenere (34). Non descritto il ritmo (40 dà solo la forma) |
+| 4 | Correggere il modo di imparare | Unificato in una regola sola per sei cautele, con una misura della regia esterna (31). Le coordinate sono un elenco nostro |
+| 5 | Efficienza, risposta aperta, filo a distanza | Principio e condizioni (32, 33). La condizione sui luoghi derivati è la più incerta |
+| 6 | Confronto con un modello di frontiera | Disegno del confronto e della seconda condizione di riuscita (37), ragione del profilo atteso (39), limite dichiarato dell'obiettivo (40) |
+
+Il criterio del capitolo 27 per finire la fase di studio non è
+soddisfatto. Lo impedisce la fase 2. Due passaggi chiedono ancora che
+qualcuno sappia già dove guardare.
+
+## 5. I problemi teorici rimasti, in ordine
+
+L'ordine è per quanto bloccano il resto.
+
+1. **La mossa di formazione.** Da un episodio, quale delle sette mosse
+   proporre e su che cosa. La serie ha condizioni e misure apprese al
+   terzo piano, e un seme prudente. Non ha un racconto, sulla carta,
+   di come dalla frase su Roma si arrivi a proporre proprio uno
+   scambio fra due relazioni.
+2. **L'ingresso.** Che due porzioni di un turno riprendano gli stessi
+   ruoli è una caratteristica relazionale. Il capitolo 30 la lascia
+   fuori.
+3. **Il modello dell'altro**, formato e corretto con gli stessi
+   strumenti. Vedi §2.
+4. **La stima del titolo**, con un errore che abbia un verso
+   preferito e che si veda.
+5. **Registrare tutto e lavorare in proporzione al turno.** Il
+   capitolo 38 dichiara di non aver mostrato che i due requisiti
+   stiano insieme.
+6. **Le somiglianze non nominate.** Vedi §3.
+7. **Le eccezioni con più cause, e le caratteristiche che sono
+   rapporti.** Capitolo 30, §7.
+
+I primi due sono lo stesso problema visto da due lati. Finché non
+hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
+storie che conosciamo e avrebbe bisogno di noi per le altre.
+
+## 6. Che cosa farebbe cadere la teoria
+
+Una teoria che non dice come può fallire non è stata finita. Cinque
+esiti la smentirebbero, e sono distinguibili.
+
+| Che cosa si osserverebbe | Che cosa vorrebbe dire | Capitolo |
+|---|---|---:|
+| La copertura si appiattisce presto leggendo | Gli schemi formati sono troppo bassi. Ne servono troppi | 40 |
+| La copertura cresce ma le prove per variazione falliscono | Il sistema resta rigido. Le classi non coprono le somiglianze | 37, 39 |
+| Il tempo per frase cresce con ciò che si sa | Il lavoro non è proporzionale al turno | 32 |
+| Il grado della regia non scende fra un apprendimento e il successivo, a sistema fermo | Il terzo piano non impara | 31, 37 |
+| Una capacità messa nei dati viene riscritta nel nucleo per necessità, più volte | Il criterio del regresso non basta. La divisione fra nucleo e dati è sbagliata | 38 |
+
+Nessuno di questi esiti si può osservare oggi. Tutti e cinque
+diventano osservabili appena un giro gira su testi veri con le
+formazioni registrate.
+
+## 7. Che cosa fare per primo, quando si costruirà
+
+Non è un piano. È l'ordine che segue dalle dipendenze fra i capitoli.
+
+1. **Gli obblighi di conservazione.** Origine, dipendenze, formazione,
+   luoghi aperti, residui, ritiro come strato. Vengono prima di
+   qualunque capacità che impari, perché ciò che si forma senza
+   registrazione non si potrà controllare dopo.
+2. **Lo statuto del seme.** Ogni schema scritto a mano riceve
+   un'origine. Costa poco e rende misurabile quanto il sistema dipende
+   dal suo autore.
+3. **Le tre misure del capitolo 40.** Copertura, arresti che diventano
+   formazioni, tempo per frase. Dicono se la scala è praticabile prima
+   di investire nel resto.
+4. **Il controllo d'uso a credito su una sola mossa**, con la
+   richiesta alla memoria e i suoi esiti.
+5. **Il confronto del capitolo 37**, sulle famiglie in cui la teoria
+   promette.
+
+Ogni passo va giudicato con la regola che il progetto si è dato. È
+nella direzione giusta se aumenta ciò che il sistema vede e la sua
+capacità di decidere.
+
+## 8. Una nota sul metodo
+
+Il revisore dei capitoli 28–32 ha trovato quindici errori di sostanza
+e dieci cose presentate come nuove che la serie aveva già. Le tabelle
+numeriche erano tutte giuste. Gli errori erano nelle definizioni e
+nelle frasi di raccordo, cioè dove nessun conto obbligava a essere
+precisi.
+
+Ne tengo due lezioni, perché riguardano anche il sistema di cui la
+serie parla.
+
+**Chi scrive una teoria e ne controlla da sé la coerenza fa un uso a
+credito.** I casi su cui la teoria è stata formata sono quelli che
+l'autore aveva in mente. Il revisore è un caso che differisce.
+
+**Una serie lunga dimentica sé stessa.** Dieci risultati rifatti senza
+citarli sono dieci richieste alla memoria non fatte. Il capitolo 28
+chiede al sistema di interrogare la propria memoria prima di formare.
+L'autore non l'aveva fatto.
