@@ -200,8 +200,13 @@ l'elenco.
   ottiene per conto, dagli episodi conservati. Quella fra cose mai
   collocate resta fuori.
 
-Il punto 7 non è stato ripreso. La tabella del §3 e quella del §2
-vanno lette con queste aggiunte.
+- Il [capitolo 46](2026-12-13-riuscire-senza-avere-ragione.md)
+  affronta il punto 7 e l'arresto che non avviene. Una lettura
+  riuscita ha un debito di ricerca e lascia segnali. Le eccezioni con
+  più cause si raggruppano per ciò che condividono. I rapporti fra
+  voci della stessa specie costano pochi casi in più.
+
+La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
 
 ## 6. Che cosa farebbe cadere la teoria
 

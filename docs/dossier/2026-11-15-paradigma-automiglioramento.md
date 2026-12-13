@@ -457,6 +457,12 @@ Per un caso che nessuno schema prende, ogni episodio conservato offre
 un antenato. La somiglianza si misura in bit condivisi e si cerca
 dalle voci rare. Riduce la rigidità dei primi tempi e non la chiude.
 
+Quarantaseiesimo testo,
+[`2026-12-13-riuscire-senza-avere-ragione.md`](2026-12-13-riuscire-senza-avere-ragione.md).
+Una lettura riuscita è una ricerca interrotta, e ha un debito di
+ricerca. Cinque segnali che una lettura sbagliata lascia comunque. Le
+eccezioni con più cause e le caratteristiche che sono rapporti.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
