@@ -13,6 +13,11 @@
 > lettore indipendente è un altro modello linguistico. Vale come
 > secondo lettore, non come giudice.
 
+> **Avvertenza aggiunta dopo.** Il [capitolo 56](2026-12-13-il-controllo-che-mancava.md)
+> riferisce il controllo con un lettore senza capitoli. Dà quasi le
+> stesse risposte. Gli accordi fra lettori riferiti qui non sono
+> dunque prove a favore della teoria.
+
 Il [capitolo 41](2026-12-13-la-teoria-in-una-pagina.md) chiudeva con
 una nota sul metodo. Chi scrive una teoria e ne controlla da sé la
 coerenza fa un uso a credito. I casi su cui è stata formata sono

@@ -11,6 +11,11 @@
 > prove. I lettori sono lo stesso modello, sanno molto del mondo, e
 > manca un lettore senza i capitoli. parrot0 non è stato eseguito.
 
+> **Avvertenza aggiunta dopo.** Il [capitolo 56](2026-12-13-il-controllo-che-mancava.md)
+> riferisce il controllo con un lettore senza capitoli. Dà quasi le
+> stesse risposte. Gli accordi fra lettori riferiti qui non sono
+> dunque prove a favore della teoria.
+
 Il capitolo 51 chiedeva di provare le sue due regole su un'altra
 storia. E le due prove fatte avevano lo stesso genere. Una cosa che
 non funziona, un consiglio, un esito.

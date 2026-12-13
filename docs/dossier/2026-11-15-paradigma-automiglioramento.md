@@ -525,6 +525,14 @@ interpretazioni di chi racconta vanno in tre posti diversi. La misura
 di un atto mancato è ciò che la stessa persona fa con gli altri e
 faceva prima.
 
+Cinquantaseiesimo testo,
+[`2026-12-13-il-controllo-che-mancava.md`](2026-12-13-il-controllo-che-mancava.md).
+Le stesse storie lette senza i capitoli danno quasi le stesse
+risposte. Le tre prove non misuravano la teoria. La differenza
+osservata è una sola e riguarda le dipendenze di un consiglio dato.
+Ciò che distingue il sistema descritto non è che cosa risponde a un
+turno, ma che cosa gli resta dopo.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica

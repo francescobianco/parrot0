@@ -10,6 +10,11 @@
 > prova su parrot0, che non è stato eseguito. I lettori sono modelli
 > linguistici, e valgono come lettori, non come giudici.
 
+> **Avvertenza aggiunta dopo.** Il [capitolo 56](2026-12-13-il-controllo-che-mancava.md)
+> riferisce il controllo con un lettore senza capitoli. Dà quasi le
+> stesse risposte. Gli accordi fra lettori riferiti qui non sono
+> dunque prove a favore della teoria.
+
 Il capitolo 49 chiudeva con alcuni limiti. Una storia sola. Scritta da
 chi conosceva la teoria. Con il mio percorso come termine di
 confronto. Qui questi sono tolti. Resta quello più serio. I lettori

@@ -186,7 +186,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Tredici capitoli scritti dopo questa pagina riprendono
+**Seguito.** Quindici capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -237,6 +237,14 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   storia in cui si tratta di capire una persona. Ha la tabella delle
   tre prove. Le scelte non determinate restano fra quattro e cinque
   per turno. Manca la prova con un lettore senza i capitoli.
+- Il [capitolo 55](2026-12-13-chi-non-ce.md) dà un posto alle persone
+  di cui si parla e che non parlano, e agli atti mancati.
+- Il [capitolo 56](2026-12-13-il-controllo-che-mancava.md) fa quella
+  prova. Un lettore senza i capitoli dà quasi le stesse risposte. Le
+  tre prove non valgono dunque a favore della teoria. La sola
+  differenza osservata riguarda le dipendenze di ciò che si è detto.
+  Ciò che è proprio della teoria è quello che resta dopo un turno, non
+  la risposta al turno.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
@@ -250,6 +258,14 @@ misure che solo gli esiti registrati possono dare, e scelte di lettura
 e di parole per le quali la teoria ha il criterio e non i conti.
 Scrivere altri capitoli non le chiude. Le chiude il primo passo del
 §7.
+
+Dopo il capitolo 56 va aggiunto questo. Sulla carta, con lettori che
+sono modelli linguistici, la condotta che la teoria prescrive a un
+turno non si distingue da quella di un modello prudente. Ciò che si
+distingue sono gli obblighi di conservazione. È un'altra ragione per
+cui il primo passo del §7 è quello, e per cui il confronto del
+capitolo 37 va fatto sulle domande che chiedono di rileggere ciò che
+si è detto.
 
 ## 6. Che cosa farebbe cadere la teoria
 
