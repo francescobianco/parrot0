@@ -14,7 +14,9 @@
 > esclusione alla scelta fra due modi di imparare. Il
 > [65](2026-12-13-la-dimensione-che-mancava.md) genera le relazioni
 > candidate quando tutte le rivali falliscono. Il
-> [66](2026-12-13-la-fila.md) costruisce una relazione ripetuta.
+> [66](2026-12-13-la-fila.md) costruisce una relazione ripetuta. Il
+> [67](2026-12-14-lo-stato-fermo.md) dà un principio per il confronto
+> con un LLM.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -303,6 +305,10 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   e la fila. Per conto le catene finiscono presto. La fila si ricava
   dalle correzioni registrate e si crede con tre lunghezze. La grana
   delle classi a cui guardare resta aperta.
+- Il [capitolo 67](2026-12-14-lo-stato-fermo.md) lascia la formazione e
+  torna alla missione. La risposta è uno stato fermo. La differenza con
+  un LLM non è fra sfumato ed esatto. Sta nell'esistenza dello stato
+  fermo per ogni ingresso, nel tenere le letture doppie, e nel costo.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

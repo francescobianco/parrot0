@@ -16,7 +16,9 @@
 > Il [capitolo 65](2026-12-13-la-dimensione-che-mancava.md) genera le
 > relazioni candidate quando la descrizione dei casi si rivela povera.
 > Il [capitolo 66](2026-12-13-la-fila.md) ricava una relazione ripetuta
-> dalle correzioni già fatte.
+> dalle correzioni già fatte. Il
+> [capitolo 67](2026-12-14-lo-stato-fermo.md) torna alla domanda della
+> missione e dice che cosa è una risposta.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -623,6 +625,13 @@ La fila si ricava sovrapponendo una correzione a sé stessa. I suoi pezzi
 si fissano con un caso ciascuno. L'estensione senza limite non si
 esclude mai e si sceglie per economia. Si trasferisce la forma e non la
 guardia.
+
+Sessantasettesimo testo, [Lo stato fermo](2026-12-14-lo-stato-fermo.md).
+Nato da un dialogo con F. La risposta è lo stato fermo dell'ingresso
+sotto la conoscenza, e include ciò che è rimasto aperto e ciò che è
+rimasto doppio. Tre condizioni perché i due sistemi coincidano. Lo stato
+fermo esiste sempre, contiene le proprie alternative, costa poco. Le
+prime due si leggono su un turno.
 
 ---
 
