@@ -181,8 +181,8 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Quattro capitoli scritti dopo questa pagina riprendono
-l'elenco.
+**Seguito.** Nove capitoli scritti dopo questa pagina riprendono
+l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
   punti 1 e 2. Li riduce al motore già descritto, per le formazioni
@@ -205,8 +205,30 @@ l'elenco.
   riuscita ha un debito di ricerca e lascia segnali. Le eccezioni con
   più cause si raggruppano per ciò che condividono. I rapporti fra
   voci della stessa specie costano pochi casi in più.
+- Il [capitolo 47](2026-12-13-che-cosa-importa-allaltro.md) dà la
+  posta senza numeri. Che cosa cade, fra gli impegni dell'altro, con
+  un esito, e se si rimette.
+- Il [capitolo 48](2026-12-13-dire-e-riempire.md) riporta
+  l'espressione al motore. Serve che ogni lettura sia ritrovabile per
+  contenuto.
+- Il [capitolo 49](2026-12-13-prova-su-una-storia-nuova.md) è la prova
+  che il capitolo 27 chiedeva. Una storia nuova, percorsa da un
+  lettore che non ha scritto la teoria. La forma dei turni è
+  determinata. Le risposte no. Il criterio del capitolo 27 non è
+  soddisfatto, e ciò che manca sono le misure.
+- Il [capitolo 50](2026-12-13-le-misure-prima-dellesperienza.md) dice
+  che cosa fa il sistema prima di avere le misure. La misura è scelta
+  a ogni uso, e senza esperienza la sceglie la posta.
 
 La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
+
+**Dove si è fermato lo studio.** Dopo il capitolo 49 il giudizio del
+§4 va precisato. La fase 2 non è chiusa, ma ciò che la tiene aperta
+non è più un passaggio in cui qualcuno deve sapere dove guardare. Sono
+misure che solo gli esiti registrati possono dare, e scelte di lettura
+e di parole per le quali la teoria ha il criterio e non i conti.
+Scrivere altri capitoli non le chiude. Le chiude il primo passo del
+§7.
 
 ## 6. Che cosa farebbe cadere la teoria
 
