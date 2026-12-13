@@ -5,9 +5,12 @@
 > generazione di risposte aperte. Riprende il
 > [ventiduesimo testo](2026-12-13-giudizio-graduato.md) e lo collega
 > al giro del [capitolo 29](2026-12-13-giro-intero.md). È il capitolo
-> meno dimostrato di questo gruppo. I §§1–3 sono conseguenze degli
-> oggetti già definiti. Il §4 contiene un'ipotesi dichiarata. Il §5 è
-> una congettura. Non ci sono risultati esatti.
+> meno dimostrato di questo gruppo. I §§1–2 applicano oggetti già
+> definiti. Il §3 restringe una misura del ventiduesimo testo. Il §4
+> contiene un'ipotesi dichiarata. Il §5 è una congettura. Non ci sono
+> risultati esatti. Seconda stesura, dopo una revisione indipendente.
+> Le correzioni sono nel §7.1. Non descrive il comportamento attuale
+> di parrot0.
 
 Il [dodicesimo testo](2026-11-15-esatto-e-graduato.md) prevedeva per
 un sistema articolato un profilo preciso. Buon lettore, ragionatore
@@ -30,9 +33,14 @@ una forma a un contenuto non ha un verso. Leggere è avere la forma e
 riempire il contenuto. Dire è avere il contenuto e riempire la forma.
 L'operazione è la stessa, specificare.
 
-Ne segue che tutto ciò che il sistema sa leggere lo sa, in linea di
-principio, dire. Ogni frase letta è anche un esempio di come si dice
-qualcosa. Non servono due grammatiche.
+Ne verrebbe che tutto ciò che il sistema sa leggere lo sa, in linea
+di principio, dire. Ogni frase letta è anche un esempio di come si
+dice qualcosa. Non servirebbero due grammatiche. È un'assunzione, e
+il formato unico non la dimostra. Il sesto testo dà due operazioni,
+non una simmetria fra forma e contenuto, e il primo testo metteva
+l'uscita fra i problemi aperti. Uno schema usato sempre in un verso
+può avere, nell'altro, più scelte di quante la lettura ne abbia mai
+dovute fare.
 
 La differenza sta nella selezione. Chi legge ha una forma e deve
 arrivare a un contenuto solo. Lo aiuta il contesto. Chi parla ha un
@@ -50,6 +58,13 @@ Il sistema ha un lettore. Può quindi provare le forme candidate
 rileggendole. Il risultato della rilettura si confronta con il
 contenuto di partenza. Le differenze sono residui con una forma, come
 a ogni altra stazione.
+
+La prova ha un limite che i capitoli 31 e 34 obbligano a dire. Chi
+rilegge è lo stesso lettore che ha scelto la forma. Una lettura che si
+conferma da sola non è una conferma. La rilettura trova ciò che quel
+lettore sa distinguere. Un difetto che non sa vedere leggendo non lo
+vedrà rileggendo. Vale come filtro contro gli errori noti. Come prova
+indipendente vale solo la reazione di chi ascolta.
 
 | Che cosa trova la rilettura | Che cosa significa |
 |---|---|
@@ -81,7 +96,9 @@ già. La sola conclusione è troppo poco per chi ha chiesto perché.
 
 Le due sottrazioni vengono da oggetti che abbiamo.
 
-**Meno ciò che ha già.** Ogni passo della derivazione ha premesse. Una
+**Meno ciò che ha già.** È del ventiduesimo testo, §4, con la sua
+eccezione. Una premessa nota si tiene se l'altro ha chiesto di
+controllare le premesse. Ogni passo della derivazione ha premesse. Una
 premessa che l'altro possiede non va detta. Una che non possiede va
 detta, o va detto il passo che la produce. La spiegazione per un
 esperto è corta perché la sottrazione toglie quasi tutto. Quella per
@@ -89,7 +106,11 @@ un principiante è lunga per la stessa regola.
 
 **Tagliata dove l'uso non dipende.** È il titolo del capitolo 28,
 visto dal lato di chi ascolta. Un passaggio si include se ciò che
-l'altro deve fare o decidere cambia a seconda che lo conosca o no. Chi
+l'altro deve fare o decidere cambia a seconda che lo conosca o no. Il
+capitolo 29, §5, avverte che il controllo fatto un passaggio alla
+volta è sbagliato. Due passaggi possono essere superflui ciascuno da
+solo e necessari insieme. Il taglio va giudicato su ciò che si toglie
+nel complesso. Chi
 deve solo prendere l'autobus giusto non ha bisogno di sapere perché
 l'altro è stato soppresso. Chi deve decidere se fidarsi sì.
 
@@ -113,12 +134,20 @@ un luogo finché non trova a chi riferirsi. Un «perché» promesso apre
 un luogo finché la ragione non arriva. Una premessa data senza dire a
 che cosa serve apre il luogo «a che scopo me lo dici».
 
-**Definizione.** Il carico di una forma, per un lettore, è la somma
-del tempo in cui ciascun luogo resta aperto durante la sua lettura,
-contando solo i luoghi che per quel lettore hanno un titolo.
+**Definizione.** Il carico di una forma, per un lettore, è la somma,
+sui luoghi che la sua lettura apre, del tempo in cui ciascuno resta
+aperto, moltiplicato per quanto quel luogo pesa per quel lettore.
 
-Tenere il carico basso dà, senza regole aggiunte, parecchie abitudini
-note della buona prosa.
+È la misura di attesa del ventiduesimo testo, §3, ristretta ai luoghi
+che il testo stesso apre. Il peso ha due fonti. Tenere aperto
+qualunque luogo costa qualcosa a chi legge. Un luogo da cui dipende
+una sua decisione costa molto di più. Nella prima stesura contavo solo
+i luoghi con titolo. Con quella definizione le abitudini della tabella
+che segue non discendevano, perché nessuna decisione dipende da dove
+sta un costituente lungo.
+
+Tenere il carico basso dà parecchie abitudini note della buona prosa.
+Le prime tre vengono dal costo di fondo, la quarta da entrambi.
 
 | Abitudine | Perché abbassa il carico |
 |---|---|
@@ -127,23 +156,30 @@ note della buona prosa.
 | Il costituente lungo in fondo | Non tiene sospeso tutto ciò che lo seguirebbe |
 | Un termine si definisce prima di usarlo | Altrimenti resta aperto fino alla definizione |
 
-La clausola sul titolo decide un caso che altrimenti resta
+Il peso dato dal titolo decide un caso che altrimenti resta
 indeterminato. La conclusione va prima o dopo le ragioni?
 
 Chi dice prima la conclusione lascia aperto il «perché». Chi dice
 prima le ragioni lascia aperto il «dove vuoi arrivare». Quale dei due
 luoghi pesa dipende dal lettore.
 
-| Situazione del destinatario | Luogo che ha titolo | Ordine |
+| Situazione del destinatario | Luogo che pesa | Ordine |
 |---|---|---|
 | Deve agire e si fida | Dove vuoi arrivare | La conclusione, poi le ragioni se servono |
-| Deve decidere se accettare | Perché | La conclusione, poi subito la ragione che decide |
+| Deve decidere se accettare | Perché | Le ragioni che decidono, tenute corte, poi la conclusione. Oppure la conclusione con la ragione nella stessa frase |
 | Rifiuterebbe o fraintenderebbe la conclusione detta da sola | Perché, e subito | Prima ciò che la rende leggibile |
-| Sta imparando l'argomento | I passi | L'ordine della derivazione |
+| Sta imparando l'argomento | I passi | Ciò che gli serve per seguire ciascun passo, prima del passo |
 
-Non è una regola di stile. È il criterio del ventiduesimo testo
-calcolato sui luoghi. E si calcola con il lettore che il sistema ha
-già, facendogli leggere le candidate e sommando.
+La seconda riga nella prima stesura diceva «la conclusione, poi la
+ragione». Con il perché come luogo che pesa, dire prima la conclusione
+apre proprio quel luogo. La definizione prescrive il contrario, e la
+tabella ora la segue. La quarta riga diceva «l'ordine della
+derivazione». Il ventiduesimo testo, §4, avverte che copiare l'ordine
+della prova dà un risultato fragile.
+
+È una misura più stretta di quella del ventiduesimo testo, non una
+regola di stile. Si stima facendo leggere le candidate al lettore che
+il sistema ha, con il limite detto al §1.
 
 Trovare l'ordine migliore in assoluto è un problema combinatorio. Non
 serve risolverlo. Basta confrontare poche candidate, e scartare quelle
@@ -154,20 +190,24 @@ che la rilettura del §1 ha già segnato.
 Restano i casi in cui contenuto, destinatario e ordine sono fissati e
 le forme possibili sono ancora più d'una. «Fare una domanda» e non
 «dire una domanda». «Ci vediamo lì» o «lì ci vediamo». Qui nessun uso
-distingue. Il ventiduesimo testo lo chiamava il residuo della
-naturalezza, e avvertiva che introdurre fra i criteri «suona bene»
+distingue. Il ventiduesimo testo lo teneva come un residuo importante
+del dodicesimo, e avvertiva che introdurre fra i criteri «suona bene»
 sarebbe circolare.
 
-Lo stesso testo dava però l'osservazione che serve. Contare quante
-volte una forma è apparsa e contare quante volte è stata scelta
-**quando un'altra era possibile** sono lavori diversi. Il secondo
-richiede di sapere quando due forme erano entrambe possibili.
+Lo stesso testo, §8, dava l'osservazione che serve, il termine e
+l'esempio. Contare quante volte una forma è apparsa e contare quante
+volte è stata scelta **quando un'altra era possibile** sono lavori
+diversi. Il secondo richiede di ricostruire le occasioni di scelta.
 
-Il sistema lo sa, per costruzione. Due forme che il suo lettore porta
-allo stesso contenuto, per lo stesso destinatario, sono
-un'**occasione di scelta**. L'insieme delle forme che rendono un
-contenuto è una classe che la lettura produce da sé. Nessuno deve
-proporre la dimensione. La propone il fatto di saper leggere.
+Il sistema ne ha una approssimazione. Due forme che il suo lettore
+porta allo stesso contenuto, per lo stesso destinatario, sono per lui
+un'occasione di scelta. Vale la cautela di quel testo. Che due forme
+siano equivalenti per me oggi lascia incerto se lo fossero per chi
+scriveva. E ce n'è una seconda. Leggere porta da una forma a un
+contenuto. Per avere la classe delle forme che rendono un contenuto
+bisogna produrne di alternative, e non c'è un limite a quante. La
+classe ha poi la grana del lettore. Un lettore debole mette insieme
+forme che per un lettore fine differiscono.
 
 La convenzione diventa allora un registro, della stessa specie di
 quello del [capitolo 31](2026-12-13-correggere-il-modo-di-imparare.md).
@@ -194,9 +234,13 @@ l'ipotesi del capitolo, e va presa come tale.
 > che rende imprevedibile la parola successiva è che cosa si sta per
 > dire, non come.
 
-Se è vera, la parte della lingua in uscita che richiede esperienza in
-grande quantità è una frazione di quella che un modello linguistico
-deve assorbire. Il resto è deciso dai §§2–3, che non contano niente.
+Se è vera, la variazione da imparare contando è poca. Non ne segue
+che sia poco il lavoro. Sapere quale forma va con quale contenuto,
+che una domanda «si fa» e non «si dice», è esattamente ciò che resta
+da imparare, caso per caso. Poca incertezza residua non vuol dire una
+corrispondenza facile da acquisire. La prima stesura ne ricavava che
+serva una frazione dell'esperienza di un modello linguistico. Non lo
+posso sostenere.
 
 Se è falsa, il profilo del dodicesimo testo resta. Un parlante
 corretto e rigido, che migliora lentamente con la lettura.
@@ -240,7 +284,7 @@ La stazione 8 del capitolo 29 si apre in quattro.
 | | Luogo aperto | Riempitivo | Se non si riempie |
 |---|---|---|---|
 | 8a | Contenuto da dire | La derivazione meno ciò che l'altro ha, tagliata per titolo | Si dice la conclusione sola |
-| 8b | Ordine | La candidata di carico minore per questo lettore | L'ordine della derivazione |
+| 8b | Ordine | La candidata di carico minore per questo lettore | L'ordine della derivazione, sapendo che è fragile |
 | 8c | Forma | La più scelta nelle occasioni di scelta, o quella dell'antenato | Una forma qualsiasi che la rilettura accetta |
 | 8d | Rilettura | Conferma che la lettura dà il contenuto voluto | Si corregge, o si dice con più parole |
 
@@ -268,10 +312,29 @@ la pena di leggere serve un giudizio su che cosa meriti attenzione. La
 serie ha un solo aggancio, il titolo, che riguarda decisioni. Un
 racconto non serve a decidere.
 
+**La derivazione come passi.** Il §2 sottrae premesse da una
+derivazione ordinata. Il capitolo 29 corretto dice che la derivazione,
+com'è dichiarata oggi, non conserva né le istanze né i legami fra i
+passi. Il §2 presuppone ciò che là è ancora richiesto.
+
 **Il tono.** Gentilezza, distanza, ironia. Sono scelte fra forme che
 rendono lo stesso contenuto e cambiano il rapporto fra chi parla e chi
 ascolta. Stanno fra il contenuto in più della rilettura del §1 e il
 registro del §4. Non le ho trattate.
+
+### 7.1 Che cosa è cambiato rispetto alla prima stesura
+
+- La simmetria fra leggere e dire era data come conseguenza del
+  formato unico. È un'assunzione.
+- Non si diceva che la rilettura è una lettura che conferma sé stessa.
+- Il carico contava solo i luoghi con titolo, e la tabella delle
+  abitudini non ne discendeva. Ora pesa tutti i luoghi.
+- Una riga della tabella dell'ordine contraddiceva la definizione.
+- Il termine «occasione di scelta», l'argomento e l'esempio erano
+  presentati come sviluppo. Sono del ventiduesimo testo, §8.
+- Dall'ipotesi del §4 si ricavava che serva poca esperienza. Non
+  segue.
+- Il taglio per titolo era fatto un passaggio alla volta.
 
 ## 8. Precedenti e debiti
 

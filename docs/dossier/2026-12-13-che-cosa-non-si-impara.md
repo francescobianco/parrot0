@@ -78,7 +78,7 @@ Applico il criterio a tutto ciò che i capitoli hanno chiesto.
 
 | | Che cosa | Dove è stato chiesto | Il regresso |
 |---:|---|---|---|
-| 1 | **Il formato.** Luoghi, riempitivi, sostegni, e la chiusura sotto legare e sovrapporre | [Sesto testo](2026-11-15-formato-unico.md) | Un episodio va rappresentato per essere letto. Il modo di rappresentare non può venire da una lettura |
+| 1 | **Il formato.** Luoghi, riempitivi, sostegni, la chiusura sotto legare e sovrapporre, e il contesto in cui ogni cosa vale | [Sesto testo](2026-11-15-formato-unico.md) | Un episodio va rappresentato per essere letto. Il modo di rappresentare non può venire da una lettura |
 | 2 | **Le due operazioni.** Generalizzare e specificare, con l'accoppiamento | Settimo e sedicesimo | Formare uno schema è applicarle |
 | 3 | **Il criterio di economia** | Quindicesimo, e [capitolo 36](2026-12-13-quando-la-regola-non-decide-sempre.md) | Scegliere fra due criteri richiede un criterio |
 | 4 | **Il rientro.** Il prodotto di un passo è un ingresso nello stesso formato | [Quinto](2026-11-15-chiusura-sotto-astrazione.md), e [capitolo 35](2026-12-13-quando-la-risposta-e-lontana.md) | Un passo che rendesse possibile il rientro dovrebbe già rientrare |
@@ -94,14 +94,26 @@ guardate meglio.
 
 ## 4. Le voci dubbie
 
-**I mondi (9).** Che una supposizione non diventi una credenza si può
-imparare. Si suppone, si crede per errore, si viene corretti. La
-correzione però deve poter dire che cosa ritirare, e per questo
-l'origine «detto supponendo» deve essere stata conservata. Dunque i
-mondi non chiedono al nucleo niente di proprio. Sono una coordinata
-dell'origine, già nella voce 5, più il ritiro, già nella voce 8.
-Quali mondi esistono, come si riconoscono, che cosa passa dall'uno
-all'altro, sono dati. **La voce 9 esce dall'elenco.**
+**I mondi (9).** Nella prima stesura riducevo questa voce a due già
+presenti. Una coordinata dell'origine, «detto supponendo», più il
+ritiro. Era sbagliato, e il progetto lo aveva già stabilito per conto
+suo. Un'etichetta accanto a un fatto funziona solo se ogni lettore si
+ricorda di guardarla. Un lettore che non lo fa sbaglia in silenzio, e
+da un errore che non si vede non si impara a guardare.
+
+Questo dà al criterio del §2 una seconda forma, che la prima non
+copriva.
+
+> **Una distinzione che deve valere per ogni lettore non può essere
+> affidata a ciascun lettore. Sta nella struttura.**
+
+La separazione dei mondi è di questa specie. Ogni cosa vale in un
+contesto. Vederla da un altro contesto è un atto, con un inizio e una
+fine. È una proprietà del formato, e la metto nella voce 1. Quali
+mondi esistono, come si riconoscono, che cosa passa dall'uno
+all'altro, restano dati. **La voce 9 non esce dall'elenco. Entra
+nella 1.** Il [capitolo 43](2026-12-13-laltro-come-contesto.md) ne
+trae le conseguenze per il modello dell'altro.
 
 **Il conto (10).** Se ogni uso è registrato con il suo esito, il conto
 è una domanda sui registri. Non è una capacità in più. Resta nel
@@ -291,9 +303,10 @@ produce più costa rimediare.
 ### 8.1 Dove questo capitolo può essere sbagliato
 
 - Il criterio del regresso è una condizione sufficiente per stare nel
-  nucleo. Non ho dimostrato che sia l'unica ragione legittima. Il
-  costo può essere una seconda ragione, e allora l'elenco sarebbe più
-  lungo per motivi che questo capitolo chiama cedimenti.
+  nucleo. Non è l'unica ragione legittima. Il §4 ne ha già dovuta
+  aggiungere una seconda, ciò che deve valere per ogni lettore. Il
+  costo può essere una terza, e allora l'elenco sarebbe più lungo per
+  motivi che questo capitolo chiama cedimenti.
 - «Il formato» è una voce sola e contiene molte decisioni. Che cosa è
   un luogo, come si lega, come si sovrappone. Il sesto testo ne elenca
   sette proprietà. Contarlo come uno fa sembrare il nucleo più piccolo

@@ -8,8 +8,15 @@
 > [venticinquesimo testo](2026-12-13-variazioni-legittime.md), che
 > trattano come si trovano e come si variano le parti di un
 > ragionamento, e non li ripete. La simulazione del §5 assume passi
-> indipendenti, che è l'ipotesi più sfavorevole al riuso. Il §7 dice
-> dove un sistema articolato resta indietro.
+> indipendenti con frequenze disuguali. Il §7 dice dove un sistema
+> articolato resta indietro. Il capitolo 32, §7, diceva che i due
+> sistemi trattano la profondità allo stesso modo. Qui si sostiene che
+> la trattano in modi diversi, ed è una correzione. Seconda stesura,
+> dopo una revisione indipendente. Le correzioni sono nel §7.1. Dove
+> si dice che cosa fa una stazione del giro si intende che cosa
+> dovrebbe fare. Non si descrive il comportamento attuale di parrot0.
+> Ciò che si dice dei modelli linguistici è conoscenza generale, senza
+> una fonte controllata.
 
 Il lavoro di un turno deve dipendere da ciò che il turno apre. Era la
 regola del capitolo 32. Vale per un passo. Un problema nuovo ne
@@ -76,9 +83,19 @@ Ne vengono tre proprietà che un calcolo unico e lungo non ha.
 **Si può riprendere**, perché l'elenco dei luoghi aperti è lo stato.
 
 **Si può correggere a metà.** Se un passo successivo smentisce un
-esito intermedio, la stazione 11 ritira ciò che ne dipendeva e solo
-quello. Un modello che scrive il proprio ragionamento non ha questa
-contabilità. Deve ricominciare, o proseguire sperando.
+esito intermedio, la stazione 11 dovrebbe ritirare ciò che ne
+dipendeva e solo quello. Il capitolo 29 dice che l'estensione del
+ritiro alle conclusioni derivate è ancora da avere. Un modello che
+scrive il proprio ragionamento può accorgersi di un errore e tornare
+indietro, come si è detto all'inizio. Lo fa rileggendo il proprio
+testo. Non ha, per quanto ne so, un registro di che cosa dipendesse da
+che cosa.
+
+La prima proprietà poggia su un requisito. Il capitolo 32 corretto
+ricorda che «ogni stato si può dire» è stato mostrato su quattro
+stazioni e non è una garanzia. E che uno stato dicibile si possa anche
+rileggere è il verso opposto dell'assunzione del capitolo 33, §1. Va
+assunto anch'esso.
 
 ## 3. Che cosa guida la scelta del passo
 
@@ -103,9 +120,13 @@ aperti, o luoghi con un indirizzo più preciso, è preferibile. È una
 misura grezza della distanza dalla fine. Non richiede esperienza.
 
 **I precedenti.** Un problema risolto lascia la propria derivazione.
-Il capitolo 32, §5, mostrava che si può conservare generalizzata, con
-i ruoli aperti, senza contrarre debiti. È la guida più forte, e merita
-un paragrafo.
+Il capitolo 32, §5, mostra che si può conservare generalizzata, con i
+ruoli aperti. Senza debiti propri solo se usa regole e fatti positivi.
+Una soluzione trovata cercando entro una risorsa, e scelta fra più
+d'una, è il caso che quel capitolo dichiara con un debito. Porta
+l'assenza di alternative migliori fin dove si è guardato, e può
+nascondere le alternative al controllo d'uso a credito. È la guida più
+forte, e merita un paragrafo.
 
 ## 4. Risolvere il nuovo rifacendo il vecchio
 
@@ -127,7 +148,13 @@ resto della derivazione, prima e dopo il punto di rottura, si riusa.
 Il costo cambia natura. Da capo, un problema di d passi con b
 candidati per passo costa nell'ordine di b elevato a d. Ripercorrendo
 un precedente che differisce in r punti, costa d passi di controllo
-più r ricerche locali, ciascuna corta. Tutto dipende da r.
+più r ricerche locali. Che siano corte è una speranza. Un punto di
+rottura può aprire un sottoproblema profondo quanto l'originale. Tutto
+dipende da r e da quanto è profonda ciascuna rottura.
+
+Due cose restano non dette. Come si sceglie il precedente fra i molti
+che hanno chiuso un luogo della stessa specie. E quanto vale r in
+pratica. Il §5 non lo misura.
 
 La [formazione della composizione](2026-12-13-formazione-della-composizione.md)
 aggiunge un avvertimento che qui va ripetuto. Un precedente che passa
@@ -139,9 +166,11 @@ giudizio «questa è la sola composizione» ha dipendenze proprie.
 Quanto è probabile che un problema nuovo somigli a uno risolto?
 Dipende da che cosa si conserva.
 
-Ho simulato un caso volutamente sfavorevole. Ogni problema è una
-sequenza di otto passi. Ogni passo è estratto indipendentemente da
-cinquemila tipi, con frequenze molto diseguali. Dopo un certo numero
+Ho simulato un caso semplice. Ogni problema è una sequenza di otto
+passi. Ogni passo è estratto indipendentemente da cinquemila tipi, con
+frequenze molto diseguali. La frequenza del tipo di rango i è
+proporzionale a 1/i^1,1. L'esponente non era dichiarato nella prima
+stesura, e il risultato ne dipende. Dopo un certo numero
 di problemi risolti si presenta un problema nuovo e si guarda che cosa
 del suo percorso è già stato incontrato.
 
@@ -155,8 +184,10 @@ del suo percorso è già stato incontrato.
 
 Tre cose si leggono nella tabella.
 
-**I problemi interi non tornano mai.** Conservare soluzioni complete e
-sperare di ritrovarle è inutile.
+**I problemi interi non tornano mai uguali.** Conservare soluzioni
+complete sperando di ritrovarle identiche è inutile. Conservarle per
+ripercorrerle e ripararle, come nel §4, è un'altra cosa, e questa
+tabella non la misura.
 
 **I passi tornano presto.** Dopo mille problemi, uno nuovo ha in media
 un solo passo mai visto. Dopo diecimila, quasi nessuno.
@@ -166,13 +197,24 @@ di una coppia di passi consecutivi su sette non si era mai vista in
 quell'ordine. La novità di un problema sta nel modo in cui passi noti
 si compongono.
 
-Nel mondo i passi non sono indipendenti, e le coppie tornano più
-spesso che in questo modello. La forma del risultato però dovrebbe
-restare. **Con l'esperienza la difficoltà si sposta dal trovare i
-passi al disporli.** È esattamente il problema che il
-ventiquattresimo testo affronta, e la ragione per cui le sue guide,
-la specie attesa e i vincoli noti prima della risposta, contano più
-dei precedenti quando il problema è davvero nuovo.
+Il modello non può sostenere più di questo, e la prima stesura gli
+chiedeva di più. L'indipendenza non è l'ipotesi più sfavorevole al
+riuso. Frequenze uniformi sono peggiori. A mille problemi darebbero
+1,6 passi nuovi, e sette coppie nuove su sette a ogni numero di
+problemi. Il titolo cambia molto con l'esponente. Le coppie nuove
+dopo centomila problemi vanno da 4,3 con esponente 0,8 a 0,3 con 1,5.
+
+E c'è un difetto più serio. Con passi indipendenti l'ordine è rumore
+per costruzione. Che le disposizioni restino nuove è dunque
+un'assunzione del modello, non un risultato. Nel mondo i passi si
+chiamano l'un l'altro, e quanto resti nuovo nelle disposizioni è
+proprio ciò che non so.
+
+Tengo come congettura la frase che la prima stesura dava per
+mostrata. **Con l'esperienza la difficoltà si sposta dal trovare i
+passi al disporli.** Se è vera, è il problema del ventiquattresimo
+testo, e le sue guide contano più dei precedenti quando il problema è
+davvero nuovo.
 
 Sulla grana, la tabella non decide. Decide l'economia del capitolo 32.
 Si conserva un pezzo di derivazione quando il lavoro che fa
@@ -192,15 +234,20 @@ sbagliato». La stazione 5 esamina ogni dipendenza della soluzione.
 | Che cosa trova | Che cosa si può dire |
 |---|---|
 | Ogni passo poggia su conoscenza tenuta per via indipendente | La soluzione, senza riserve |
-| Un passo è un uso a credito | La soluzione, e quale passo andrebbe controllato |
+| Un passo è un uso a credito che merita attenzione | La soluzione, e quale passo andrebbe controllato |
 | Un passo dipende da un'assenza cercata solo in parte | La soluzione, e dove non si è guardato |
 | Due derivazioni danno esiti diversi | Entrambe, con ciò che le separa |
 
-È una differenza di sostanza rispetto a un ragionamento scritto in
-prosa. Chi lo legge non sa quali passi fossero sicuri e quali tentati.
-Chi lo ha prodotto, spesso, nemmeno. Una derivazione che porta con sé
-i propri sostegni può dire **in quale punto conviene dubitare di
-lei**.
+La seconda riga ha bisogno di una precisazione. Il capitolo 28
+corretto dice che quasi ogni trasferimento è a credito. Su un problema
+nuovo lo è quasi ogni passo. Segnalarli tutti non dice niente. Servono
+le tre ragioni del capitolo 28, §3.1, per scegliere quali meritano
+attenzione, e due di esse contengono un giudizio graduato.
+
+Con questa riserva, una derivazione che porta con sé i propri sostegni
+può dire **in quale punto conviene dubitare di lei**. Un ragionamento
+scritto in prosa non porta questa informazione nella sua forma. Se chi
+lo ha prodotto la possieda in altro modo non lo so.
 
 ## 7. Dove l'intuizione graduata resta avanti
 
@@ -234,9 +281,24 @@ metà, il dire dove dubitare, sta dalla parte articolata e sta bene.
 Ciò che riguarda l'idea sta dall'altra.
 
 Il progetto ha scelto di non affidare il turno a un modello esterno.
+Lo ricorda il [capitolo 27](2026-12-13-stop-and-go.md).
 La teoria non contraddice la scelta. Dice che cosa costa. Un sistema
 così sarà forte dove un problema nuovo è una disposizione nuova di
 passi noti, e sarà lento dove serve un passo che nessuno ha mai fatto.
+
+### 7.1 Che cosa è cambiato rispetto alla prima stesura
+
+- L'indipendenza dei passi era detta l'ipotesi più sfavorevole. Non lo
+  è, e l'esponente delle frequenze non era dichiarato.
+- Dalla simulazione si ricavava che la difficoltà si sposta sulle
+  disposizioni. Il modello lo assume. Ora è una congettura.
+- Si ricavava che conservare soluzioni intere è inutile, contro il §4.
+- L'introduzione e il §2 dicevano cose opposte sulla capacità di un
+  modello linguistico di tornare indietro.
+- La compilazione dei precedenti era data senza debiti, senza la
+  restrizione del capitolo 32 corretto.
+- L'uso a credito era trattato come raro.
+- Le ricerche locali erano dette corte senza argomento.
 
 ## 8. Precedenti e debiti
 

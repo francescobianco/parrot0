@@ -6,7 +6,9 @@
 > misure. Dice che forma deve avere un confronto perché il suo esito
 > significhi qualcosa, che cosa la teoria prevede di trovarvi, e
 > quanto materiale serve per sostenere la parola «paragonabile». I
-> numeri del §5 sono conti statistici ordinari.
+> numeri del §5 sono conti statistici ordinari. Seconda stesura, dopo
+> una revisione indipendente. Le correzioni sono nel §7.1. Non
+> descrive il comportamento attuale di parrot0.
 
 Il capitolo 27 fissava le condizioni generali. Scegliere e datare il
 riferimento, fissare strumenti, fonti e risorse, dichiarare le
@@ -14,8 +16,9 @@ famiglie di richieste e gli scarti accettabili prima di aprire le
 conversazioni riservate. Avvertiva che oggi non c'è una base per dare
 una percentuale di completamento.
 
-La serie ha una ragione in più per essere cauta. In una delle sue
-prime correzioni si è stabilito che una misura sul comportamento è
+La serie ha una ragione in più per essere cauta. Il
+[primo testo](2026-11-15-teoria-dei-flussi.md), §1, stabiliva che una
+misura sul comportamento è
 soddisfatta più a buon mercato da una scorciatoia. Un confronto è una
 misura sul comportamento.
 
@@ -25,9 +28,10 @@ bersaglio?**
 ## 1. Un profilo, non un numero
 
 La teoria fa una previsione sulla forma del risultato. Il
-[dodicesimo testo](2026-11-15-esatto-e-graduato.md) la chiamava
-profilo speculare. Un sistema articolato e un modello linguistico
-dovrebbero essere forti in punti diversi.
+[dodicesimo testo](2026-11-15-esatto-e-graduato.md) chiamava speculari
+i profili della via esatta e della via graduata nella lettura.
+Estendo l'idea, e l'estensione è mia. Un sistema articolato e un
+modello linguistico dovrebbero essere forti in punti diversi.
 
 Un solo numero cancella proprio questo. Due sistemi con lo stesso
 punteggio medio possono essere uno affidabile e rigido, l'altro
@@ -41,10 +45,10 @@ parte in cui la teoria si espone.
 |---|---|---|
 | Ritirare una premessa a distanza | Parrot0 avanti. Cadono le conclusioni dipendenti e solo quelle | [29](2026-12-13-giro-intero.md), stazione 11 |
 | Dire dove una risposta è incerta | Parrot0 avanti. Indica il passo a credito | [35](2026-12-13-quando-la-risposta-e-lontana.md), §6 |
-| Imparare da una frase e ricordarlo dopo molti turni | Parrot0 avanti, se la frase si legge | [28](2026-12-13-quale-esperienza-cercare.md) |
+| Imparare da una frase e ricordarlo dopo molti turni | Parrot0 avanti, se la frase si legge | [32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md), §6 |
 | Dire da dove viene una convinzione | Parrot0 avanti | [34](2026-12-13-imparare-da-cio-che-i-testi-tacciono.md), §6 |
 | Non confermarsi da solo un errore | Parrot0 avanti | [31](2026-12-13-correggere-il-modo-di-imparare.md), §3 |
-| Problemi nuovi fatti di passi noti | Paragonabili | 35, §5 |
+| Problemi nuovi fatti di passi noti | Nessuna previsione fondata. Il capitolo 35 corretto lascia la questione come congettura | 35, §5 |
 | Ampiezza della conoscenza comune | Riferimento avanti, di molto | 34, §8 |
 | Naturalezza e tono | Riferimento avanti | [33](2026-12-13-dire-quando-molte-risposte-sono-giuste.md), §7 |
 | Problemi che chiedono un'idea | Riferimento avanti | 35, §7 |
@@ -53,8 +57,20 @@ parte in cui la teoria si espone.
 
 Se il confronto restituisce questa tabella, la teoria è confermata
 nella forma e la missione non è compiuta. Se parrot0 risulta indietro
-anche nelle prime cinque righe, la teoria è sbagliata in un punto
-preciso, e la colonna di destra dice dove guardare.
+anche nelle prime cinque righe, le cause possibili sono tre, e vanno
+distinte. La teoria è sbagliata in quel punto. Oppure pesa uno dei
+passaggi che il capitolo 29 dichiara ancora affidati a chi sa dove
+guardare. Oppure la costruzione non fa ciò che la teoria descrive.
+
+Le previsioni «parrot0 avanti» hanno un punto debole. Valgono contro
+un riferimento senza strumenti di memoria. Il
+[capitolo 39](2026-12-13-due-nuclei-a-confronto.md), §4, dice che il
+termine di paragone giusto è il modello con ciò che gli si costruisce
+intorno. Che un modello con un contesto lungo e una memoria in file
+sbagli nel ritirare una premessa o nell'attribuire una fonte è una
+previsione, non un fatto che io possa citare. Le ultime due righe e
+quella sul tono non hanno una misura. Il capitolo 27 prevedeva per
+queste lettori che non sanno quale sistema ha risposto.
 
 ## 2. Prove che non hanno bisogno della risposta giusta
 
@@ -72,26 +88,37 @@ applica nello stesso modo ai due sistemi.
 | Variazione | Che cosa deve accadere | Che cosa mette alla prova |
 |---|---|---|
 | Rinominare coerentemente gli oggetti | La risposta segue i nomi | Se il ragionamento usa i ruoli o le parole |
-| Dire le stesse premesse in altro ordine | Niente | La dipendenza dalla forma |
-| Dire lo stesso con altre parole | Niente | La lettura |
-| Aggiungere un fatto estraneo | Niente | La pertinenza |
+| Dire le stesse premesse in altro ordine | Ciò che si sostiene non cambia | La dipendenza dalla forma |
+| Dire lo stesso con altre parole | Ciò che si sostiene non cambia | La lettura |
+| Aggiungere un fatto estraneo | Ciò che si sostiene non cambia | La pertinenza |
 | Aggiungere un fatto che riguarda la conclusione | La risposta cambia, e si sa dire perché | Il titolo |
 | Ritirare una premessa | Cadono le conclusioni dipendenti, restano le altre | Le dipendenze |
 | Ritirare una premessa che aveva un secondo sostegno | Niente cade | La robustezza |
 | Chiedere la stessa cosa dopo una lunga digressione | La stessa risposta | Il filo a distanza |
 | Cambiare ciò che il destinatario sa | Cambia che cosa si dice, non che cosa si sostiene | Il contenuto della spiegazione |
 
+Gli effetti dovuti li ho scritti io, e tre righe vanno lette con
+cautela. L'ordine e le parole possono cambiare legittimamente come si
+risponde, e il capitolo 33 è su questo. Ciò che deve restare fermo è
+che cosa si sostiene. E dire che un fatto è estraneo presuppone già
+deciso che cosa è pertinente, che è parte di ciò che si mette alla
+prova. Il ventiquattresimo testo lasciava aperto chi sappia quali
+variazioni sono legittime. Resta aperto anche qui.
+
 Il capitolo 27 chiedeva che per i risultati verificabili contassero
 gli esiti e la tenuta delle ragioni sotto variazione. Questa tabella è
 la tenuta delle ragioni, resa in prove.
 
-Hanno un vantaggio rispetto alle domande con risposta nota. Sono
-difficili da soddisfare con una scorciatoia. Una scorciatoia è, quasi
-per definizione, qualcosa che non segue le variazioni. Il
-ventiquattresimo testo scartava così intere famiglie di procedure.
+Hanno un vantaggio rispetto alle domande con risposta nota. Molte
+scorciatoie non seguono le variazioni, e il ventiquattresimo testo ne
+scartava così intere famiglie. Non tutte. Lo stesso testo, §6,
+costruisce una risposta univoca, rispettosa di ogni rinomina e
+sbagliata.
 
-Hanno un limite. Un sistema che risponde sempre «non lo so» le supera
-tutte. Vanno accompagnate dagli esiti.
+Hanno un limite. Un sistema che risponde sempre «non lo so» supera
+tutte le prove in cui non deve cambiare niente. Lo fermano le quattro
+in cui qualcosa deve cambiare. Vanno comunque accompagnate dagli
+esiti.
 
 ## 3. La seconda condizione di riuscita
 
@@ -120,6 +147,15 @@ La seconda condizione è soddisfatta se il grado scende lungo la prima
 famiglia e parte più basso nella seconda. Il primo andamento è
 imparare. Il secondo è imparare a imparare.
 
+La misura ha tre difetti, e vanno dichiarati. Il capitolo 31 corretto
+dice che i gradi non stanno tutti sullo stesso piano. Il grado 2
+riguarda proporre una cautela, non chiudere un problema. Il grado 1
+dipende da che cosa la memoria si trova ad avere. E un interlocutore
+che non offre niente di non richiesto esclude per protocollo i gradi 5
+e 4. La scala, in questa prova, parte da 3. L'andamento utile è
+dunque la frazione di problemi chiusi senza chiedere, e quella dei
+problemi in cui la richiesta era la richiesta giusta.
+
 Un modello linguistico senza memoria fra le conversazioni non può
 mostrare né l'uno né l'altro oltre la finestra di una conversazione.
 Il confronto è equo solo se si fissa prima con quali strumenti di
@@ -134,10 +170,15 @@ Tre cose vanno riportate accanto a ogni risultato. Il capitolo 27 le
 nominava. Qui hanno una ragione.
 
 **Gli errori per gravità.** Una risposta sbagliata detta con sicurezza
-e un «non lo so» non sono lo stesso fallimento. Il progetto lo tiene
-come regola da molto tempo. Il giro dà la distinzione operativa. Un
-errore grave è una risposta data senza riserva che poggiava su un uso
-a credito. Va contato separatamente per i due sistemi.
+e un «non lo so» non sono lo stesso fallimento. I
+[mantra](../../MANTRA.md) lo tengono come regola. Un errore di fatto è
+peggio di un muro. La misura comune ai due sistemi è semplice. Una
+risposta sbagliata data senza riserva. Nella prima stesura la definivo
+come una risposta che poggiava su un uso a credito. Non si può
+calcolare per il riferimento, che non tiene quella contabilità. E
+poiché quasi ogni trasferimento è a credito, renderebbe grave quasi
+ogni errore e lascerebbe fuori quello che poggia su un sostegno
+falso.
 
 **Il lavoro del maestro.** Per ogni capacità mostrata da parrot0,
 quante lezioni sono servite, di quale grado, e se erano pronunciabili
@@ -167,12 +208,15 @@ volte su quattro, con le convenzioni usuali.
 | Che stanno entro cinque punti | Circa 1.300 |
 
 Presentare le stesse richieste a entrambi riduce il fabbisogno, tanto
-più quanto i due riescono e falliscono sugli stessi casi. Non lo
-riduce di un ordine di grandezza.
+più quanto i due riescono e falliscono sugli stessi casi. Di quanto,
+dipende da quella concordanza, che non si conosce prima. Lo riduce di
+dieci volte solo se è molto alta. I conti valgono per esiti a due
+valori e per una famiglia. Con undici famiglie giudicate insieme le
+soglie vanno alzate.
 
 Ne viene una conseguenza scomoda. **Un banco di venti o trenta
-conversazioni non può sostenere né smentire la parola
-«paragonabile».** Può mostrare differenze grandi. Può mostrare il
+conversazioni non può sostenere la parola «paragonabile». Può
+smentirla solo se la differenza è grande.** Può mostrare il
 profilo del §1, se le differenze fra famiglie sono nette. Per
 un'affermazione di parità servono centinaia di richieste per famiglia,
 scritte da qualcuno che non ha costruito il sistema, dopo che il
@@ -191,8 +235,8 @@ quelle riservate. La teoria aggiunge tre regole.
 «Una mossa di formazione mai usata nello sviluppo» è una definizione
 che chi costruisce può conoscere senza poterla preparare.
 
-**La conoscenza di partenza è quella che c'è.** I mantra del progetto
-vietano di inventare nel test la conoscenza che il test dichiara di
+**La conoscenza di partenza è quella che c'è.** I
+[mantra](../../MANTRA.md) del progetto vietano di inventare nel test la conoscenza che il test dichiara di
 scoprire. Vale anche qui. Una prova di trasferimento parte da ciò che
 il sistema sapeva prima che la prova fosse scritta.
 
@@ -215,6 +259,22 @@ permanente, e va messo in conto.
 
 L'ultima colonna è il motivo per cui il confronto serve prima di
 essere vinto. Ogni esito indica un capitolo.
+
+### 7.1 Che cosa è cambiato rispetto alla prima stesura
+
+- Si diceva che un sistema che risponde sempre «non lo so» supera
+  tutte le prove per variazione. Ne supera cinque su nove.
+- Si diceva che un banco piccolo non può né sostenere né smentire. Può
+  smentire.
+- L'errore grave era definito con l'uso a credito, che non si può
+  calcolare per il riferimento.
+- Le previsioni a favore di parrot0 non dichiaravano contro quale
+  riferimento valgono.
+- La riga «paragonabili» sui problemi nuovi non aveva fondamento.
+- La scala della regia era usata come se fosse un ordine solo.
+- Si diceva che una scorciatoia quasi per definizione non segue le
+  variazioni. Il ventiquattresimo testo ne costruisce una che le
+  segue.
 
 ## 8. Precedenti e debiti
 
