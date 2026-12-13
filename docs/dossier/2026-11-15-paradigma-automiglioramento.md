@@ -13,6 +13,8 @@
 > revisione fino alle condizioni che cambiano come si impara. Il
 > [capitolo 64](2026-12-13-scegliere-come-imparare.md) separa l'uso di
 > un modo di imparare dalla sua preferenza e dice che cosa può giudicarlo.
+> Il [capitolo 65](2026-12-13-la-dimensione-che-mancava.md) genera le
+> relazioni candidate quando la descrizione dei casi si rivela povera.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -601,6 +603,16 @@ caso che le separa non basta senza un giudizio indipendente dalla
 famiglia in gara. L'invarianza rispetto all'ordine delle esperienze
 esclude un modo di imparare senza chiedere esiti. Nelle clausole del
 contatto lo stato dipende dall'ordine di arrivo.
+
+Sessantacinquesimo testo,
+[La dimensione che mancava](2026-12-13-la-dimensione-che-mancava.md).
+Due occasioni uguali nella descrizione con giudizi opposti escludono una
+congiunzione di premesse. Le relazioni candidate si generano dai
+partecipanti della via fallita e dalle due relazioni primitive, per
+anelli. Ciò che si guarda per primo si crede con meno occasioni. La
+dimensione si trasferisce come vocabolario, il valore al più come
+ordine. Allargare la descrizione svaluta i sostegni che non si possono
+rileggere.
 
 ---
 

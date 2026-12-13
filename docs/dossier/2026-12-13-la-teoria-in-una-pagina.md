@@ -11,7 +11,9 @@
 > rappresentazione breve della strategia. Il [63](2026-12-13-ricordare-per-correggersi.md)
 > distingue quanto serve a decidere da quanto serve a correggersi.
 > Il [64](2026-12-13-scegliere-come-imparare.md) applica sostegno ed
-> esclusione alla scelta fra due modi di imparare.
+> esclusione alla scelta fra due modi di imparare. Il
+> [65](2026-12-13-la-dimensione-che-mancava.md) genera le relazioni
+> candidate quando tutte le rivali falliscono.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -291,6 +293,11 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   rivali tace senza un giudizio indipendente dalla famiglia. Un modo
   che dipende dall'ordine delle stesse esperienze si può escludere senza
   esiti esterni.
+- Il [capitolo 65](2026-12-13-la-dimensione-che-mancava.md) dà un
+  generatore alle caratteristiche relazionali su cui il capitolo 30 si
+  fermava. Partecipanti della via fallita, relazioni primitive, classi
+  note. Chi cerca più lontano deve vedere più occasioni per credere.
+  Le composizioni di relazioni restano fuori.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
