@@ -1,17 +1,23 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 13 dicembre 2026 · capitoli 58–66 · `6b06a37d`**
+> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–67 · `dd8f02f0`**
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
 > Che cosa basta per concludere? Quale alternativa potrebbe cambiare
 > la decisione? Se cambia una premessa, dove deve tornare l'attenzione?
 >
-> **Domanda proposta per il capitolo 67**
+> **Principio di lavoro, dal capitolo 67**
 >
-> Quando una regolarità si vede soltanto a una certa grana delle classi,
-> come sceglie parrot0 la grana a cui descrivere i casi? Come forma una
-> classe che ancora non possiede, e quante occasioni servono per crederla?
+> La risposta è lo stato fermo dell'ingresso sotto la conoscenza. Quello
+> stato include ciò che è rimasto aperto e ciò che è rimasto doppio.
+>
+> **Domanda proposta per il capitolo 68**
+>
+> Lungo il percorso di un turno di parrot0, dove esce un pezzo
+> dell'ingresso senza diventare un luogo aperto, e dove una seconda
+> lettura smette di essere calcolata? Quali circuiti rendono viva la KB
+> a ogni turno, e fin dove le clausole li possiedono già?
 
 ## Missione
 
@@ -42,7 +48,9 @@ teoria avrebbe dovuto spiegare.
 6. [65 · La dimensione che mancava](docs/dossier/2026-12-13-la-dimensione-che-mancava.md),
    §§II–III, §VI.3 e «Dove resta una scelta di chi scrive».
 7. [66 · La fila](docs/dossier/2026-12-13-la-fila.md), §§III–V e «Dove
-   resta una scelta di chi scrive». Qui comincia il problema aperto.
+   resta una scelta di chi scrive».
+8. [67 · Lo stato fermo](docs/dossier/2026-12-14-lo-stato-fermo.md),
+   per intero. È corto. Qui comincia il problema aperto.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -283,32 +291,74 @@ un modo di contare le catene. La soglia «tre parole» è fragile.
 «piena». A grana fine, aggettivo e nome, i due pezzi non coincidono.
 Il nome italiano è un'alternanza e sta fuori dalle due forme.
 
-### Lavoro aperto per il capitolo 67
+### Cambio di direzione, 14 dicembre 2026
 
-Il banco sono due classi. «Piena», che il lessico ricava per negazione
-(`contact_content`, riga 180). E le preposizioni che legano un nome
-italiano, che il lessico non distingue dalle altre funzionali.
+F. ha osservato che dal capitolo 64 al 66 la teoria si espandeva su sé
+stessa. Ogni capitolo apriva la domanda del successivo partendo dal
+proprio limite, e nessuno diceva perché parrot0 oggi non legge una frase
+che un LLM legge. La domanda sulla grana delle classi, proposta dal
+capitolo 66, **è sospesa**. Resta scritta in fondo a quel capitolo.
 
-- [ ] **Che cosa segnala che la grana è sbagliata.** Distinguere «troppo
-  fine», dove nessuna ripetizione si vede, da «troppo larga», dove ogni
-  candidata separa per caso.
-- [ ] **Da dove vengono le classi candidate.** Unioni di classi note,
-  complementi, classi definite da una posizione. Contarle.
-- [ ] **Quanto costa una classe nuova.** Applicare il costo di nominare.
-  Una classe formata per unione di j note fra c.
-- [ ] **Sostegno ed esclusione per una classe.** Quale caso separa
-  «preposizione che lega un nome» da «funzionale».
-- [ ] **L'alternanza.** Se una terza forma, due guardie che si
-  alternano, si ricava come la fila o chiede altro.
-- [ ] **Che cosa resta in memoria.** Una classe formata per una guardia
-  serve altrove? Collegare al terzo filtro del capitolo 30.
-- [ ] **Risalita.** Come `lexicon.p0` e `contact.p0` formano oggi le
-  classi di parole, e quali sono scritte a mano.
-- [ ] **Trasferimento.** Una classe di passi in un piano, formata dai
-  loro effetti.
+Due regole per i capitoli da qui in avanti.
 
-**Il capitolo avanza se** la costruzione produce la classe che serve a
-leggere «punto di ebollizione», senza riceverla.
+- La domanda di un capitolo viene da una differenza con un LLM, o da un
+  punto delle clausole in cui un turno perde qualcosa. Non dal limite
+  del capitolo precedente.
+- Un capitolo finisce con qualcosa che si può controllare su un turno.
+
+### Esito del capitolo 67
+
+Il [capitolo 67](docs/dossier/2026-12-14-lo-stato-fermo.md) nasce da un
+dialogo con F.
+
+- [x] La differenza con un LLM non è fra sfumato ed esatto. L'uscita di
+  un LLM è esatta, ed è il termine di un processo (§II).
+- [x] Il principio dello stato fermo (§III), con tre limiti dichiarati.
+- [x] Tre condizioni. Lo stato fermo esiste sempre, contiene le proprie
+  alternative, costa poco (§IV).
+- [x] La parola ignota e l'ambiguità chiedono il luogo aperto e le
+  derivazioni come fatti, che il nucleo ha (§§IV–V).
+- [x] Un criterio di tre domande leggibile su un turno (§VIII).
+
+**Risultato da ricontrollare per primo.** Il motore cerca le prove di
+un obiettivo e non calcola lo stato fermo minimo. Le due condizioni
+chiedono due strati, le letture sotto e i fatti sulle letture sopra.
+
+**Limite da tenere presente.** La frase costruita in un modo mai visto
+non ha avuto risposta. La scelta per attesa non è mostrata piccola. La
+terza condizione, il costo, è fuori dal capitolo. La tesi di F., che a KB viva e ricca non resti differenza,
+è una scommessa non misurata.
+
+### Lavoro aperto per il capitolo 68
+
+Cinque circuiti rendono viva la KB. I primi tre scattano a ogni turno.
+Il dossier ha studiato quasi soltanto il quinto.
+
+1. Dal residuo alla domanda. Ciò che non è letto resta un luogo aperto
+   e diventa una domanda a chi parla.
+2. Il rientro dentro il turno. Ciò che è derivato torna ingresso finché
+   niente cambia.
+3. Le derivazioni come fatti. La KB vede le proprie prove.
+4. Il ritiro per strato.
+5. La formazione di forme nuove.
+
+- [ ] **Seguire un turno sulle clausole.** Lettura statica, dal testo
+  alla risposta. Segnare ogni punto in cui una parola dell'ingresso
+  esce senza lasciare un luogo aperto.
+- [ ] **Dove la seconda lettura si perde.** Segnare ogni punto in cui il
+  primo successo ferma il calcolo. Distinguere dove è una scelta della
+  KB (la cessione fra facoltà) e dove è del motore.
+- [ ] **Che cosa possiede già il circuito 1.** Residuo del contatto,
+  quasi-contatto, domande dallo spazio negativo. Per quali costruzioni
+  valgono e che cosa manca perché valgano per ogni turno.
+- [ ] **Il costo.** Che cosa costa calcolare tutte le letture, e che
+  cosa lo limita senza tornare al primo successo.
+- [ ] **Una prova per «viva».** La stessa frase, detta due volte con una
+  battuta di insegnamento in mezzo chiesta da parrot0, viene letta in
+  due modi. Dire su carta che cosa deve valere perché riesca.
+
+**Il capitolo avanza se** indica, con le righe, almeno un punto in cui
+un turno perde un pezzo dell'ingresso e uno in cui perde una lettura.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -355,7 +405,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–66 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–67 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 
