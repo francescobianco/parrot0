@@ -483,6 +483,12 @@ indipendente. Lo scheletro dei turni coincide, le risposte no. Venti
 scelte non determinate contro le quattro viste dall'autore. Un esito
 favorevole paga solo i debiti di grado uno.
 
+Cinquantesimo testo,
+[`2026-12-13-le-misure-prima-dellesperienza.md`](2026-12-13-le-misure-prima-dellesperienza.md).
+La misura è la scelta, a ogni uso, di un punto della lista dei
+candidati. Senza esperienza la sceglie la posta. Quanti esiti servono
+per impararla, e da dove vengono senza un interlocutore.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
