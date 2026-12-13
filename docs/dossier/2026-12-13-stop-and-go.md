@@ -4,6 +4,10 @@
 > dal [primo incarico](#7-da-dove-ripartire-domani). Il quadro di partenza
 > è il repository a `86494b69`. Le fasi che seguono sono una proposta di
 > lavoro. Le prove indicate sono ancora da sostenere.
+>
+> **Seguito.** Il primo incarico è svolto nel
+> [capitolo 28](2026-12-13-quale-esperienza-cercare.md), che risponde
+> in parte alla domanda finale di questa pagina.
 
 La missione è portare parrot0 a reggere il confronto con un LLM di
 frontiera nella conversazione e nel ragionamento, con la propria

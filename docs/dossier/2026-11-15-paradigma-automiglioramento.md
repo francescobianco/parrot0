@@ -3,6 +3,9 @@
 > **Da dove riprendere.** Il [capitolo 27, Stop and go](2026-12-13-stop-and-go.md)
 > raccoglie il piano dei prossimi lavori, dal primo dubbio che parrot0
 > dovrebbe scoprire da sé al confronto con un interlocutore di frontiera.
+> Il [capitolo 28](2026-12-13-quale-esperienza-cercare.md) ne svolge il
+> primo incarico. Il lavoro successivo è la fase 2, il giro intero
+> scritto sulla carta (§11 del capitolo 28).
 
 > **Che cos'è questo file.** Il resoconto vivo di una sessione di lavoro, tenuto
 > aggiornato mentre procede. Richiesta di F.: studiare il progetto e fare gli
@@ -329,6 +332,19 @@ serie alla missione generale. Per ciascuna si indica quale lavoro deve
 passare dal supervisore a parrot0 e come riconoscere quel passaggio.
 Il prossimo incarico riguarda la scelta di un'esperienza capace di
 distinguere spiegazioni che finora hanno funzionato altrettanto bene.
+
+Ventottesimo testo (13 dicembre),
+[`2026-12-13-quale-esperienza-cercare.md`](2026-12-13-quale-esperienza-cercare.md).
+Generalizzare è dichiarare che certe differenze non contano. Il debito
+di una generalizzazione è l'elenco di quelle mai viste da sole, e si
+calcola dalla differenza fra lo schema in uso e il suo genitore
+prudente. La seconda spiegazione viene quindi dalla formazione stessa.
+Un uso è a credito quando il caso presente soddisfa lo schema e non il
+genitore. Per le congiunzioni si dimostra che le conferme simili ai
+sostegni valgono zero e che un controesempio insegna solo se differisce
+in una cosa. Il titolo a chiedere viene dalla decisione dell'altro. Un
+debito aperto trasforma la prosa ordinaria in prova. Restano fornite
+da noi le caratteristiche con cui si descrivono i casi.
 
 ---
 
