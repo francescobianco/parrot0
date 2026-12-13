@@ -57,8 +57,9 @@ Generalizziamo l'argomento.
 > **Una capacità appartiene al nucleo se ogni modo di acquisirla
 > leggendo episodi la adopera già.**
 
-Chiamiamolo criterio del regresso. Ha un rovescio, che è quello che
-serve ai mantra.
+Chiamiamolo criterio del regresso. È una condizione sufficiente. Il
+suo rovescio non ne segue. Lo adotto come regola di condotta, ed è
+quello che serve ai mantra. Vale salvo le altre ragioni del §8.1.
 
 > **Se esiste anche un solo modo di acquisire una capacità con ciò che
 > il nucleo ha già, quella capacità è un dato. Va nel seme o
@@ -202,9 +203,13 @@ con le loro dipendenze.
 
 **Può essere riguadagnato.** Quando il sistema incontra episodi che
 quello schema legge bene, e una formazione dagli episodi produce lo
-stesso schema, lo schema acquista una seconda origine. Ha casi, ha
-regole compatibili, ha debiti noti. Da quel momento sopravvive al
-ritiro dell'autore.
+stesso schema, lo schema acquista casi, regole compatibili e debiti
+noti. Non acquista ancora una seconda origine indipendente. Quegli
+episodi sono stati letti con schemi di lettura del seme, e alcuni con
+lo schema stesso. Per il capitolo 28, §4.1, non è una via
+indipendente. La robustezza resta uno finché non sono riguadagnati
+anche gli schemi con cui si è letto. Il riguadagno procede dunque per
+strati, e il primo strato non si riguadagna mai del tutto (§6.1).
 
 L'ultima dà una misura che mancava.
 
@@ -263,6 +268,15 @@ Tre osservazioni.
 
 Ogni colonna è usata. Nessuna delle otto voci è di troppo per il giro.
 
+La tabella è però troppo avara, come una revisione ha mostrato. Per
+il capitolo 29 ogni stazione è una specie di luogo aperto, e la
+colonna dei residui non è mai vuota. Le colonne «Luogo aperto» e
+«Risorsa e residuo» vanno dunque segnate a tutte le stazioni, e il
+formato anche alle stazioni 5 e 11. La registrazione serve anche alla
+7, che scrive un'origine, e alla 8, perché il capitolo 43 chiede che
+le frasi dette portino i prestiti da cui dipendono. La conclusione
+non cambia. Cambia che quattro voci servono ovunque.
+
 Il ritiro serve a una stazione sola. È anche l'unica voce senza la
 quale il sistema non può sbagliare impunemente. Il progetto lo ha già
 stabilito per conto suo. Dimenticare aggiunge uno strato.
@@ -275,15 +289,18 @@ storia del capitolo 29, §6.
 
 ## 8. Che cosa ne segue
 
-**Il nucleo è cresciuto da tre voci a otto.** Le cinque aggiunte hanno
-tutte la stessa natura. Non sono modi di ragionare. Sono obblighi di
-conservazione. Che cosa tenere di ogni prodotto, di ogni arresto, di
+**Il nucleo è cresciuto da tre voci a otto.** Il rientro era già nel
+quinto testo e il luogo aperto nel sesto. Le voci davvero aggiunte
+sono tre, la registrazione, la risorsa con il residuo e il ritiro
+come strato, più il contesto dentro il formato. Con il luogo aperto
+fanno i quattro obblighi di conservazione. Non sono modi di
+ragionare. Che cosa tenere di ogni prodotto, di ogni arresto, di
 ogni ricerca, di ogni ritiro. Il nucleo ragiona con due operazioni,
 come prima. Ricorda con più disciplina.
 
 **Tutto ciò che distingue un buon ragionatore da uno mediocre è nei
 dati.** Quando fermarsi, che cosa chiedere, a chi credere, quanto
-generalizzare, in che ordine cercare. È la tesi dell'ottavo testo
+generalizzare, in che ordine cercare. È la tesi del settimo testo, §5,
 vista dal fondo. Ed è una tesi che può essere falsa. Se una di queste
 capacità, messa nei dati, costa troppo per essere usata a ogni turno,
 finirà riscritta nel nucleo per necessità. Ogni volta che accade,
@@ -307,6 +324,23 @@ produce più costa rimediare.
   aggiungere una seconda, ciò che deve valere per ogni lettore. Il
   costo può essere una terza, e allora l'elenco sarebbe più lungo per
   motivi che questo capitolo chiama cedimenti.
+- Per la stessa ragione «otto voci e nessun'altra» non è dimostrato.
+  Il criterio dà almeno queste otto. Che non ce ne siano altre è
+  un'assunzione.
+- La colonna del regresso prova meno di ciò che le voci dicono. Per
+  l'economia prova che serve un criterio, non che sia questo. Per la
+  risorsa prova che serve terminare, non che serva il residuo. Per il
+  ritiro prova che serve ritirare, non che debba essere uno strato. Il
+  di più viene dalla seconda ragione, ciò che deve valere per ogni
+  lettore.
+- La seconda ragione è stata applicata solo ai mondi. Vale allo
+  stesso titolo per la fonte e il momento, che il §4.1 lascia fra i
+  dati. La distinzione che tengo è questa. Che ogni cosa abbia un
+  contesto e un'origine è struttura. Quali contesti e quali specie di
+  origine esistano è vocabolario.
+- L'economia ha parametri che il capitolo 36 dichiara. Il numero
+  delle candidate guardate e la posta. «Senza parametri liberi» era
+  troppo.
 - «Il formato» è una voce sola e contiene molte decisioni. Che cosa è
   un luogo, come si lega, come si sovrappone. Il sesto testo ne elenca
   sette proprietà. Contarlo come uno fa sembrare il nucleo più piccolo

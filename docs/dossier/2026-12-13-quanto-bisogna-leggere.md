@@ -33,8 +33,10 @@ variandolo.
 Un apprendista ha un solo parametro. Forma uno schema dopo averne
 incontrato r occorrenze.
 
-- r = 1 è l'apprendista del capitolo 28. Un caso basta per formare,
-  con i suoi debiti.
+- r = 1 forma da un caso, con i suoi debiti. Il modello conta lo
+  schema come coperto appena è formato, anche se i debiti sono aperti.
+  È una semplificazione grossa. Pagare i debiti costa i casi che
+  dicono i capitoli 28, 30 e 36, e il §4 ci torna.
 - r grande è un apprendista che corregge poco a ogni incontro e ha
   bisogno di ripetizioni.
 
@@ -69,18 +71,26 @@ Occorrenze necessarie per una copertura data.
 
 Si leggono tre cose.
 
-**La copertura cresce col logaritmo della lettura.** Nella prima
-tabella ogni riga legge dieci volte più della precedente e guadagna
-circa la stessa quota, fra 0,15 e 0,18. Finché gli schemi non
-finiscono. I primi mille incontri danno quasi metà della copertura. I
-successivi nove milioni danno l'altra metà.
+**La copertura cresce lentamente con la lettura.** Nella prima
+tabella, che ha esponente uno, cresce col logaritmo. Ogni riga legge
+dieci volte più della precedente e guadagna circa la stessa quota, fra
+0,15 e 0,18, finché gli schemi non finiscono. Quella quota dipende dal
+numero degli schemi. Con esponente 1,2 il guadagno per decade cala da
+sé, 0,12, poi 0,08, 0,05, 0,03. La forma logaritmica è dunque del
+modello con esponente uno, non una legge. I primi mille incontri
+danno quasi metà della copertura. I successivi dieci milioni danno
+l'altra metà.
 
 **Imparare da un caso vale un fattore, non un ordine di crescita.** Il
-rapporto fra le colonne è vicino a r. Nelle due tabelle sta fra due
-terzi di r e una volta e mezza r.
+rapporto fra le colonne è dell'ordine di r. Nella seconda tabella sta
+fra due terzi di r e una volta e mezza r. Nella prima, a pari
+copertura, sta fra 1,5 r e 1,75 r, e lo scarto è sistematico. Tende a
+circa 1,8 r.
 
-**La coda decide.** Passare da 0,90 a 0,99 costa sette volte tanto con
-la coda pesante e settantacinque volte con quella leggera.
+**La coda decide.** Per r = 1, passare da 0,90 a 0,99 costa sette
+volte tanto con la coda pesante e settantacinque volte con quella
+leggera. Per r più grandi il rapporto scende. Fra 3 e 5 volte nel
+primo caso, fra 55 e 60 nel secondo.
 
 ### 2.1 Perché il fattore è r
 
@@ -93,7 +103,7 @@ dopo n/r.
 cioè quando (n/r)·p ≥ 1. □
 
 Il conto con gli incontri casuali al posto di quelli attesi si scosta
-da r per la variabilità, come si vede nella tabella. La proposizione
+da r in modo sistematico, come si vede nella tabella. La proposizione
 dà la ragione dell'ordine di grandezza.
 
 La conseguenza va detta senza abbellirla. **Imparare da un caso solo
@@ -122,7 +132,8 @@ esempio in piccolo. Gli interi non si ripetono mai, i passi sì.
 
 **A quale livello si conta la copertura.** La tabella conta gli usi
 singoli. Una frase ne richiede molti. Con venti usi per frase e
-copertura 0,94, una frase su tre si legge senza arresti. Con 0,99,
+copertura 0,94, meno di una frase su tre si legge senza arresti, se
+gli usi di una frase sono indipendenti. Con 0,99,
 quattro su cinque. Per leggerne nove su dieci serve 0,995.
 
 Detto così sembra una condanna. Non lo è, per come è fatto il giro del
@@ -169,9 +180,14 @@ che è anche quella in cui i casi arrivano in fretta.
 
 Ne viene una precisazione della tesi del capitolo 39.
 
-> **Imparare da un caso vale un fattore r solo per chi conserva gli
-> episodi e tiene i debiti aperti come attese. Per chi conserva solo
-> gli schemi, vale molto meno.**
+> **Imparare da un caso vale un fattore r nella formazione. Nel
+> pagamento dei debiti vale meno. Chi conserva gli episodi non
+> ricomincia il conto da capo a ogni debito che si apre.**
+
+L'attesa del caso che paga è 1/q incontri con o senza memoria. La
+memoria fa sì che gli incontri già avvenuti contino. Il fattore r del
+§2 viene dall'aver contato uno schema come coperto con i debiti
+aperti, e va letto così.
 
 È una ragione in più, e quantitativa, per le voci 5 e 6 del nucleo
 del [capitolo 38](2026-12-13-che-cosa-non-si-impara.md).
@@ -185,11 +201,14 @@ dieci.
 |---|---:|
 | Una persona, fino all'età adulta | Fra cento milioni e un miliardo |
 | Un modello di frontiera, in addestramento | Migliaia di miliardi |
-| Rapporto | Da mille a diecimila |
+| Rapporto | Da mille a centomila |
 
-Il rapporto fra i due è molto più grande di qualunque r plausibile.
-Una persona, dunque, non raggiunge la propria competenza soltanto
-perché impara da meno ripetizioni. La raggiunge con molti meno schemi
+Il rapporto fra i due è più grande degli r che conosco, che per un
+modello stanno, a memoria, fra le decine e il migliaio di esposizioni.
+I due sistemi non sono però a pari copertura, e la coda da sola costa
+da sette a settantacinque volte. Con queste riserve, è plausibile che
+una persona non raggiunga la propria competenza soltanto perché
+impara da meno ripetizioni. La raggiunge con molti meno schemi
 di quanti un modello ne debba rappresentare, oppure con qualcosa che
 la lettura non dà. Le persone hanno un corpo e un mondo, e un sistema
 che legge no. Il
@@ -207,14 +226,20 @@ venti parole.
 | Un secondo | Due mesi |
 | Dieci secondi | Un anno e mezzo |
 
-La scala di una persona è dunque raggiungibile, se una frase si legge
-in circa un secondo e se il tempo per frase non cresce con ciò che si
-sa. Il secondo «se» è il
+La scala di una persona è dunque raggiungibile nella sua parte bassa,
+cento milioni di parole, se una frase si legge in circa un secondo, in
+un flusso solo e senza contare il costo delle formazioni, e se il
+tempo per frase non cresce con ciò che si sa. Un miliardo di parole
+chiede sedici anni a quel passo. Il secondo «se» è il
 [capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md). La
 scala di un modello di frontiera non è raggiungibile per questa via, a
 nessuna velocità ragionevole.
 
-Questo fissa l'obiettivo meglio di come la serie lo aveva detto.
+Il [capitolo 37](2026-12-13-che-cosa-conta-come-paragonabile.md), §1,
+e il capitolo 39, §5, avevano già fissato l'obiettivo così. Qui ha un
+conto. E va letto con la tabella rivista del capitolo 37. Sui problemi
+nuovi fatti di passi noti non c'è una previsione fondata. Su quelli
+che chiedono un'idea il riferimento è avanti.
 
 > **Il sistema non può sapere ciò che sa un modello di frontiera. Può
 > mirare a imparare come impara una persona, dalla quantità di lingua
@@ -223,6 +248,26 @@ Questo fissa l'obiettivo meglio di come la serie lo aveva detto.
 
 Il capitolo 37 misurava il confronto per famiglie. Questa conclusione
 dice su quali famiglie la teoria promette e su quali no.
+
+### 5.1 Che cosa è cambiato rispetto alla prima stesura
+
+Una revisione indipendente ha rifatto le tabelle, che reggono, e ha
+trovato questi punti.
+
+- La crescita logaritmica vale per esponente uno. Non è una legge.
+- Il fattore fra le colonne ha uno scarto sistematico da r.
+- I rapporti per la coda valevano per r = 1.
+- La conclusione del §4 non era derivata. La memoria non accorcia
+  l'attesa. Fa contare gli incontri passati.
+- Il rapporto fra le esposizioni va da mille a centomila, e il
+  «dunque» che ne seguiva era troppo forte.
+- La formula del capitolo 39 suppone una resa costante per testo. In
+  questo modello la resa cala circa come uno su n. La formula vale
+  come definizione dei fattori, non come legge.
+- Con un uso per parola, cento milioni di parole superano ciò che
+  serve nel modello per copertura 0,99 su duecentomila schemi, anche
+  con r = 30. Il modello dice dunque che a quella scala il numero
+  degli schemi, non la lettura, è ciò che non si conosce.
 
 ## 6. Che cosa il modello non vede
 

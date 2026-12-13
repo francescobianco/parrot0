@@ -45,7 +45,9 @@ Ha due difetti, e il secondo basta.
 **Non ha posto per ciò che l'altro crede e io no.** La sorella del
 ventitreesimo testo ha la pianta dell'anno scorso, con i colori
 invertiti. La sua convinzione contraddice ciò che so. In una
-conoscenza sola, con annotazioni, non c'è dove metterla.
+conoscenza sola, con annotazioni, si può mettere solo come frase
+reificata con il suo titolare. È già un contesto, tenuto in un altro
+modo.
 
 **Ogni lettore deve ricordarsi del filtro.** Il
 [capitolo 38](2026-12-13-che-cosa-non-si-impara.md), §4, lo ha detto
@@ -78,8 +80,10 @@ ciò che so.
 
 ## 3. Il prestito è un uso a credito
 
-Il progetto chiama ponte l'atto che fa valere in un contesto ciò che
-sta in un altro, per la durata di un ragionamento. Un prestito
+Chiamo ponte l'atto che fa valere in un contesto ciò che sta in un
+altro, per la durata di un ragionamento. La parola è usata nel
+progetto, e il capitolo 29, §4, la usa per un'altra cosa. Qui ha solo
+questo senso. Un prestito
 all'altro è un ponte dal mio contesto al suo.
 
 Da dove viene il diritto di prestare? Da uno schema sulle persone.
@@ -97,7 +101,9 @@ casi non sono arrivati.
 > appartiene è un uso a credito. Ha un debito, e il debito si paga
 > come gli altri.**
 
-Segue tutto ciò che il capitolo 28 dice degli usi a credito.
+Segue ciò che il capitolo 28 dice degli usi a credito, con una
+differenza. Gli schemi sulle persone non decidono sempre. Sono oggetti
+del capitolo 36, e un'eccezione non li elimina.
 
 **È la condizione ordinaria.** Quasi tutto ciò che si attribuisce a un
 interlocutore è prestato. Non è un difetto.
@@ -112,10 +118,11 @@ conversazione. Poi nella memoria. Solo alla fine si chiede.
 
 **Chiedere costa, e il titolo a chiedere è stretto.** «Sai che cos'è
 una capitale?» è quasi sempre una domanda sbagliata. Costa un turno e
-può offendere. La mossa del capitolo 28, dire la divisione, qui ha una
-forma nota. Si dice la cosa in un modo che regge in entrambi i casi.
-«Roma, la capitale, cioè la città dove ha sede il governo.» Chi sa
-non perde niente. Chi non sa riceve ciò che gli serve.
+può offendere. C'è una mossa diversa dal dire la divisione del
+capitolo 28. Si dice la cosa in un modo che regge in entrambi i casi,
+e il dubbio perde il titolo. «Roma, la capitale, cioè la città dove ha
+sede il governo.» Chi non sa riceve ciò che gli serve. Chi sa paga un
+po' di carico, nel senso del capitolo 33, e a volte lo dice. «Lo so.»
 
 ## 4. Chi lo corregge
 
@@ -135,9 +142,12 @@ punti distinti.
 
 **In ciò che ho già detto.** Le frasi che avevo scelto contando su
 quel prestito poggiavano su di esso. Erano dipendenze. Ritirato il
-prestito, quelle frasi tornano a essere obblighi aperti. È ciò che fa
-una persona attenta. «Scusa, prima ho dato per scontato che… lo
-ridico.» Non è cortesia aggiunta. È la conseguenza del ritiro.
+prestito perché l'altro non sapeva, quelle frasi tornano a essere
+obblighi aperti. È ciò che fa una persona attenta. «Scusa, prima ho
+dato per scontato che… lo ridico.» È una regola che aggiungo. Il
+capitolo 29, §7, dice che le cose dette restano dette. Qui restano
+dette e non sono arrivate. Se il prestito cade nell'altro verso, «lo
+so», non c'è niente da ridire.
 
 **Nello schema sulle persone.** Un'eccezione non lo smentisce. Si
 registra. Se le eccezioni si accumulano, il
@@ -160,7 +170,9 @@ contesto dell'altro. Vi stanno ciò che ha detto, ciò a cui ha avuto
 accesso, e i prestiti aperti per l'occasione. Ciò che so e non gli ho
 prestato lì non c'è. Non occorre ricordarsi di non usarlo.
 
-La rilettura produce dunque arresti veri. Un pronome che per me ha un
+La rilettura produce dunque arresti. Sono arresti di una mia
+simulazione, fatta con schemi di lettura miei. Il capitolo 33, §1,
+avverte che una lettura che si conferma da sola non è una conferma. Un pronome che per me ha un
 riferimento e nel suo contesto no. Una parola che non gli ho prestato.
 Sono i residui della tabella del capitolo 33, §1, e ora si sa da dove
 vengono.
@@ -234,6 +246,14 @@ Passa, a due condizioni.
   riempito per comodità da ciò che so è il filtro del §1 con un altro
   nome.
 
+Una revisione ha indicato tre cose che questo controllo non copre.
+Le conseguenze derivate dentro il contesto dell'altro da regole
+prestate entrano senza un atto proprio, e devono portare il prestito
+fra le dipendenze. Prestare buona parte di ciò che so, un prestito
+alla volta con inizio e fine, è il filtro del §1 calcolato al momento
+del prestito, e il suo costo non l'ho contato. E gli schemi sulle
+persone, in un sistema giovane, sono seme senza casi.
+
 ## 8. Che cosa resta fuori
 
 **Più di un interlocutore.** Un testo per molti lettori, una
@@ -248,7 +268,8 @@ crede un'altra ha due contesti, e solo uno è visibile.
 **Che cosa gli importa.** Il titolo dipende da che cosa l'altro deve
 decidere. Il [ventunesimo testo](2026-12-13-origine-del-compito.md) lo
 ricava in parte dalla richiesta. Che cosa valga per lui un esito
-rispetto a un altro resta fuori, come nel capitolo 36.
+rispetto a un altro restava fuori. Lo riprende il
+[capitolo 47](2026-12-13-che-cosa-importa-allaltro.md).
 
 **Il costo.** Una rilettura per ogni frase detta raddoppia il lavoro
 dell'espressione. Due riletture, dove un prestito ha titolo, lo

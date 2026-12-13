@@ -78,18 +78,28 @@ ciascuna chiama.
 | Due schemi che prendono entrambi | Nessuno da cercare. È il bivio | Distinzione, quando arriva il caso che li separa |
 | Un'attesa smentita dall'esito | Ciò che distingue questo caso dai conformi | Eccezione, o schema che spiega il residuo |
 
-Restano fuori due mosse, il ruolo e l'unità. Nessun arresto le chiama.
-Nascono dalla ricorrenza. Quando un episodio viene riposto e
-nell'indirizzo dove va ce n'è già uno con la stessa figura, i due si
-trovano accanto. È la seconda sorgente di mosse del dodicesimo testo,
-e il [capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md)
-dà il meccanismo che li fa incontrare senza cercare. Anche la licenza
-nasce così, da un bisogno servito più volte dalla stessa offerta.
+Restano fuori tre mosse. Il ruolo, l'unità e la licenza. Nessun
+arresto le chiama. Nascono dalla ricorrenza. Quando un episodio viene
+riposto e nell'indirizzo dove va ce n'è già uno con la stessa figura,
+i due si trovano accanto. La ricorrenza è una delle sorgenti di mosse
+del dodicesimo testo. Il
+[capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md) dà
+un indirizzo per le attese semplici. Che due episodi con la stessa
+figura finiscano allo stesso indirizzo è una richiesta in più, che
+quel capitolo non soddisfa. La licenza nasce da un bisogno servito più
+volte dalla stessa offerta.
+
+Va anche detto che le prime due righe usano i nomi del sedicesimo
+testo in modo largo. Assegnare una parola ignota a una classe che si
+tiene, o nominare con una parola nuova una relazione che si tiene,
+non è nessuna delle sette mosse in senso stretto. È ciò che la
+[forma del contatto](../../kb/core/contact.p0) chiama «potrebbe
+nominare».
 
 La corrispondenza non è uno a uno. Ogni specie di vuoto chiama un
-piccolo insieme di mosse candidate. È abbastanza per togliere la
-scelta all'autore, e non abbastanza per dire che il repertorio sia
-dimostrato completo.
+piccolo insieme di mosse candidate. Restringe la scelta dell'autore.
+Non la toglie, perché la tabella l'ho scritta io, e non basta per
+dire che il repertorio sia completo.
 
 ## 3. Quanto aprire, da un caso solo
 
@@ -100,18 +110,22 @@ Paese, o per qualunque cosa?
 Il diciassettesimo testo, traducendo il primo mantra, dava la
 risposta. Si apre ogni luogo il cui riempitivo non era essenziale a
 ciò che ha colmato l'arresto, e lo si restringe alla classe più
-stretta già nota.
+stretta già nota. Qui una città e un Paese.
 
-«Essenziale a ciò che ha colmato l'arresto» ha un senso esatto. Il
-riempimento è una derivazione, e ha dipendenze. Per proporre che
-«capitale» nomini «si trova in» è servito un fatto solo, che Roma si
-trova in Italia. Non è servito niente di proprio a Roma. Dunque
-entrambi i posti si aprono.
+«Essenziale a ciò che ha colmato l'arresto» ha un senso abbastanza
+preciso. Il riempimento è una derivazione, e ha dipendenze. Per
+proporre che «capitale» nomini «si trova in» è servito un fatto solo,
+che Roma si trova in Italia. Di Roma e dell'Italia non è servita
+nessun'altra proprietà. Dunque entrambi i posti si aprono, fino alla
+classe di ciascuno.
 
-È la compilazione di una prova del capitolo 32, §5, e ne eredita la
-proprietà. L'ampiezza dello schema non è una scommessa in più. È
-quanto la giustificazione copre. La scommessa è una sola, ed è la
-scelta del riempitivo.
+L'ampiezza è dunque quanto la giustificazione copre. Non è però senza
+debito. La proposizione del capitolo 32, §5, vale per derivazioni
+fatte di soli fatti e regole positivi, e dà un debito proprio a una
+forma scelta fra più derivazioni possibili. Qui la derivazione poggia
+sull'identità indovinata ed è stata scelta fra candidati. L'ampiezza
+eredita tutto il debito dell'ipotesi. E la restrizione alla classe
+più stretta è una seconda scommessa, quella del genitore prudente.
 
 Tutto il resto dell'episodio, ciò che c'era e non è servito, è il
 campo del [capitolo 30](2026-12-13-origine-delle-caratteristiche.md).
@@ -122,7 +136,12 @@ Sta nel debito.
 Il capitolo 28, §10, dichiarava una scelta nostra. Quale delle regole
 compatibili sia «in uso». Ora ha un'origine.
 
-I candidati del §1 sono le compatibili. Tutti leggono l'episodio.
+I candidati del §1 sono alcune delle compatibili. Tutti leggono
+l'episodio. Non sono tutte. Il capitolo 28 definisce le compatibili
+per classe di regole e per casi, senza che qualcuno le proponga. La
+lista contiene solo ciò che le sorgenti hanno restituito in quella
+ricerca. La regola vera, che una capitale sta nel suo Paese e non
+viceversa, non è fra i tre.
 
 | Candidato | Che cosa dice di una città che sta in un Paese |
 |---|---|
@@ -130,13 +149,19 @@ I candidati del §1 sono le compatibili. Tutti leggono l'episodio.
 | «Capitale» nomina «fa parte di» | Ne è capitale |
 | «Capitale» nomina una relazione nuova, vista fra Roma e l'Italia | Non si sa |
 
-Il criterio di economia sceglie quello in uso. Quello che aggiunge
-meno, cioè una relazione già tenuta. Gli altri restano scritti
-accanto. Dove si dividono è il debito.
+Il criterio di economia scarta il terzo, che aggiunge una relazione.
+Fra i primi due non sceglie, perché sono entrambe relazioni già
+tenute. Sceglie l'ordine delle sorgenti. «Si trova in» viene dal turno
+stesso. Quell'ordine è un dato appreso, per il capitolo 38, §4.1. Gli
+altri candidati restano scritti accanto. Dove si dividono c'è debito.
 
-> **Uno schema formato da un arresto nasce con le sue alternative. Il
-> debito non va ricostruito dopo. È il resto della lista dei
-> candidati.**
+> **Uno schema formato da un arresto nasce con le sue alternative. La
+> lista dei candidati è la parte del debito già nota. Porta la data
+> della ricerca che l'ha prodotta.**
+
+Il debito intero è più largo. Per i capitoli 30 e 34, di una
+formazione da un caso solo è tutto il campo. La lista è un limite
+inferiore, e una ricerca successiva può allungarla.
 
 Ne segue un requisito semplice, che i capitoli precedenti chiedevano
 in modo più oscuro. Registrare una formazione vuol dire conservare la
@@ -169,9 +194,11 @@ Milano non produce più una risposta sbagliata. Produce «non lo so,
 dipende da che cosa vuol dire capitale».
 
 «Ciò che viene aggiunto non ripete» è una condizione di formazione.
-Terzo piano. Si insegna con una frase, e si può anche ricavare, col
-registro del [capitolo 31](2026-12-13-correggere-il-modo-di-imparare.md),
-dalle fusioni che sono fallite.
+Terzo piano. Si insegna con una frase. Ricavarla dalle fusioni
+fallite, col registro del
+[capitolo 31](2026-12-13-correggere-il-modo-di-imparare.md),
+chiederebbe che il connettivo fosse fra le cose registrate di una
+formazione. Oggi non lo è.
 
 L'errore del laboratorio non era dunque una stranezza del caso. Era
 l'esito atteso di un lettore che ha l'economia e non ha ancora quella
@@ -247,19 +274,42 @@ qualcosa. È la misura, ed è appresa.
 ## 8. Che cosa cambia nei capitoli precedenti
 
 - **Capitolo 28, §10.** Due delle cinque scelte dichiarate hanno ora
-  un'origine. Quale schema è in uso lo dice l'economia sulla lista dei
-  candidati. Perché una fusione lo dice la specie del vuoto.
+  un'origine parziale. Quale schema è in uso lo dicono l'economia e
+  l'ordine delle sorgenti sulla lista dei candidati, e il
+  [capitolo 50](2026-12-13-le-misure-prima-dellesperienza.md) aggiunge
+  la posta. Perché una fusione lo dice la specie del vuoto.
 - **Capitolo 29, §8.** La stazione 10 non ha più bisogno di qualcuno
   che sappia che cosa deve uscire, per le formazioni che nascono da un
   arresto. La forma del contatto alla stazione 1 è sostituita
   dall'arresto con ciò che gli sta intorno.
-- **Capitolo 29, §2.** La stazione 10 non è una stazione a parte. È il
-  motore delle altre, applicato a un luogo che attende uno schema. Le
-  stazioni diventano dieci, e la formazione può avvenire dentro la
-  lettura.
+- **Capitolo 29, §2.** Per le formazioni che nascono da un arresto, la
+  formazione è il motore delle altre stazioni applicato a un luogo che
+  attende uno schema, e può avvenire dentro la lettura. La stazione 10
+  resta, per le tre mosse che nascono dalla ricorrenza. Le stazioni
+  sono ancora undici.
 - **Capitolo 41, §4.** La fase 2 resta non chiusa, per una ragione più
   stretta. Il giro ha bisogno di noi dove nessun arresto avviene e
   dove il seme non dà una forma al vuoto.
+
+## 8.1 Che cosa è cambiato rispetto alla prima stesura
+
+Una revisione indipendente ha trovato questi punti.
+
+- Le mosse fuori dagli arresti sono tre, non due.
+- L'ampiezza non è senza debito. La proposizione del capitolo 32 non
+  si applica a una derivazione che poggia su un'ipotesi.
+- I candidati non sono le compatibili. Sono la parte che una ricerca
+  ha restituito. Il debito è più largo della lista.
+- Fra due relazioni già tenute l'economia non sceglie. Sceglie
+  l'ordine delle sorgenti.
+- La stazione 10 non scompare.
+- Che la formazione sia un riempimento lo diceva già il capitolo 29,
+  §1. Che da un caso solo si formi aprendo ciò che non è servito lo
+  dicevano il diciassettesimo testo, §4.1, e il capitolo 34, §3. Il
+  capitolo aggiunge la tabella delle specie di vuoto e la lista dei
+  candidati come registrazione.
+- Le sorgenti del §1 sono quattro delle sei del capitolo 29.
+  L'interlocutore e il mondo valgono anche per la formazione.
 
 ## 9. Precedenti e debiti
 

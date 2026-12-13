@@ -57,8 +57,11 @@ rientro, e quattro obblighi di conservazione. Tutto il resto è dato.
 Ciò che è scritto a mano vale come una lezione dell'autore non ancora
 messa alla prova.
 
-**Che cosa si promette.** Ragionamento paragonabile, su ciò che si
-impara strada facendo e deve restare. Non l'estensione di ciò che un
+**Che cosa si promette.** Un vantaggio su ciò che si impara strada
+facendo e deve restare. Ritirare, dire da dove viene, dire che cosa
+non si sa. Sui problemi nuovi fatti di passi noti il capitolo 37 non
+ha una previsione fondata. Su quelli che chiedono un'idea il
+riferimento è avanti. Non l'estensione di ciò che un
 modello ha letto. La scala raggiungibile è quella della lingua che
 incontra una persona.
 
@@ -100,8 +103,10 @@ quattro volte.
 
 Se un ritiro toglie dieci episodi e il conto che li comprendeva resta
 com'era, il sistema ha due strutture che non si accordano. È
-esattamente il caso che l'ottavo testo temeva, e la teoria recente lo
-rende facile da produrre. Nessun capitolo lo aveva detto.
+esattamente il caso che l'ottavo testo, §3.1, temeva, e la teoria
+recente lo rende facile da produrre. Vale anche per il conto per
+casella del capitolo 36 e per la lista dei candidati del capitolo 42,
+che porta la data della ricerca che l'ha prodotta.
 
 Due righe non passano pulite.
 
@@ -127,12 +132,12 @@ quelli rimasti.
 | Le voci estranee cadono a velocità esponenziale | 30 | Dimostrato per voci indipendenti. Lento per le voci rare |
 | La robustezza è un minimo insieme di ritiri | 31 | Definizione. Riguarda le dipendenze note |
 | Una prova positiva compilata non contrae debiti propri | 32 | Dimostrato. Falso per prove che poggiano su assenze |
-| Una distinzione conviene quando risparmia più di quanto costa nominarla | 36 | Argomentato. La relazione con la stima del 30 è dimostrata nel modello |
+| Una distinzione conviene quando risparmia più di quanto costa nominarla | 36 | Argomentato. La relazione con la stima del 30 è dimostrata trascurando il costo delle frequenze |
 | Imparare da un caso vale un fattore e non un ordine | 40 | Dimostrato in un modello a soglia, controllato per conto diretto |
 | Le specie di debito sono un repertorio chiuso | 28 | **Ipotesi**, da controllare mossa per mossa |
 | Ogni stato intermedio si può dire | 29 | **Requisito**, mostrato su quattro stazioni |
 | L'attesa basta come indirizzo | 32 | **Solo per attese semplici** |
-| Il nucleo ha otto voci e nessun'altra | 38 | **Argomentato** con un criterio sufficiente e non necessario |
+| Il nucleo ha almeno otto voci | 38 | **Argomentato** con un criterio sufficiente. Che non ce ne siano altre è un'assunzione |
 | Le condizioni si possono imparare in numero sufficiente leggendo | 39 | **Assunzione portante.** Niente la sostiene se non l'esempio delle persone, che hanno anche un mondo |
 | Le somiglianze che servono vengono nominate in tempo | 39 | **Aperta.** È il punto in cui la teoria è più esposta dal primo testo |
 
@@ -145,9 +150,9 @@ perché, se quelle due reggono, il sistema lo sappia sfruttare.
 |---:|---|---|
 | 1 | Riconoscere da sé il caso che distinguerebbe due spiegazioni | Fatto dentro una classe fissata di regole (28). Restano scelte dell'autore la classe, quale schema è in uso, e la mossa che ha formato lo schema |
 | 2 | Scrivere il giro intero | Scritto dalla stazione 3 in poi (29). **Non chiuso.** All'ingresso e alla formazione resta qualcuno che sa dove guardare |
-| 3 | Imparare dalla prosa ordinaria | Descritto che cosa un testo offre e che cosa tenere (34). Non descritto il ritmo (40 dà solo la forma) |
+| 3 | Far compiere il ciclo a parrot0 in una conversazione vera | Non cominciata. È costruzione |
 | 4 | Correggere il modo di imparare | Unificato in una regola sola per sei cautele, con una misura della regia esterna (31). Le coordinate sono un elenco nostro |
-| 5 | Efficienza, risposta aperta, filo a distanza | Principio e condizioni (32, 33). La condizione sui luoghi derivati è la più incerta |
+| 5 | Efficienza, risposta aperta, filo a distanza, prosa ordinaria | Principio e condizioni (32, 33). Che cosa un testo offre (34) e la forma del ritmo (40). La condizione sui luoghi derivati è la più incerta |
 | 6 | Confronto con un modello di frontiera | Disegno del confronto e della seconda condizione di riuscita (37), ragione del profilo atteso (39), limite dichiarato dell'obiettivo (40) |
 
 Il criterio del capitolo 27 per finire la fase di studio non è
@@ -243,9 +248,17 @@ esiti la smentirebbero, e sono distinguibili.
 | Il grado della regia non scende fra un apprendimento e il successivo, a sistema fermo | Il terzo piano non impara | 31, 37 |
 | Una capacità messa nei dati viene riscritta nel nucleo per necessità, più volte | Il criterio del regresso non basta. La divisione fra nucleo e dati è sbagliata | 38 |
 
-Nessuno di questi esiti si può osservare oggi. Tutti e cinque
-diventano osservabili appena un giro gira su testi veri con le
-formazioni registrate.
+Per quanto so, nessuno di questi esiti è stato misurato in questa
+forma. Tutti e cinque diventano osservabili appena un giro gira su
+testi veri con le formazioni registrate.
+
+La tabella ha difetti che una revisione ha indicato. Nessuna riga ha
+una soglia. Nella prima, appiattirsi vuol dire fermarsi sotto uno. La
+seconda va letta sulle parafrasi e sulle costruzioni mai incontrate,
+non sulle prove di ruoli e dipendenze. La quarta va detta come nel
+capitolo 37 rivisto. La frazione di problemi chiusi senza chiedere non
+cresce. La quinta non è netta, perché il capitolo 38 ammette il costo
+come ragione legittima.
 
 ## 7. Che cosa fare per primo, quando si costruirà
 

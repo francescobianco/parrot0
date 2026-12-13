@@ -70,8 +70,8 @@ La differenza vera sta altrove, e il §3 la cerca.
 | 4 | **Il rientro** | Fra uno strato e il successivo è gratuito. Oltre la profondità fissa passa solo dal testo prodotto, che rientra come ingresso |
 | 5 | **La registrazione** di origine, dipendenze, formazione | Assente per ciò che sta nei pesi. Per ciò che sta nel contesto, il testo d'origine è presente e si può guardare |
 | 6 | **Il luogo aperto** che resta con una forma | Nessun oggetto dedicato. Ciò che manca resta, al più, implicito nei vettori, e si conserva oltre il passaggio solo se viene scritto |
-| 7 | **La risorsa e il residuo** | Il calcolo per segno è fisso, quindi termina sempre. Non lascia traccia di ciò che non ha guardato |
-| 8 | **Il ritiro come strato** | Nel contesto una correzione scritta può essere seguita. Nei pesi non si ritira niente senza un altro addestramento |
+| 7 | **La risorsa e il residuo** | Il calcolo per segno è fisso, quindi termina sempre. Quanto generare lo sceglie il modello entro un tetto esterno. Non lascia una traccia leggibile di ciò che non ha guardato |
+| 8 | **Il ritiro come strato** | Nel contesto una correzione scritta può essere seguita. Nei pesi un ritiro non è affidabile e non porta con sé le conseguenze, anche con le tecniche che modificano i pesi direttamente |
 
 Quattro righe meritano un commento.
 
@@ -93,9 +93,10 @@ un'affermazione su ciò che un modello addestrato fa, e non segue dalla
 sola architettura. Un modello può avere imparato a rappresentare in
 qualche misura la propria incertezza.
 
-**Righe 5 e 8.** Sono le due voci per cui il sesto testo diceva che un
-sistema a formato unico sarebbe diverso da un LLM e non una sua
-approssimazione.
+**Righe 5 e 8.** Il sesto testo, §6, nominava due differenze. Che un
+modello non può leggere ciò che sa, e la permanenza immediata. La
+registrazione e il ritiro sono ciò che le rende usabili. Il legame
+l'ho fatto io.
 
 ## 3. Dove sta la differenza vera
 
@@ -130,10 +131,12 @@ fase di studio finisce**, perché decide se il resto ha una scala
 praticabile.
 
 Un vantaggio c'è, ed è quello che giustifica il tentativo. Un sistema
-che registra le proprie formazioni impara da un caso ciò che gli basta
-un caso per imparare, e sa di quale caso avrebbe bisogno. Il capitolo
-28 è interamente su questo. Un modello addestrato per correzione dei
-pesi ha bisogno di molte ripetizioni per ogni regolarità. Dentro il
+che scrive in modo discreto forma da un caso. È la permanenza
+immediata del primo testo, §8. Se in più registra le formazioni, sa di
+quale caso avrebbe bisogno per pagare il debito. Il capitolo 28 è su
+questo. Un modello addestrato per correzione dei pesi ha di solito
+bisogno di più ripetizioni, anche se alcune sequenze le trattiene dopo
+pochissime esposizioni. Dentro il
 contesto impara in fretta, ma ciò che impara svanisce.
 
 ### 3.2 La somiglianza
@@ -151,8 +154,8 @@ e propagazione sono domande rivolte a un solo ordine. Quel testo
 poneva una condizione, l'unicità della struttura. Nessuna seconda
 struttura deve rispondere per conto proprio a una di quelle domande.
 
-I capitoli da 28 in poi hanno aggiunto tre modi di interrogare
-quell'ordine. Nessuno è una grandezza continua.
+La serie ha tre modi di interrogare quell'ordine, alcuni dai testi 16
+e 22. Nessuno è una grandezza continua.
 
 | Ciò che la vicinanza dà | Il surrogato | Dove |
 |---|---|---|
@@ -220,11 +223,16 @@ Mettiamo queste aggiunte accanto alle voci del capitolo 38.
 | Il registro di ciò che è stato cercato e fatto | 7, il residuo |
 | La memoria in file, che si può correggere | 8, il ritiro, e la permanenza |
 
-> **Le cinque voci che il capitolo 38 ha aggiunto al nucleo sono
-> quelle che, intorno a un modello di frontiera, vengono costruite da
-> fuori.**
+> **Le voci 4–8 del nucleo del capitolo 38 somigliano a ciò che,
+> intorno a un modello di frontiera, viene costruito da fuori.**
 
-Non l'avevo cercato. Le cinque voci erano venute dai capitoli 29–35,
+La corrispondenza è larga. Il rientro attraverso il testo prodotto è
+già nell'architettura. Un registro delle azioni non è un residuo di
+ciò che non si è guardato. Un file che si sovrascrive è il contrario
+di un ritiro come strato. Le aggiunte esterne coprono lo stesso
+bisogno e non soddisfano gli stessi obblighi.
+
+Non l'avevo cercato. Tre di quelle voci erano venute dai capitoli 29–35,
 ragionando su che cosa serve per chiudere un giro. La coincidenza è
 un indizio che l'elenco non è arbitrario. Non è una prova. Chi
 costruisce quelle aggiunte e chi ha scritto questi capitoli hanno
@@ -246,8 +254,8 @@ una ragione.
 
 **L'assunzione del settimo testo si divide in due.** La parte «le
 operazioni sono fisse, le condizioni si imparano» vale per entrambi i
-sistemi e non è più un'assunzione rischiosa. La parte rischiosa è
-un'altra. Che le condizioni si possano imparare in numero sufficiente
+sistemi. Non era quella in dubbio. La parte rischiosa del settimo
+testo era, ed è, un'altra. Che le condizioni si possano imparare in numero sufficiente
 leggendo, senza la correzione dei pesi e senza la vicinanza. È il
 §3.1 più il §3.2.
 
@@ -264,7 +272,8 @@ superarlo, su ciò che in una conversazione o in un lavoro si impara
 strada facendo e deve restare. Il confronto del capitolo 37 andrebbe
 pesato così.
 
-**Resta aperta la via mista.** Il
+**Resta aperta la via mista.** L'ottavo testo, §7.2, e il capitolo 35,
+§7, la nominano. Il
 [dodicesimo testo](2026-11-15-esatto-e-graduato.md) trattava l'esatto
 e il graduato come due regimi dello stesso sistema. Niente in questo
 confronto vieta che un ordine graduato fra candidati venga da una
@@ -284,7 +293,20 @@ di vicinanza lo sia.
   premia una risposta fluente.
 - La tabella del §4 fa corrispondere cinque aggiunte a cinque voci.
   Ho scelto io quali aggiunte elencare.
-- «Impara da un caso ciò che gli basta un caso per imparare» è una
+- Una revisione indipendente ha corretto più punti. Che un modello
+  «non possa» distinguere le tre assenze era troppo. Ci sono indizi
+  di segnali interni per ciò che conosce e non conosce. Che il suo
+  seme sia vuoto è falso con la definizione del capitolo 38. Il
+  vocabolario dei segni, le istruzioni di sistema e i dati curati sono
+  seme. La riga 1 non ha una voce per i contesti, che il capitolo 38,
+  §4, ha messo nel formato. Un trasformatore non ha una separazione di
+  mondi nella struttura. La divisione fra operazioni fisse e
+  condizioni apprese non è quella del sedicesimo testo, §3.1, che
+  riguarda le mosse di formazione. La mossa di formazione fissa di un
+  trasformatore è la correzione dei pesi.
+- La formula del §3.1 suppone una resa costante per testo. Il
+  capitolo 40 mostra che cala.
+- «Impara da un caso ciò che gli basta un caso per imparare» era una
   proprietà del modello del capitolo 28, dentro una classe fissata di
   regole. Non è una misura.
 
