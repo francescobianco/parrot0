@@ -1,8 +1,18 @@
 # Dossier — il paradigma di automiglioramento (sessione del 15 novembre 2026)
 
-> **Da dove riprendere.** Dalla
-> [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
-> (capitolo 41). Riassume i capitoli 28–40, dice che cosa è dimostrato
+> **Da dove riprendere.** Il [capitolo 58](2026-12-13-teoria-a-livelli.md)
+> ordina la teoria per livelli di concretezza, dalle abilità cognitive
+> manifeste alla conoscenza prolog-like. Il [capitolo 59](2026-12-13-dal-ragionamento-alla-kb.md)
+> scende lungo i livelli e risale dalle clausole già presenti in parrot0.
+> Il [capitolo 60](2026-12-13-quando-basta-una-parte.md) ricava quando
+> basta una parte del sapere. Il [capitolo 61](2026-12-13-formare-il-prossimo-passo.md)
+> mostra come ricavare una strategia e una grandezza che la guida.
+> Il [capitolo 62](2026-12-13-scoprire-che-cosa-contare.md) ricava
+> le unità della misura dagli esiti delle operazioni. Il
+> [capitolo 63](2026-12-13-ricordare-per-correggersi.md) segue la
+> revisione fino alle condizioni che cambiano come si impara.
+> La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
+> (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
 > a sei fasi è nel [capitolo 27, Stop and go](2026-12-13-stop-and-go.md).
 > I capitoli 28–37 sono stati corretti dopo due revisioni
@@ -539,6 +549,47 @@ Prova mirata con criteri scritti prima: quattro lettori, due senza i
 capitoli, tutti soddisfano i criteri. Ritira il caso del capitolo 56.
 Sulla carta si confronta solo la condotta, e lì teoria e modello
 prudente coincidono. Ciò in cui differirebbero chiede di costruire.
+
+Cinquantottesimo testo,
+[Una teoria a livelli di concretezza](2026-12-13-teoria-a-livelli.md).
+Su indicazione di F. ripartiamo dalle abilità manifeste. Fra queste e
+le clausole distinguiamo il problema da risolvere, i circuiti, le
+operazioni e la rappresentazione. Quando un livello spiega il successivo?
+Che cosa resta da spiegare se il sistema sa comporre passi già noti?
+
+Cinquantanovesimo testo,
+[Dal ragionamento alla conoscenza prolog-like e ritorno](2026-12-13-dal-ragionamento-alla-kb.md).
+Come si forma un passaggio intermedio. Una legge per scegliere una
+sequenza di osservazioni, una condizione per escluderne intere famiglie
+e una proprietà ricavata dalle regole additive esistenti. Seconda discesa
+sulla formazione e il ritiro di corrispondenze fra relazioni.
+
+Sessantesimo testo,
+[Quando basta una parte della conoscenza](2026-12-13-quando-basta-una-parte.md).
+Un sostegno e un'esclusione richiedono ricerche diverse. Come si può
+tralasciare una dipendenza anche in presenza di cicli, quali garanzie
+di copertura occorrono e che cosa riaprire se cambia una premessa.
+
+Sessantunesimo testo,
+[Come si forma il prossimo passo](2026-12-13-formare-il-prossimo-passo.md).
+La capacità di risolvere i problemi successivi impone condizioni al
+primo passo. In una famiglia finita si ricavano la strategia e, variando
+le risorse, la distinzione fra stati che corrisponde al numero di
+alternative. Confronto con i percorsi di indagine, isolamento e piano.
+
+Sessantaduesimo testo,
+[Scoprire che cosa contare](2026-12-13-scoprire-che-cosa-contare.md).
+Come controllare una misura del lavoro residuo guardando i singoli
+passi. Una costruzione ricava dagli esiti quali descrizioni debbano
+contare per una sola e da quali attributi si possano riconoscere.
+
+Sessantatreesimo testo,
+[Che cosa occorre ricordare per potersi correggere](2026-12-13-ricordare-per-correggersi.md).
+Il lavoro di revisione può richiedere più informazione del giudizio
+corrente. Nel circuito del contatto si distinguono la validità della
+lettura, i fatti che ne dipendono e il credito del modo di imparare.
+Una condizione può influire sulla lettura senza essere registrata dalla
+via ordinaria che ne attribuisce l'uso.
 
 ---
 

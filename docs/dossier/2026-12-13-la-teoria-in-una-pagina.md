@@ -1,5 +1,16 @@
 # 41. La teoria in una pagina
 
+> **Per riprendere lo studio.** I capitoli [58](2026-12-13-teoria-a-livelli.md)
+> e [59](2026-12-13-dal-ragionamento-alla-kb.md) rivedono l'ordine del
+> lavoro proposto al §7. Prima di costruire, occorre stabilire quali
+> circuiti richieda un'abilità e fin dove la KB li realizzi già.
+> I capitoli [60](2026-12-13-quando-basta-una-parte.md) e
+> [61](2026-12-13-formare-il-prossimo-passo.md) applicano questo ordine
+> alla selezione delle dipendenze e alla formazione di una strategia.
+> Il [62](2026-12-13-scoprire-che-cosa-contare.md) costruisce una
+> rappresentazione breve della strategia. Il [63](2026-12-13-ricordare-per-correggersi.md)
+> distingue quanto serve a decidere da quanto serve a correggersi.
+
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
 > cosa è argomentato e che cosa è solo assunto, e fa un controllo che
@@ -186,7 +197,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Sedici capitoli scritti dopo questa pagina riprendono
+**Seguito.** Ventidue capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -250,13 +261,35 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   senza capitoli fa tutto ciò che la teoria chiede. La differenza
   attesa sta in ciò che dura oltre una conversazione, e sulla carta
   non si prova.
+- Il [capitolo 58](2026-12-13-teoria-a-livelli.md) distingue sei livelli
+  di spiegazione e separa tre domande. Quando una prestazione è definita,
+  come si produce e come si acquista?
+- Il [capitolo 59](2026-12-13-dal-ragionamento-alla-kb.md) segue la
+  formazione di un passaggio intermedio fino alle clausole. Distingue
+  conoscere i dati mancanti, ricavare una condizione e scegliere il
+  primo passo che permette di concludere.
+- Il [capitolo 60](2026-12-13-quando-basta-una-parte.md) ricava per
+  regole positive quali dipendenze si possono tralasciare e quale
+  ragione di copertura conservare per poter rivedere la scelta.
+- Il [capitolo 61](2026-12-13-formare-il-prossimo-passo.md) ricava
+  dai seguiti possibili quale distinzione debba produrre il primo passo.
+  In una famiglia di problemi il lavoro residuo permette di ricostruire
+  la distinzione fra quantità di alternative senza darla in ingresso.
+- Il [capitolo 62](2026-12-13-scoprire-che-cosa-contare.md) ricava
+  dall'effetto delle verifiche quali unità contare. Distingue la prova
+  che una strategia basta da quella che nessuna costa meno.
+- Il [capitolo 63](2026-12-13-ricordare-per-correggersi.md) mostra
+  perché un contatore può bastare per decidere e perdere ciò che serve
+  per la revisione. Risale dalle clausole alla formazione di un nuovo
+  criterio di lettura e distingue la presenza di un indizio dalla sua
+  influenza sul risultato.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
 
 La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
 
-**Dove si è fermato lo studio.** Dopo il capitolo 49 il giudizio del
+**Il giudizio dopo le prove di lettura.** Dopo il capitolo 49 il giudizio del
 §4 va precisato. La fase 2 non è chiusa, ma ciò che la tiene aperta
 non è più un passaggio in cui qualcuno deve sapere dove guardare. Sono
 misure che solo gli esiti registrati possono dare, e scelte di lettura
@@ -271,6 +304,14 @@ distingue sono gli obblighi di conservazione. È un'altra ragione per
 cui il primo passo del §7 è quello, e per cui il confronto del
 capitolo 37 va fatto sulle domande che chiedono di rileggere ciò che
 si è detto.
+
+**Correzione dopo i capitoli 58 e 59.** Avevamo lasciato al lettore
+anche la costruzione delle alternative. La mancanza di misure resta
+reale, ma prima occorre sapere se il processo ipotizzato ricava da sé
+quelle alternative e le condizioni per scartarne alcune. Possiamo già
+dimostrare che certe descrizioni perdono informazioni indispensabili.
+Possiamo anche derivare dalle clausole una parte della composizione
+richiesta. Questo confronto precede la decisione di costruire.
 
 ## 6. Che cosa farebbe cadere la teoria
 
@@ -299,7 +340,9 @@ come ragione legittima.
 
 ## 7. Che cosa fare per primo, quando si costruirà
 
-Non è un piano. È l'ordine che segue dalle dipendenze fra i capitoli.
+Questo era l'ordine ricavato dai capitoli 28–40. Dopo i capitoli 58
+e 59 ciascun passo è subordinato alla ricostruzione dei livelli e alla
+verifica di ciò che la conoscenza esistente consente già di derivare.
 
 1. **Gli obblighi di conservazione.** Origine, dipendenze, formazione,
    luoghi aperti, residui, ritiro come strato. Vengono prima di
