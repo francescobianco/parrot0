@@ -1,5 +1,9 @@
 # Dossier — il paradigma di automiglioramento (sessione del 15 novembre 2026)
 
+> **Da dove riprendere.** Il [capitolo 27, Stop and go](2026-12-13-stop-and-go.md)
+> raccoglie il piano dei prossimi lavori, dal primo dubbio che parrot0
+> dovrebbe scoprire da sé al confronto con un interlocutore di frontiera.
+
 > **Che cos'è questo file.** Il resoconto vivo di una sessione di lavoro, tenuto
 > aggiornato mentre procede. Richiesta di F.: studiare il progetto e fare gli
 > upgrade che rendono parrot0 un interlocutore paragonabile a un LLM, lavorando
@@ -317,6 +321,14 @@ rimanga identico anche ignorando quale sia. In una rete monotona bastano
 due valutazioni per calcolare gli estremi. Un solo effetto di verso
 opposto può rendere ingannevole il loro accordo. Resta da capire quando
 cercare una differenza causale che nessun episodio ha ancora rivelato.
+
+Ventisettesimo testo (13 dicembre),
+[`2026-12-13-stop-and-go.md`](2026-12-13-stop-and-go.md).
+Punto di sosta e di ripartenza. Sei fasi collegano i risultati della
+serie alla missione generale. Per ciascuna si indica quale lavoro deve
+passare dal supervisore a parrot0 e come riconoscere quel passaggio.
+Il prossimo incarico riguarda la scelta di un'esperienza capace di
+distinguere spiegazioni che finora hanno funzionato altrettanto bene.
 
 ---
 

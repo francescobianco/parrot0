@@ -564,6 +564,10 @@ quando tutte le esperienze accumulate finora danno ragione a entrambe
 le spiegazioni?** A quel punto serve una ragione per cercare proprio
 l'esperienza che ancora manca.
 
+Il [capitolo 27, Stop and go](2026-12-13-stop-and-go.md) colloca
+questa domanda nel percorso che resta da compiere e propone il primo
+lavoro da cui ripartire.
+
 ## 11. Precedenti e debiti
 
 - Pearl, [*Causal Inference in Statistics. An Overview*](https://ftp.cs.ucla.edu/pub/stat_ser/SS-2009-57-Sup.pdf),
