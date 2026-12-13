@@ -4,10 +4,13 @@
 > [capitolo 27](2026-12-13-stop-and-go.md). Usa il debito del
 > [capitolo 28](2026-12-13-quale-esperienza-cercare.md), il giro del
 > [29](2026-12-13-giro-intero.md) e il campo del
-> [30](2026-12-13-origine-delle-caratteristiche.md). I §§2–4 sono
-> conseguenze di quei tre testi. La simulazione del §5 riguarda un
-> modello con frequenze fissate da me. La scala del §6 è una proposta
-> di misura.
+> [30](2026-12-13-origine-delle-caratteristiche.md). Riprende dal
+> [diciannovesimo testo](2026-12-13-conoscenza-viva-e-stato.md), §7,
+> la prova di sospensione, la distinzione fra uso e conferma e i tre
+> modi in cui un maestro può aiutare. Il §3 aggiunge una definizione.
+> La simulazione del §5 riguarda un modello con frequenze fissate da
+> me. La scala del §6 è una proposta di misura. Seconda stesura, dopo
+> una revisione indipendente. Le correzioni sono nel §7.1.
 
 Il capitolo 27 dava alla fase 4 una frase da mettere alla prova.
 
@@ -42,8 +45,16 @@ quella fonte non garantisce è un uso a credito.
 
 Dunque la cautela che la lezione insegna è già nel debito. **Due
 racconti della stessa fonte non hanno fatto variare la fonte, e ciò
-che non varia non è assolto.** La Proposizione 2 del capitolo 28 dice
-perfino quanto vale il secondo racconto se ripete il primo. Zero.
+che non varia non è assolto.**
+
+Nella prima stesura aggiungevo che la Proposizione 2 del capitolo 28
+dà al secondo racconto valore zero. Era un uso sbagliato. Quella
+proposizione dà zero a qualunque secondo caso simile, anche riferito
+da una fonte indipendente, perché assume che i casi siano veri e conta
+solo le regole eliminate. Di quanto ci si possa fidare di una fonte
+non dice niente. Il valore di un secondo racconto indipendente è di
+un'altra specie, e lo misura il §3. Non elimina regole. Rende la
+conclusione capace di sopravvivere a un ritiro.
 
 Lo stesso ragionamento, coordinata per coordinata, restituisce cautele
 che conosciamo con nomi diversi.
@@ -58,8 +69,15 @@ che conosciamo con nomi diversi.
 | Le parole | Può essere una copia |
 
 La penultima riga è una regola che il
-[contatto](../../kb/core/contact.p0) dichiara già per conto proprio
-nella sua intestazione. Qui è un caso fra sei di una regola sola.
+[contatto](../../kb/core/contact.p0) dichiara già per conto proprio, e
+che il diciannovesimo testo, §7, leggeva come candidato al terzo
+piano. Lo stesso passo osservava che due documenti possono citare la
+stessa fonte. Qui le due cose sono casi fra sei di una regola sola.
+
+La tabella restituisce cautele note anche perché le coordinate le
+abbiamo scelte sapendo quali cautele volevamo ritrovare. Il §7 lo
+dichiara. Il risultato è l'unificazione, e la prova che l'elenco sia
+giusto manca.
 
 > **La diversità dei sostegni lungo le coordinate dell'episodio è la
 > misura di una formazione. Il loro numero non lo è.**
@@ -123,6 +141,13 @@ cade se cade una qualsiasi delle sue origini.
 numero di origini che bisogna ritirare perché non le resti alcun
 sostegno.
 
+È la prova di sospensione del diciannovesimo testo resa numero.
+Sopravvivere alla sospensione di una qualsiasi origine vuol dire
+robustezza almeno due. Vale l'avvertenza di quel testo. La robustezza
+riguarda le dipendenze note. Non dimostra che le fonti siano
+indipendenti nel mondo. Due giornali possono avere la stessa agenzia
+alle spalle senza che la memoria lo sappia.
+
 | Origini dei sostegni | Sostegni | Robustezza |
 |---|---:|---:|
 | {A}, {A} | 2 | 1 |
@@ -147,9 +172,13 @@ alza la robustezza. Il capitolo 27 chiedeva di riconoscere il caso in
 cui una conclusione riceve una seconda via e la risposta resta
 identica. Il cambiamento è qui, e si può mostrare.
 
-**Indica che cosa cercare.** Per alzare la robustezza serve un
-sostegno che non condivida origini con quelli che ci sono. È una
-richiesta con una forma, come quella del contrasto.
+**Indica che cosa cercare.** Un sostegno che non condivide origini
+con quelli che ci sono alza sempre la robustezza. Non è l'unico modo.
+Ai sostegni {A, B} e {A, C}, di robustezza uno, si aggiunga {B, C}. La
+robustezza sale a due, benché il nuovo condivida un'origine con
+ciascuno. La condizione esatta è che nessun insieme minimo di ritiri
+sufficiente oggi tocchi anche il sostegno nuovo. È una richiesta con
+una forma, come quella del contrasto.
 
 Trovare il minimo è in generale costoso, perché è un problema di
 copertura. Per decidere se la robustezza è uno basta molto meno.
@@ -166,8 +195,8 @@ dà un modo di decidere guardando dove cade il controesempio.
 | Dove cade il caso contrario | Che cosa non può essere sbagliato | Dove cercare |
 |---|---|---|
 | Dentro il genitore prudente. Ha tutto ciò che i sostegni avevano in comune, e l'esito è opposto | L'audacia della generalizzazione. Anche la più prudente è smentita | Un sostegno falso, una lettura sbagliata, una caratteristica nascosta nel campo, oppure una regola che non decide sempre allo stesso modo |
-| Fuori, per una sola differenza | I sostegni e le loro letture | La mossa. Si riprende quella differenza come condizione, e niente altro cambia |
-| Fuori, per più differenze | I sostegni | Almeno una differenza conta. Serve un caso che ne isoli una |
+| Fuori, per una sola differenza | Niente è smentito. Il caso è compatibile con i sostegni e non li certifica | La mossa. Si riprende quella differenza come condizione, e niente altro cambia |
+| Fuori, per più differenze | Come sopra | Almeno una differenza conta. Serve un caso che ne isoli una |
 | Su fatti letti attraverso un'ipotesi poi caduta | Il mondo | La lettura. Cadono i fatti che avevano solo quel sostegno |
 | Più volte, in formazioni diverse, sulla stessa specie di debito | Le singole formazioni | Il criterio. Quella specie merita un titolo |
 
@@ -185,13 +214,27 @@ Al terzo piano la costruzione è più facile che al secondo, per una
 ragione precisa. Il campo di una formazione è piccolo e ha una forma
 fissa. La mossa, il numero dei sostegni, e per ciascuna coordinata se
 i sostegni variavano. Le caratteristiche relazionali, che al capitolo
-30 erano il limite, qui sono un elenco chiuso. Tante quante sono le
-coordinate di un episodio.
+30 erano il limite, qui sono poche. Tante quante sono le coordinate di
+un episodio, finché il registro non viene diviso per genere di
+contenuto.
 
-> **La cautela che un maestro detta è, in questa forma, ciò che le
-> formazioni fallite hanno in comune e le riuscite no.** È calcolabile
-> dallo stesso meccanismo, se le formazioni e i loro esiti vengono
-> registrati.
+Il meccanismo del capitolo 30 però non basta così com'è, e la prima
+stesura diceva di sì. Quella costruzione toglie dalle candidate tutto
+ciò che compare in un caso conforme. Basta una formazione riuscita con
+due racconti della stessa fonte, e «la fonte non variava» esce per
+sempre. Succede spesso. Una fonte sola di solito dice il vero.
+
+Una cautela è un fattore di rischio. Non impedisce ogni volta. Va
+dunque cercata contando. Fra le formazioni in cui la fonte non
+variava, quante sono fallite, a confronto con le altre.
+
+> **La cautela che un maestro detta è, in questa forma, ciò che
+> accompagna le formazioni fallite più spesso delle riuscite.** Si
+> ricava dal registro del §5, e non dall'intersezione del capitolo 30.
+
+È giudizio graduato, con i suoi requisiti. Il
+[capitolo 36](2026-12-13-quando-la-regola-non-decide-sempre.md) dice
+quando una differenza di frequenze merita una distinzione.
 
 ## 5. Che cosa si risparmia la seconda volta
 
@@ -278,6 +321,13 @@ La lezione su Milano del laboratorio è al grado 4. La conversazione
 immaginata nel capitolo 29, §6, è al grado 3. Il §5.1 descrive il
 grado 2.
 
+I gradi non stanno tutti sullo stesso piano. Il grado 3 riguarda il
+secondo piano, la richiesta di un caso. Il grado 2 riguarda il terzo,
+la proposta di una cautela. La scala li mette in fila per quanta
+iniziativa resta all'interlocutore. Un sistema può stare al grado 2 su
+una specie di debito e al grado 4 su un'altra. Va dunque letta per
+famiglia di problemi.
+
 La scala non misura la qualità delle risposte. Due sistemi possono
 rispondere ugualmente bene a gradi diversi. Misura dove sta
 l'iniziativa. **La fase 4 è compiuta, per una famiglia di problemi,
@@ -308,6 +358,21 @@ dentro il genitore prudente potrebbe non avere alcuna causa da
 trovare. Distinguere una causa nascosta da una variabilità genuina
 richiede di contare, ed è il confine con il
 [giudizio graduato](2026-12-13-giudizio-graduato.md).
+
+### 7.1 Che cosa è cambiato rispetto alla prima stesura
+
+- La Proposizione 2 del capitolo 28 era usata per dire quanto vale un
+  racconto ripetuto. Non può dirlo.
+- Si diceva che una cautela è ciò che le formazioni fallite hanno in
+  comune e le riuscite no, calcolabile con l'intersezione del capitolo
+  30. Una sola formazione riuscita la cancellerebbe. Va contata.
+- La condizione per alzare la robustezza era data come necessaria. È
+  sufficiente.
+- Due righe della tabella della colpa dicevano che i sostegni non
+  possono essere sbagliati. Un caso fuori dal genitore prudente non li
+  certifica.
+- Mancava il riferimento al diciannovesimo testo, da cui vengono la
+  prova di sospensione e la distinzione fra uso e conferma.
 
 ## 8. Precedenti e debiti
 

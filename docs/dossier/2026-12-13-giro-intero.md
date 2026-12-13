@@ -8,13 +8,15 @@
 > intestazioni. Non ho verificato che cosa facciano in una
 > conversazione, e nessuna frase qui lo afferma. Il §5 contiene un
 > risultato e un controesempio. Il §8 elenca i passaggi che il
-> racconto affida ancora a chi conosce il finale.
+> racconto affida ancora a chi conosce il finale. Seconda stesura,
+> dopo una revisione indipendente. Le correzioni principali sono
+> segnate nel testo e raccolte nel §9.
 
 Il capitolo 27 chiedeva un'unica descrizione leggibile dall'inizio
 alla fine. Dal turno al bisogno, alle alternative, alla memoria, alla
 mossa, alla prossima lettura. Per ogni passaggio, quali oggetti sono
-già presenti, quale operazione li mette in rapporto, che cosa resta se
-fallisce.
+già presenti, quale operazione li mette in rapporto, quale nuova
+conoscenza cambierebbe la scelta, che cosa resta se fallisce.
 
 Scrivendola ci si accorge che la difficoltà sta fra i passaggi. Chi
 decide che dopo la risposta candidata si va a controllare il credito?
@@ -46,7 +48,8 @@ Un luogo aperto porta con sé quattro informazioni.
 4. **Da dove può venire il riempitivo.** Le sorgenti, in ordine di
    costo.
 
-Le sorgenti sono cinque, sempre le stesse, e l'ordine conta.
+Le sorgenti sono sei. L'ordine in cui le elenco è quello del costo
+abituale.
 
 | Sorgente | Che cosa costa | Operazione |
 |---|---|---|
@@ -55,11 +58,17 @@ Le sorgenti sono cinque, sempre le stesse, e l'ordine conta.
 | La memoria | Una ricerca entro una risorsa | Richiamare |
 | La conoscenza, per derivazione | Una ricerca entro una risorsa | Inferire |
 | L'interlocutore | Un turno altrui | Chiedere |
+| Il mondo | Un'azione, a volte irreversibile | Osservare o provare |
 
-Lette così, cinque attività che di solito hanno cinque nomi diventano
-una. Capire una frase, riprendere un riferimento, ricordare,
-ragionare e fare una domanda sono lo stesso atto compiuto con sorgenti
-diverse. Anche imparare lo è, un piano più su. I luoghi sono quelli di
+L'ordine non è fisso. Il capitolo 28, §7, mostra che la prospettiva
+dell'altro può mettere una domanda prima di una lunga ricerca, e
+l'[indagine](../../kb/core/inquiry.p0) dichiara di preferire
+un'osservazione sicura a un'azione che non si può disfare.
+
+Lette così, attività che di solito hanno nomi diversi diventano una.
+Capire una frase, riprendere un riferimento, ricordare, ragionare,
+fare una domanda e andare a vedere sono lo stesso atto compiuto con
+sorgenti diverse. Anche imparare lo è, un piano più su. I luoghi sono quelli di
 uno schema di formazione e i riempitivi sono episodi.
 
 Questa è la tesi del capitolo.
@@ -82,10 +91,10 @@ sequenza. Le elenco nell'ordine in cui di solito si aprono.
 | 4 | Risposta | L'obbligo | Una o più derivazioni, ciascuna con le proprie dipendenze | Arresto con la cosa mancante |
 | 5 | Sostegno | Ogni dipendenza della risposta | Per ciascuna, la sua condizione. Detta, letta con ipotesi, formata con debito, assunta per assenza | Dipendenza senza storia. Il credito è ignoto |
 | 6 | Contrasto | Un uso a credito | Un caso dalla memoria, con uno dei quattro esiti | Quasi-contrasto, o silenzio |
-| 7 | Mossa | La risposta con i suoi contrasti | Annotare, dire la biforcazione, chiedere, lasciare aperto | Si dice ciò che manca |
+| 7 | Mossa | La risposta con i suoi contrasti | Rispondere, cercare ancora, dire la divisione, chiedere, lasciare aperto | Si dice ciò che manca |
 | 8 | Espressione | La mossa | Parole, per questo interlocutore | Si dice in forma povera |
 | 9 | Esito | L'episodio registrato | Ciò che accade dopo. Conferma, correzione, silenzio | Attesa che resta |
-| 10 | Formazione | L'episodio con il suo esito | Uno schema nuovo, con sostegni, mossa e genitore prudente | L'episodio resta episodio |
+| 10 | Formazione | L'episodio registrato, anche prima che arrivi un esito | Uno schema nuovo, con i casi, la mossa e la classe delle regole | L'episodio resta episodio |
 | 11 | Revisione | Un sostegno che viene meno | Le conclusioni che ne dipendevano, distinte fra dette allora e sostenibili ora | Dipendenze non rintracciabili |
 
 Tre osservazioni sulla tabella.
@@ -102,6 +111,30 @@ controllo d'uso a credito non ha un momento in cui avvenire.
 dopo, o mai. Per questo il giro non è un ciclo che si ripete a ogni
 turno. È una popolazione di luoghi che restano aperti per durate
 diverse.
+
+**La colonna «chi lo apre» è ancora una catena.** Ogni stazione è
+aperta dalla precedente. La prima stesura presentava questo come se
+la sequenza fosse scomparsa. Non lo è. È stata spostata dai nomi delle
+chiamate ai legami fra specie di luoghi. Il guadagno è più piccolo di
+come l'avevo detto. Una specie nuova di luogo si aggiunge senza
+toccare le altre, e un luogo può restare aperto oltre il turno.
+
+### 2.1 Quale nuova conoscenza cambierebbe la scelta
+
+Il capitolo 27 chiedeva anche questo, per ogni passaggio.
+
+| Stazione | Che cosa, saputo in più, la farebbe scegliere diversamente |
+|---|---|
+| 1 · Lettura | Una parola, una costruzione, un riferimento che renda preferibile un'altra lettura |
+| 2 · Collocazione | Che chi parla stava supponendo, citando o scherzando |
+| 3 · Obbligo | A che cosa serve la domanda a chi la fa |
+| 4 · Risposta | Un fatto o una regola che apra un'altra derivazione |
+| 5 · Sostegno | La storia di uno schema che ne era privo |
+| 6 · Contrasto | Il caso cercato, o una regola che vieti di separare le due cose |
+| 7 · Mossa | Che cosa l'altro sa e che cosa deve decidere |
+| 8 · Espressione | Che cosa l'altro ha già |
+| 10 · Formazione | Un caso diverso dai precedenti, o una lezione su come formare |
+| 11 · Revisione | Un secondo sostegno indipendente |
 
 ## 3. Che cosa deve portare con sé ogni oggetto
 
@@ -133,22 +166,24 @@ i file dichiarano nelle intestazioni, il quadro è questo.
 | Stazione | Che cosa dichiara il materiale | Che cosa la descrizione chiede in più |
 |---|---|---|
 | 3 · Obbligo | Il [tabellone](../../kb/core/issues.p0) tiene le questioni aperte per genere, con il turno d'origine. I generi dichiarati sono tre, tutti debiti fra i due interlocutori | Un genere per ciò che parrot0 deve a se stesso, che non parla se non ha titolo |
-| 4 · Risposta | La [derivazione](../../kb/core/derivation.p0) espone le dipendenze di una prova. Clausole usate, assenze, aggregati. Dice anche quando è incompleta | Niente. È l'ingresso che la stazione 5 richiede |
-| 5 · Sostegno | Il [contatto](../../kb/core/contact.p0) tiene per ogni lettura i sostegni, i controesempi, il ritiro come strato e l'ipotesi con cui un fatto è stato letto | La stessa cosa per ogni schema formato, qualunque sia la mossa |
+| 4 · Risposta | La [derivazione](../../kb/core/derivation.p0) espone le dipendenze di una prova. Clausole usate, assenze, aggregati. Dice anche quando è incompleta | Il [diciannovesimo testo](2026-12-13-conoscenza-viva-e-stato.md), §6, osserva che l'insieme delle dipendenze non conserva le istanze né i legami. Le stazioni 5 e 6 hanno bisogno del caso a cui ogni schema è stato applicato |
+| 5 · Sostegno | I commenti del [contatto](../../kb/core/contact.p0) dichiarano, per una parola che potrebbe nominare una relazione, gli episodi che la sostengono, i controesempi, e l'ipotesi con cui un fatto è stato letto | La stessa cosa per ogni schema formato, qualunque sia la mossa |
 | 6 · Contrasto | Il contatto e i [ponti](../../kb/core/bridges.p0) ricevono il controesempio quando arriva | Formare la richiesta prima che arrivi |
 | 7 · Mossa | L'[indagine](../../kb/core/inquiry.p0) sceglie l'osservazione che separa due mondi candidati dichiarati | Mondi candidati che vengano dal debito, e la scelta fra dire e chiedere |
 | 9 · Esito | Gli [episodi](../../kb/core/episodes.p0) registrano un verdetto con la sua attesa, ricevono l'esito detto parlando e lo confrontano | La stessa registrazione per ogni risposta che poggia su un credito |
-| 11 · Revisione | Lo strato che trattiene un fatto quando cade l'ipotesi con cui fu letto | L'estensione alle conclusioni derivate |
+| 11 · Revisione | Gli stessi commenti del contatto dichiarano uno strato che trattiene un fatto quando cade l'ipotesi con cui fu letto | L'estensione alle conclusioni derivate |
 
 Tre cose si vedono già da questo confronto, senza eseguire niente.
 
-**Due registrazioni per una mossa sola.** Il contatto e i ponti
-descrivono entrambi la fusione di due relazioni. Hanno due formati,
-due soglie e due modi di ritirare. Nella tabella del capitolo 28 sono
-la stessa riga. È il caso previsto dal
-[diciassettesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md).
-Due schemi che coprono gli stessi episodi segnalano un genitore
-mancante.
+**Due registrazioni vicine.** Il contatto dichiara di imparare che una
+parola nomina una relazione già tenuta. I ponti dichiarano di proporre
+che due predicati siano la stessa relazione. Non sono la stessa cosa,
+e la prima stesura li confondeva. Hanno però la stessa struttura di
+prova. Coppie che stanno sotto entrambe, e un controesempio che le
+separa. Ciascuno tiene la propria registrazione. Il
+[diciassettesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md)
+suggerisce di chiedersi, davanti a due schemi fratelli, se manchi un
+genitore.
 
 **Una soglia che conta le conferme.** I ponti dichiarano di proporre
 quando le coppie distinte sono abbastanza. La Proposizione 2 del
@@ -168,47 +203,66 @@ ingresso nuovo per questa specie. Le serve leggere quello che c'è.
 
 ## 5. Sapere che una domanda non conta senza conoscerne la risposta
 
-Il motore del §1 lavora sui luoghi che hanno un titolo. Il titolo va
-quindi calcolato prima di riempire il luogo, e deve costare meno del
-riempimento. Altrimenti la selezione costa quanto ciò che evita.
+Il motore del §1 lavora sui luoghi che hanno un titolo. Il titolo
+andrebbe dunque stabilito prima di riempire il luogo, e dovrebbe
+costare meno del riempimento.
 
-Fissiamo un obbligo, cioè la domanda a cui il turno deve rispondere.
-La risposta candidata dipende da alcuni luoghi ancora aperti. Per
-ciascuno conosciamo l'insieme dei riempitivi ammessi. Per un debito
-sono due, «la differenza conta» e «non conta».
+L'idea non è nuova nella serie. Il
+[dodicesimo testo](2026-11-15-esatto-e-graduato.md), §4, metteva «non
+decidere» fra i modi di convivere con un'ambiguità. Il
+[ventesimo](2026-12-13-pertinenza-e-scelta.md), §4.1, trattava la
+domanda che conviene non fare, e al §1 mostrava tre letture
+compatibili a due a due senza una risposta comune a tutte. Qui provo
+a dire quanto costa stabilirlo.
 
-**Definizione.** Un insieme di luoghi aperti non ha titolo rispetto a
-un obbligo se la risposta è la stessa per ogni combinazione dei loro
-riempitivi ammessi.
+Fissiamo un obbligo. La risposta candidata dipende da alcuni luoghi
+ancora aperti. Per ciascuno conosciamo l'insieme dei riempitivi
+ammessi.
+
+**Definizione.** Un insieme S di luoghi aperti non ha titolo rispetto
+a un obbligo se, per ogni modo ammesso di riempire tutti gli altri
+luoghi, la risposta è la stessa per ogni combinazione dei riempitivi
+di S.
 
 **Proposizione.** Trascurare un insieme di luoghi senza titolo non
-cambia la risposta, qualunque sia il loro riempitivo vero.
+cambia la risposta, qualunque sia il loro riempitivo vero e qualunque
+sia quello degli altri.
 
-Segue dalla definizione, e proprio per questo è utile. **Per stabilire
-che un luogo non ha titolo servono le alternative, non la verità.** Le
-alternative sono interne e si enumerano. La verità sta nel mondo o
-nella testa dell'altro. È la stessa economia del capitolo 26, dove
-l'identità di due valori era più accessibile dei valori.
+Segue dalla definizione. Il punto utile è che per applicarla servono
+le alternative e non la verità. Le alternative sono interne. La verità
+sta nel mondo o nella testa dell'altro. È la stessa economia del
+capitolo 26, dove l'identità di due valori era più accessibile dei
+valori.
 
-**Un controesempio alla versione comoda.** Non basta controllare i
-luoghi uno alla volta. Prendiamo due debiti. La risposta sia sì quando
-almeno una delle due differenze conta, e l'ipotesi corrente sia che
-contino entrambe. Cambiando l'ipotesi su una sola la risposta resta
-sì. Cambiandole insieme diventa no. Due luoghi possono non avere
-titolo separatamente e averlo insieme.
+**La versione comoda è sbagliata.** Verrebbe da controllare un luogo
+alla volta, tenendo gli altri fermi sull'ipotesi corrente. Prendiamo
+due debiti. La risposta sia sì quando almeno una delle due differenze
+conta, e l'ipotesi corrente sia che contino entrambe. Cambiando
+l'ipotesi su una sola la risposta resta sì. Cambiandole insieme
+diventa no. Ciascun luogo sembra senza titolo, e l'ipotesi su cui lo
+si è giudicato è proprio ciò che non si sa.
 
-Il controllo esatto è dunque congiunto, e cresce in modo esponenziale
-con il numero dei luoghi. Il capitolo 26 dà il caso in cui costa poco.
-Se ogni luogo contribuisce alla risposta in un verso solo, bastano due
-valutazioni, tutte le alternative basse e tutte le alternative alte.
-Se le due risposte coincidono, nessun insieme di luoghi ha titolo. Se
-divergono, si fissa un luogo alla volta su ciascun valore e si
-ripetono le due valutazioni. Il luogo che per uno dei suoi valori le
-fa coincidere è quello che può chiudere la questione da solo.
+**Il controllo esatto costa.** Va fatto su tutte le combinazioni, che
+crescono in modo esponenziale con i luoghi. Ogni valutazione è una
+nuova derivazione. Gli insiemi di riempitivi sono piccoli per un
+debito, che ha due stati, e possono essere grandi per un posto di
+lettura o per un richiamo.
 
-Il capitolo 26 avvertiva anche del prezzo. Un solo contributo di verso
-opposto rende ingannevole l'accordo dei due estremi. Il titolo
-calcolato a buon mercato eredita lo stesso limite.
+Il capitolo 26, §5.2, dà un caso in cui bastano due valutazioni. Ha
+condizioni strette, e vanno ripetute. I luoghi devono avere due
+valori. La risposta deve dipendere da ciascuno in un verso solo, e
+bisogna saperlo. La domanda non deve chiedere un'uguaglianza. Quel
+capitolo avvertiva che un solo contributo di verso opposto rende
+ingannevole l'accordo dei due estremi, senza che niente lo segnali.
+Una domanda come «qual è la capitale della Francia?» non rientra nel
+caso. Lì il titolo si vede in modo più diretto. Le derivazioni sotto
+le due ipotesi restituiscono insiemi diversi.
+
+In breve. Stabilire che una domanda non conta è possibile senza
+conoscerne la risposta. Farlo a buon mercato è possibile solo in casi
+particolari. In generale il titolo va stimato, e l'errore della stima
+ha un verso preferibile. Trattare come titolato un luogo che non lo è
+costa lavoro. Il contrario può costare una risposta sbagliata.
 
 ### 5.1 Ogni stato intermedio si deve poter dire
 
@@ -243,15 +297,18 @@ turno non chiede niente.
 Poiché nessuno deve una risposta, il turno si chiude con una presa
 d'atto. La formazione (10) lavora sull'episodio. Propone la fusione di
 «capitale» con «si trova in», registra il sostegno, la mossa e il
-genitore prudente. Il debito ha due caselle. Nessuna ha titolo.
+casi da cui viene. Il debito ha due caselle. Nessuna ha titolo.
 Nessuno ha chiesto niente che ne dipenda.
 
-Prima che la storia continui, il controllo di forma del capitolo 28,
-§3.1, può già lavorare, perché è una ricerca in memoria e non
-interrompe nessuno. I profili divergono. Molte città per Paese da una
-parte, «la capitale» al singolare dall'altra. Il verso «da si trova in
-a capitale» riceve una ragione graduata contraria. Viene annotata sul
-debito.
+Qui il racconto fa una cosa che la tesi del §1 non prevede, e va
+detto. Il controllo di forma del capitolo 28, §3.1, lavora su un luogo
+senza titolo. È lavoro del genere che il
+[capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md), §4,
+assegna al tempo libero dalla conversazione. Si fa quando la risorsa
+c'è, e non interrompe nessuno. In memoria chi sta in Italia sta in
+Europa, e molte città stanno nello stesso Paese. Il verso «da si trova
+in a capitale» riceve una ragione contraria, in parte graduata. Viene
+annotata sul debito.
 
 > **Utente.** Qual è la capitale della Francia?
 
@@ -345,10 +402,20 @@ regola ragionevole. Viene dalla
 [prospettiva altrui](2026-12-13-prospettiva-altrui.md) e lì era
 un'ipotesi fornita.
 
-**Stazione 7. Quale quasi-contrasto nominare.** Milano, Torino e
-Lione pagano lo stesso debito. Il racconto ha scelto Milano perché
-sta nel Paese di cui si è appena parlato. È una scelta di vicinanza
-nel campo, sensata e non derivata.
+**Stazione 7. Quale quasi-contrasto nominare.** Nella prima stesura
+mettevo qui la scelta di Milano. Il revisore ha osservato che è
+derivabile. Milano differisce dal sostegno Roma–Italia in una cosa di
+meno rispetto a Lione, e la Proposizione 3 del capitolo 28 dice di
+preferire il caso che differisce in una cosa sola quando si teme una
+smentita. Fra Milano e Torino la scelta resta indifferente.
+
+**Stazione 4. Perché la risposta passa per il verso sospetto.** La
+domanda sulla Francia potrebbe trovare altre derivazioni. Il racconto
+sceglie quella che serve alla storia.
+
+**Stazione 10. Perché una fusione.** Da una frase sola la formazione
+propone che due relazioni si scambino. È la stessa scelta dichiarata
+nel capitolo 28, §10.
 
 **Stazione 10. La seconda lezione.** «È la città dove ha sede il
 governo» è prosa ordinaria con la forma di una definizione. Il
@@ -356,18 +423,41 @@ racconto dice che apre una formazione nuova. Non dice come si formano
 i ruoli quando il testo non è una lezione. Il capitolo 27 lo metteva
 nella fase 5.
 
-Nessuna di queste è del tipo «a questo punto recupera Milano». Tutte
-sono del tipo «fra più cose ammissibili, quale». Il giro si chiude,
-dunque, e ciò che resta fuori è il **giudizio graduato** fra
-riempitivi tutti legittimi, più l'origine delle caratteristiche.
+Nessuna di queste è del tipo «a questo punto recupera Milano». Quasi
+tutte sono del tipo «fra più cose ammissibili, quale».
 
-Secondo il criterio del capitolo 27, la fase di studio ha un termine
-quando si descrive un giro intero senza lasciare all'autore una scelta
-decisiva. Le quattro scelte rimaste non decidono se il giro arriva in
-fondo. Decidono quanto bene. Tolta la prima, che può decidere se il
-giro comincia.
+Il criterio del capitolo 27 è però più severo di come l'avevo
+applicato. Dice che se un passaggio richiede ancora qualcuno che
+sappia già dove guardare, quello è il prossimo problema teorico. Due
+delle scelte elencate sono di questo tipo. La forma del contatto alla
+stazione 1 e la scelta della mossa alla stazione 10. Chi le ha scritte
+sapeva che cosa doveva uscirne.
 
-## 9. Precedenti e debiti
+**Il giro, dunque, non è chiuso.** È descritto dalla stazione 3 in
+poi, con scelte graduate dichiarate. All'ingresso e alla formazione
+resta qualcuno che sa dove guardare. Il
+[capitolo 30](2026-12-13-origine-delle-caratteristiche.md) riduce il
+primo punto per ciò che era presente negli episodi. Il secondo resta.
+
+## 9. Che cosa è cambiato rispetto alla prima stesura
+
+- Le sorgenti erano cinque. Mancava il mondo.
+- La sequenza delle stazioni era presentata come scomparsa. È spostata
+  nei legami fra specie di luoghi.
+- Mancava la colonna chiesta dal capitolo 27 su quale conoscenza
+  cambierebbe la scelta. È il §2.1.
+- La definizione di luogo senza titolo non diceva a che cosa fossero
+  tenuti gli altri luoghi, e la scorciatoia delle due valutazioni era
+  riportata senza le sue condizioni.
+- Il contatto e i ponti erano descritti come la stessa mossa con due
+  soglie. Dichiarano cose diverse, e la soglia è dichiarata solo dai
+  ponti.
+- Si diceva che la derivazione fornisce già tutto ciò che la stazione
+  5 richiede. Non conserva le istanze.
+- La conclusione diceva che il giro si chiude. Per il criterio del
+  capitolo 27 non si chiude.
+
+## 10. Precedenti e debiti
 
 - Erman, Hayes-Roth, Lesser e Reddy, *The Hearsay-II
   Speech-Understanding System*, ACM Computing Surveys, 1980. Sorgenti

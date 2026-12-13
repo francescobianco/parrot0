@@ -7,15 +7,17 @@
 > contiene un conto su una distribuzione ipotetica. Il §5 contiene una
 > distinzione che credo esatta e una conseguenza pratica. Non contiene
 > misure su parrot0. I tempi che il progetto ha misurato stanno nei
-> documenti che li riportano con la loro data.
+> documenti che li riportano con la loro data. Seconda stesura, dopo
+> una revisione indipendente. Le correzioni sono nel §7.1.
 
 Il capitolo 27 metteva in guardia. Un primo ciclo autonomo potrebbe
 produrre un interlocutore lento. E avvertiva che due lavori della fase
 5 dovevano cominciare subito. Ogni ricerca deve poter terminare. Ogni
 turno deve poter dire qualcosa di utile anche a ricerca incompleta.
 
-Il capitolo 29 ha dato la seconda garanzia, con la richiesta che ogni
-stato intermedio si possa dire. Resta la prima, e resta una domanda
+Per la seconda il capitolo 29 ha posto un requisito, che ogni stato
+intermedio si possa dire, e lo ha mostrato su quattro stazioni. Non è
+ancora una garanzia. Resta la prima, e resta una domanda
 più dura. I [mantra](../../MANTRA.md) dicono che la KB crescerà sempre
 e che il carico è una condizione. Ogni capitolo da 28 in poi ha
 aggiunto cose da conservare. Campi, formazioni, registri, dipendenze.
@@ -32,14 +34,38 @@ La risposta che propongo è una sola grandezza.
 Nel giro del capitolo 29 il lavoro è la somma, sui luoghi con titolo,
 del costo delle sorgenti tentate. Crescendo la conoscenza crescono tre
 cose. I candidati per ogni luogo. Le dipendenze di ogni risposta. I
-debiti di ogni schema. Il numero dei luoghi che un turno apre invece
-non cresce. Dipende dal turno.
+debiti di ogni schema.
 
-La condizione è dunque sul costo di un singolo luogo. Un luogo aperto
+Nella prima stesura dicevo che il numero dei luoghi aperti da un turno
+non cresce. È vero solo per i luoghi che il turno apre direttamente,
+le letture e l'obbligo. La stazione 5 apre un luogo per ogni
+dipendenza e la 6 uno per ogni uso a credito, e queste due quantità
+crescono con la conoscenza. Con i campi del capitolo 30 i debiti
+crescono ancora.
+
+Il principio ha dunque due condizioni, e la seconda è la più
+difficile.
+
+1. **Il costo di un singolo luogo non deve dipendere dalla grandezza
+   della memoria.**
+2. **Fra i luoghi derivati, quelli su cui si lavora devono essere solo
+   quelli con titolo**, e stabilire il titolo deve costare meno che
+   riempirli. Il capitolo 29, §5, dice che in generale il titolo va
+   stimato. Qui sta il rischio maggiore per la velocità.
+
+Per la prima condizione. Un luogo aperto
 porta la propria attesa, cioè la specie di cosa che lo riempirebbe.
 **L'attesa è un indirizzo.** Se la memoria è ordinata per specie, il
 costo di riempire un luogo è la grandezza del cassetto a
 quell'indirizzo, e non quella della memoria.
+
+Vale per le attese semplici. La richiesta di contrasto del capitolo
+28, §4.1, chiede episodi per combinazione di caratteristiche, comprese
+quelle assenti. Non è l'apertura di un cassetto. Si può servire
+partendo dal cassetto più piccolo fra quelli delle caratteristiche
+richieste e filtrando il resto. Il costo è allora la grandezza di quel
+cassetto, e per combinazioni di caratteristiche tutte comuni resta
+alto.
 
 Il resto del problema è tenere piccoli i cassetti. Il
 [capitolo 30](2026-12-13-origine-delle-caratteristiche.md), §4.1,
@@ -50,11 +76,12 @@ lo stesso criterio riceve un secondo addendo. Una classe si divide
 anche quando il suo cassetto costa e una distinzione già nota separa i
 suoi usi.
 
-Se le classi si dividono così, la profondità della ricerca cresce col
-logaritmo della conoscenza. Non c'è garanzia che accada. Alcune classi
-resistono a ogni divisione. Le parole più frequenti sono il caso
-ovvio. Il progetto ha già incontrato e misurato questa specie di
-costo.
+Se le classi si dividono così, e le divisioni sono abbastanza
+equilibrate, la profondità della ricerca cresce col logaritmo della
+conoscenza. Non c'è garanzia che accada. Alcune classi resistono a
+ogni divisione. Le parole più frequenti sono il caso ovvio. Il
+documento sulla [dinamica di crescita](../kb-growth-dynamics.md)
+raccoglie le specie di costo che il progetto ha incontrato.
 
 ## 2. Tre assenze diverse
 
@@ -131,7 +158,7 @@ una regola che qui diventa operativa.
 
 > Una regolarità di successo può decidere dove guardare prima. Per
 > dichiarare superfluo guardare altrove occorre una ragione di
-> copertura.
+> copertura relativa all'impegno assunto.
 
 L'ordine imparato sposta in fondo i candidati poco usati. Non li
 cancella. La risorsa taglia la coda, e il residuo del §2.1 registra
@@ -140,7 +167,11 @@ modi. Con più risorsa, quando c'è. Oppure quando un controesempio
 arriva a dire che la risposta era sbagliata, e il residuo dice
 esattamente quale parte del cassetto non era stata vista.
 
-Un ordine che può solo ritardare non può accecare. Un filtro sì. Il
+Un ordine che può solo ritardare non può accecare. Un filtro sì. Ne
+segue un vincolo sugli altri capitoli. Ogni decadimento, delle voci di
+un campo, delle colonne o delle attese, deve essere uno spostamento
+nell'ordine. Una cancellazione è un filtro, e va registrata come
+perdita. Il capitolo 30 è stato corretto in questo senso. Il
 progetto ha una regola con la stessa forma. Una proposta è nella
 direzione sbagliata se riduce ciò che un pezzo vede per avere ragione
 per costruzione.
@@ -184,16 +215,30 @@ da poterla riattivare con ruoli diversi. Una derivazione generalizzata
 
 Nessuno di proprio.
 
-**Proposizione.** Uno schema ottenuto generalizzando una derivazione,
-lasciando aperti i ruoli che la derivazione non vincolava e chiedendo
-le condizioni che ha usato, vale in ogni caso in cui valgono le regole
-usate nella derivazione. Non dichiara irrilevante nessuna differenza
-che quelle regole non avessero già dichiarato irrilevante.
+**Proposizione.** Sia data una derivazione che usa soltanto regole e
+fatti positivi. Lo schema ottenuto generalizzandola, lasciando aperti
+i ruoli che non vincolava e chiedendo le condizioni che ha usato, vale
+in ogni caso in cui valgono le regole usate. Non dichiara irrilevante
+nessuna differenza che quelle regole non avessero già dichiarato
+irrilevante.
 
 *Dimostrazione.* Lo schema è una conseguenza delle regole usate. In un
 caso che soddisfa le sue condizioni, la stessa derivazione si ripete
 passo per passo. Se la conclusione fallisse, fallirebbe una delle
 regole. □
+
+**La restrizione conta.** Il capitolo 29, §4, ricorda che una prova
+può dipendere da assenze e da aggregati. Una derivazione che ha usato
+«non risulta che» vale finché niente viene aggiunto. Compilata, congela
+quell'assenza. Se l'assenza era del secondo tipo del §2, non trovato
+fin dove ho guardato, congela anche il punto in cui la ricerca si era
+fermata. Lo stesso vale quando la derivazione ha usato una regola
+generale perché non ce n'era una più specifica, e quando è stata
+scelta fra più derivazioni possibili per ordine o per risorsa.
+
+In questi casi la forma compilata ha un debito proprio. È un debito di
+ricerca, e cade in un modo che la tabella sotto deve dichiarare.
+Quando qualcosa viene aggiunto.
 
 Ci sono dunque due formazioni di natura diversa.
 
@@ -201,27 +246,41 @@ Ci sono dunque due formazioni di natura diversa.
 |---|---|---|
 | Da che cosa parte | Episodi | Una prova |
 | Che cosa aggiunge | Una pretesa sul mondo | Velocità |
-| Debito proprio | Sì, le differenze mai viste da sole | No. Eredita quelli delle regole usate |
+| Debito proprio | Sì, le differenze mai viste da sole | No, se la prova usa solo regole e fatti positivi. Altrimenti le assenze su cui poggia |
 | Criterio per tenerla | Economia della descrizione, e debiti pagati | Lavoro risparmiato contro lavoro aggiunto |
-| Quando cade | Con un controesempio | Quando cade una regola da cui dipende |
+| Quando cade | Con un controesempio | Quando cade una regola da cui dipende. Se poggia su assenze, anche quando si aggiunge o si specializza una regola |
 
 La seconda colonna è la forma derivata
 del [settimo testo](2026-11-15-illeggibilita-dei-pesi.md), con la sua
 legge. Nessuna disposizione orfana. Tutto ciò che è veloce si rigenera
 da una sorgente e decade quando la sorgente cambia.
 
-La conseguenza pratica è che la compilazione si può fare liberamente
-dal punto di vista della verità. Non introduce errori che non ci
-fossero. Il suo rischio è un altro, ed è noto. Ogni schema conservato
+La conseguenza pratica è che la compilazione di prove positive si può
+fare liberamente dal punto di vista della verità. Non introduce errori
+che non ci fossero. Ha due rischi.
+
+Il primo riguarda ciò che il sistema vede. Una forma compilata
+conserva una derivazione sola. Il controllo d'uso a credito del
+capitolo 28 confronta le regole compatibili. Se la forma veloce
+risponde senza passare da quel confronto, il sistema ha smesso di
+vedere le alternative. La forma compilata deve dunque portare con sé
+gli schemi formati da cui dipende, e il controllo va fatto su quelli.
+
+Il secondo è noto. Ogni schema conservato
 allunga il lavoro di chi deve decidere quali schemi si applicano. Una
 compilazione che fa risparmiare cento passi una volta al mese e ne
 aggiunge uno a ogni turno è una perdita.
 
-Il criterio è misurabile dall'interno. Il
-[nono testo](2026-11-15-dinamica-discreta.md) definiva il credito di
-uno schema come l'allungamento della lettura quando lo si toglie. Per
-una forma derivata la stessa prova si fa sul lavoro. Si toglie, e si
-guarda se il lavoro complessivo sale o scende.
+Il criterio è misurabile dall'interno, con una cautela. Il
+[nono testo](2026-11-15-dinamica-discreta.md) definiva il merito di
+uno schema come l'allungamento della lettura quando lo si toglie. Il
+[decimo](2026-11-15-paesaggio.md), §6.2, ha corretto la definizione.
+Togliere una voce alla volta sottovaluta le voci che si sostituiscono
+a vicenda. Due forme compilate che coprono gli stessi casi
+risulterebbero entrambe inutili e verrebbero tolte tutte e due. Il
+merito va mediato sugli insiemi in cui la voce può trovarsi. Per le
+forme derivate la stessa prova si fa sul lavoro, con la stessa
+correzione.
 
 ### 5.1 I quanti di razionalità, da questo lato
 
@@ -305,6 +364,20 @@ lavoro che il mantenimento evita di rifare.
 misura di quanto lavoro senza interlocutore valga la pena. Un sistema
 potrebbe passare il tempo a pagare debiti che nessuna decisione
 chiederà mai.
+
+### 7.1 Che cosa è cambiato rispetto alla prima stesura
+
+- Si diceva che il numero dei luoghi aperti da un turno non cresce con
+  la conoscenza. I luoghi derivati crescono. Il principio ha ora due
+  condizioni.
+- La proposizione sulla compilazione era enunciata per ogni
+  derivazione. Vale per quelle che usano solo regole e fatti positivi.
+- La prova di merito per le forme compilate era l'ablazione di una
+  voce, che il decimo testo aveva già corretto.
+- Non si diceva che una forma compilata può nascondere le alternative
+  al controllo d'uso a credito.
+- L'attesa come indirizzo era presentata come sufficiente anche per le
+  richieste per combinazione.
 
 ## 8. Precedenti e debiti
 

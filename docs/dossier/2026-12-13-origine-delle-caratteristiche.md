@@ -5,7 +5,8 @@
 > [29](2026-12-13-giro-intero.md) hanno lasciato più scoperto. I §§2–4
 > danno una costruzione e due stime. Il controllo del §5 è una
 > simulazione del modello, con ipotesi di indipendenza dichiarate.
-> Il §7 dice che cosa la costruzione non raggiunge.
+> Il §7 dice che cosa la costruzione non raggiunge. Seconda stesura,
+> dopo una revisione indipendente. Il §8.1 elenca le correzioni.
 
 Il debito del capitolo 28 si calcola sulle caratteristiche con cui i
 casi sono descritti. Per la biblioteca avevamo scritto due colonne,
@@ -15,9 +16,11 @@ richiesta alla memoria lo cerca.
 
 È il limite che la serie chiama
 [dimensione non proposta](2026-11-15-altezza-dei-gradini.md). Lo
-abbiamo incontrato al primo piano, poi al secondo, e ogni volta le
-risposte erano due. Il conflitto dice dove rileggere. L'interlocutore
-propone la dimensione.
+abbiamo incontrato al primo piano, poi al secondo. La serie ha più
+risposte, e il capitolo 28, §11, le elenca. Il conflitto, il bivio,
+la costruzione di un predicato a ritroso da un giudizio, la condizione
+di riuscita di un atto, l'interlocutore. Nessuna copre il caso della
+biblioteca, in cui niente confligge e nessuno parla.
 
 **Chi ha scritto le colonne della tabella?**
 
@@ -42,12 +45,29 @@ ritrovava rileggendo due verbali.
 
 Chiamiamo **campo di un episodio** tutto ciò che la lettura ha
 collocato nella stessa situazione. Chi c'era, quando, dove, le frasi
-vicine, chi lo ha riferito, da quale fonte. Il campo è finito. È molto
-più largo delle due colonne.
+vicine, chi lo ha riferito, da quale fonte. Come insieme di cose
+collocate dalla lettura il campo è finito. È molto più largo delle due
+colonne.
 
 > **Proporre una dimensione, nel secondo caso, vuol dire scegliere fra
-> cose che erano presenti. Il problema è di selezione, non di
-> invenzione.**
+> cose che erano presenti.**
+
+Due limiti vanno detti subito.
+
+Gli schemi che un episodio soddisfa sono molti più delle cose
+collocate. Ogni combinazione e ogni rapporto fra due voci è uno
+schema. Il campo contiene le voci e non le loro combinazioni. Il
+[diciannovesimo testo](2026-12-13-conoscenza-viva-e-stato.md), §4,
+mostra una proprietà che nessuna intersezione di voci poteva produrre,
+costruita facendo incontrare un giudizio con due relazioni. Quella è
+invenzione, e questo capitolo non la sostituisce.
+
+Per confrontare due campi bisogna riconoscere la stessa voce in due
+episodi. «Giovedì», «il 14 marzo» e «c'era la riunione» possono dire
+la stessa cosa o tre cose diverse. Decidere quando due voci sono la
+stessa è già un vocabolario. Il problema delle colonne non scompare.
+Scende di un livello, da quali proprietà tabulare a come nominare ciò
+che si è letto. Il §4.1 ne tratta una parte.
 
 ## 2. Il genitore prudente va calcolato sul campo
 
@@ -56,8 +76,8 @@ comune *nelle colonne*. Calcoliamolo invece sui campi interi.
 
 La regola era formata da due giornate. Nel campo di quella con il
 cambio anticipato c'erano l'orario esteso e la squadra. C'erano anche
-il giorno della settimana, la responsabile in servizio, il tempo,
-l'assenza del gruppo di lettura. Tutto ciò che era presente in ogni
+il giorno della settimana, la responsabile in servizio, il tempo.
+Tutto ciò che era presente in ogni
 sostegno entra nel genitore prudente. Tutto ciò che compare oggi e non
 era in nessun sostegno è una novità del caso presente.
 
@@ -65,7 +85,7 @@ Il debito diventa enorme. Con un solo sostegno contiene l'intero campo
 di quell'episodio. È giusto così. Da un caso solo non si sa quale
 delle cose presenti contasse. Il
 [sedicesimo testo](2026-11-15-schemi-di-formazione.md) diceva che
-l'audacia si guadagna.
+l'arditezza si guadagna.
 
 Il debito si restringe in fretta, per la prima fonte d'ordine del
 capitolo 28. Ciò che varia fra i sostegni è assolto. Supponiamo che
@@ -73,7 +93,7 @@ una voce qualsiasi del campo, estranea alla regola, sia presente in un
 episodio con frequenza p, indipendentemente dalle altre e dall'esito.
 Dopo k sostegni resta costante per caso con probabilità p^k.
 
-| Sostegni | Costanti casuali attese su 1000 voci, p = 0,5 |
+| Sostegni | Presenti in tutti, su 1000 voci, p = 0,5 |
 |---:|---:|
 | 1 | 500 |
 | 2 | 250 |
@@ -85,6 +105,30 @@ Una dozzina di sostegni diversi fra loro riduce mille candidate a
 meno di una. La condizione è nella parola «diversi». Dodici episodi
 dello stesso giovedì non riducono niente. È la Proposizione 2 del
 capitolo 28 vista dal lato delle caratteristiche.
+
+**La stima vale per le presenze, e per voci né rare né comuni.** La
+biblioteca chiede altro. Il gruppo di lettura contava perché era
+assente dalle giornate favorevoli. Se anche le assenze costanti sono
+candidate, una voce resta costante con probabilità p^k + (1 − p)^k, e
+le voci rare restano costantemente assenti molto a lungo.
+
+| Sostegni | Costanti, presenti o assenti, su 1000 voci | |
+|---:|---:|---:|
+| | p = 0,5 | p = 0,1 |
+| 2 | 500 | 820 |
+| 4 | 125 | 656 |
+| 8 | 7,8 | 430 |
+| 12 | 0,5 | 282 |
+| 24 | 0,0 | 80 |
+| 48 | 0,0 | 6,4 |
+
+La maggior parte delle cose che possono accadere in una biblioteca in
+un giorno qualsiasi non accade. Un campo fatto così è rado, e per un
+campo rado i soli casi favorevoli restringono poco. C'è anche una
+difficoltà di principio. Le cose assenti da un episodio non sono un
+insieme finito. Si può parlare dell'assenza solo di ciò che è stato
+presente altrove. Per le assenze, dunque, la via utile è quella del
+§3, che parte dalle eccezioni, dove l'impedimento è presente.
 
 Ne segue il primo risultato del capitolo.
 
@@ -105,7 +149,9 @@ formazione sa fare una cosa sola, cercare ciò che hanno in comune.
 > **Le candidate sono ciò che sta nel campo di tutte le eccezioni e
 > nel campo di nessun caso conforme.**
 
-È un'intersezione meno un'unione. Non richiede ricerca. Il
+È un'intersezione meno un'unione. Non richiede di esplorare
+alternative. Richiede però di avere a portata i campi di tutti i casi
+conformi, che possono essere molti. Il
 [ottavo testo](2026-11-15-ipotesi-scomoda.md) osservava che gran parte
 della costruzione è calcolo. Questo ne è un esempio.
 
@@ -125,15 +171,19 @@ con probabilità p^x · (1 − p)^c.
 *Dimostrazione.* Deve essere presente per caso in tutte le eccezioni
 e assente per caso da tutti i conformi. □
 
-Le due proposizioni insieme dicono che la costruzione non perde mai
-la risposta giusta e scarta le sbagliate a velocità esponenziale.
+Le due proposizioni insieme dicono che, sotto queste ipotesi, la
+costruzione non perde la risposta giusta e scarta le sbagliate a
+velocità esponenziale. Le ipotesi sono forti. L'impedimento è uno
+solo, è una voce del campo, ed è stato conservato. La costruzione
+trova ciò che era presente e ha impedito. Ciò che mancava e avrebbe
+permesso lo trova solo se la sua assenza è stata registrata.
 
 **Un identificatore non sopravvive a due eccezioni.** Il numero
 progressivo del verbale è presente in un solo episodio. Con due
-eccezioni non può stare nell'intersezione. Il capitolo 26 chiedeva
-come smascherare la scorciatoia che rende ogni riga unica. Qui cade da
-sola, per la stessa ragione per cui una sola eccezione non basta a
-nominare la propria causa.
+eccezioni non può stare nell'intersezione. Il capitolo 26, §8,
+smascherava la scorciatoia che rende ogni riga unica con il criterio
+del ventiquattresimo testo. Qui cade anche per un'altra via, la stessa
+per cui una sola eccezione non basta a nominare la propria causa.
 
 **Con una sola eccezione serve un gemello.** Se l'eccezione è una,
 tutto il suo campo è candidato. Resta la via del capitolo 28. Cercare
@@ -143,7 +193,8 @@ differisce. Se differisce in una cosa, quella è la candidata.
 ## 4. Tre filtri prima di credere a una candidata
 
 Le candidate superstiti non sono ancora cause. Tre controlli le
-ordinano, e nessuno richiede di conoscere il dominio.
+ordinano. Il primo e il terzo non chiedono di conoscere il dominio. Il
+secondo sì. Bisogna sapere chi decide e che cosa poteva vedere.
 
 **Esisteva prima dell'esito.** Una voce nata dopo la decisione non può
 averla determinata. È il criterio del capitolo 26 per gli
@@ -241,18 +292,24 @@ La Proposizione 2 dice quanto. Ogni raddoppio delle voci si paga con
 un episodio in più quando p vale un mezzo. È un prezzo basso. Il
 prezzo vero è lo spazio, che cresce con il numero degli episodi.
 
-**Decadono le voci, non gli episodi.** Una voce che non è mai entrata
-in nessuna candidata dopo molti confronti si può dimenticare da quel
-genere di episodi. È un'altra applicazione dell'economia, e ha un
-rischio dichiarato. Ciò che si dimentica non si potrà più proporre.
+**Le voci inutili scendono nell'ordine. Non si cancellano.** Nella
+prima stesura dicevo che una voce mai entrata in nessuna candidata si
+può dimenticare. È un filtro, e il
+[capitolo 32](2026-12-13-cercare-in-una-conoscenza-che-cresce.md),
+§3.1, chiede che l'esperienza ordini senza escludere. Un impedimento
+raro è proprio una voce che per molto tempo non è entrata in nessuna
+candidata. Cancellarla toglie alla Proposizione 1 la sua ipotesi. La
+voce va dunque conservata e guardata per ultima. Se lo spazio
+costringe a cancellare, quella è una perdita da registrare come tale.
+Lo stesso vale per le colonne del §4.1. Fonderle è una proposta che
+deve restare ritirabile.
 
 ## 7. Che cosa resta fuori
 
 **Ciò che non è mai entrato in nessun campo.** Un fattore che nessuno
 ha detto e che la lettura non ha incontrato. Qui restano il mondo e
 l'interlocutore. La costruzione dà almeno il momento in cui chiedere.
-Quando le eccezioni si ripetono e l'intersezione dei loro campi è
-vuota.
+Quando le eccezioni si ripetono e l'insieme delle candidate è vuoto.
 
 **Le caratteristiche che sono relazioni.** «La riunione finisce dopo
 l'ora del cambio» non è una voce del campo. È un rapporto fra due
@@ -262,8 +319,8 @@ strutturate esiste ed è calcolabile, ma può diventare molto grande. I
 filtri del §4 la riducono. Non ho una stima di quanto.
 
 **Le eccezioni con più di una causa.** Se tre giornate sono saltate
-per il gruppo di lettura e due per uno sciopero, l'intersezione delle
-cinque è vuota. È lo stesso segnale del primo punto, con un rimedio
+per il gruppo di lettura e due per uno sciopero, le cinque insieme non
+lasciano candidate. È lo stesso segnale del primo punto, con un rimedio
 diverso. Bisogna dividere le eccezioni in gruppi prima di
 intersecarle, e i modi di dividerle sono molti. Un insieme di gruppi
 piccolo che copra tutte le eccezioni è un problema difficile in
@@ -284,7 +341,8 @@ Nel [capitolo 29](2026-12-13-giro-intero.md) la prima scelta rimasta
 all'autore era la descrizione dell'episodio alla stazione 1. Questo
 capitolo la toglie in parte dalle nostre mani, a tre condizioni.
 
-1. La stazione 9 registra l'episodio con il suo campo.
+1. La stazione 2 colloca l'episodio con il suo campo, e la stazione 9
+   vi riferisce l'esito quando arriva.
 2. La stazione 10 calcola il genitore prudente sul campo.
 3. La stazione 11 riceve, oltre ai sostegni che cadono, le eccezioni
    che si accumulano, e le tratta come un insieme di episodi da
@@ -294,6 +352,21 @@ Il contatto fra «Roma è in Italia» e «ne è la capitale» resta una
 forma che abbiamo dato noi. Che due porzioni di un turno riprendano
 gli stessi ruoli è una caratteristica relazionale. Sta nel secondo
 punto del §7.
+
+### 8.1 Che cosa è cambiato rispetto alla prima stesura
+
+- Si diceva che il problema è di selezione e non di invenzione. Vale
+  solo per le voci presenti. Le combinazioni e i rapporti vanno
+  costruiti, e la serie aveva già mostrato come.
+- Non si diceva che riconoscere la stessa voce in due episodi richiede
+  un vocabolario.
+- La stima sulle mille candidate valeva solo per le presenze e per
+  frequenze vicine a un mezzo. L'esempio che la motivava era
+  un'assenza.
+- Il decadimento delle voci era un filtro, contro la regola del
+  capitolo 32.
+- In due punti si scriveva «intersezione» dove si intendeva l'insieme
+  delle candidate.
 
 ## 9. Precedenti e debiti
 
@@ -313,6 +386,6 @@ punto del §7.
   precedente del §4.1 per il vocabolario di una grammatica.
 - Valiant, *A Theory of the Learnable*, Communications of the ACM,
   1984. L'eliminazione delle voci incompatibili con gli esempi
-  identifica una congiunzione con un numero di esempi che cresce
-  lentamente con il numero delle voci. Le stime dei §§2–3 sono dello
-  stesso tipo, sotto ipotesi più semplici.
+  apprende una congiunzione con un numero di esempi proporzionale al
+  numero delle voci, senza ipotesi di indipendenza. Le stime dei §§2–3
+  sono più ottimistiche perché assumono voci indipendenti.
