@@ -118,7 +118,7 @@ entrambe per scegliere fra le quattro (§6).
 
 ### 2.1 Il debito ha la forma della mossa
 
-Il [diciassettesimo testo](2026-11-15-schemi-di-formazione.md)
+Il [sedicesimo testo](2026-11-15-schemi-di-formazione.md)
 sosteneva che il repertorio delle mosse di formazione è chiuso. Se è
 così, è chiuso anche il repertorio dei debiti. Ogni mossa dichiara
 irrilevante una differenza di una specie precisa.
@@ -142,7 +142,7 @@ mossa su formazioni vere prima di chiamarla un inventario.
 
 ### 2.2 Un arresto c'è, ma un piano più su
 
-Il [sedicesimo testo](2026-11-15-apprendimento-come-lettura.md)
+Il [quindicesimo testo](2026-11-15-apprendimento-come-lettura.md)
 descriveva la lezione come un contratto con quattro posti. Effetto,
 trasferimento, contrasto, ritiro. Nella lezione su Milano del
 laboratorio il maestro riempie il posto del contrasto.
@@ -160,7 +160,7 @@ Un sistema che legge anche le proprie formazioni trova, per quelle
 stesse esperienze, una lezione a cui manca un pezzo.
 
 Ne viene una condizione severa, già incontrata nel
-[diciottesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md).
+[diciassettesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md).
 Il debito esiste solo per gli schemi di cui si conserva la formazione,
 cioè da quali episodi sono nati e con quale mossa. Uno schema scritto
 a mano nella KB non ha un genitore prudente registrato. Di quello
@@ -407,7 +407,7 @@ dubbio. Le mosse disponibili sono cinque e costano in modo diverso.
 | Lasciare aperto | Nessuno, per ora | Nessuna decisione in corso dipende dalla differenza, oppure la differenza non si può osservare da sola. |
 
 La terza mossa viene dal
-[tredicesimo testo](2026-11-15-esatto-e-graduato.md) e dalla risposta
+[dodicesimo testo](2026-11-15-esatto-e-graduato.md) e dalla risposta
 a due letture del capitolo 26. Spesso è preferibile alla domanda.
 
 > Se il cambio segue l'orario, domani lo anticipano. Se dipende dalla
@@ -454,7 +454,7 @@ che tiene aperta la casella «in Italia, capitale?» quella frase la
 riempie.
 
 **Il debito trasforma un'esperienza ordinaria in una prova.** È
-l'attesa del [terzo testo](2026-11-15-autoproblemi-e-grammatica.md),
+l'attesa del [secondo testo](2026-11-15-autoproblemi-e-grammatica.md),
 spostata al piano delle formazioni. Questo dà un senso preciso a una
 riga del capitolo 27, «imparare dalla prosa ordinaria». Un testo letto
 per un altro scopo cambia una comprensione futura quando incontra un

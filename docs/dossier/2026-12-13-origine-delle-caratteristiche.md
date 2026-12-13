@@ -64,7 +64,7 @@ era in nessun sostegno è una novità del caso presente.
 Il debito diventa enorme. Con un solo sostegno contiene l'intero campo
 di quell'episodio. È giusto così. Da un caso solo non si sa quale
 delle cose presenti contasse. Il
-[diciassettesimo testo](2026-11-15-schemi-di-formazione.md) diceva che
+[sedicesimo testo](2026-11-15-schemi-di-formazione.md) diceva che
 l'audacia si guadagna.
 
 Il debito si restringe in fretta, per la prima fonte d'ordine del
@@ -106,7 +106,7 @@ formazione sa fare una cosa sola, cercare ciò che hanno in comune.
 > nel campo di nessun caso conforme.**
 
 È un'intersezione meno un'unione. Non richiede ricerca. Il
-[nono testo](2026-11-15-ipotesi-scomoda.md) osservava che gran parte
+[ottavo testo](2026-11-15-ipotesi-scomoda.md) osservava che gran parte
 della costruzione è calcolo. Questo ne è un esempio.
 
 Supponiamo che la regola vera sia quella nota più un impedimento, e

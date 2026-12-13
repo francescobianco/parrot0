@@ -120,7 +120,7 @@ dal capitolo 28.
 
 La quarta riga è la più costosa. Chiede che uno schema non sia mai
 separato dalla storia che lo ha prodotto. Il
-[ottavo testo](2026-11-15-illeggibilita-dei-pesi.md) formulava la
+[settimo testo](2026-11-15-illeggibilita-dei-pesi.md) formulava la
 legge «nessuna disposizione orfana» per le forme veloci derivate da
 una sorgente. Qui la stessa legge vale un livello sotto. **Nessuno
 schema orfano dei propri episodi.**
@@ -146,7 +146,7 @@ Tre cose si vedono già da questo confronto, senza eseguire niente.
 descrivono entrambi la fusione di due relazioni. Hanno due formati,
 due soglie e due modi di ritirare. Nella tabella del capitolo 28 sono
 la stessa riga. È il caso previsto dal
-[diciottesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md).
+[diciassettesimo testo](2026-11-16-mantra-come-schemi-di-formazione.md).
 Due schemi che coprono gli stessi episodi segnalano un genitore
 mancante.
 
