@@ -518,6 +518,13 @@ Dove non sa niente del mondo il sistema descritto dice la struttura
 del ragionamento dell'altro. Mancano i contesti di chi non c'è e la
 lettura degli atti mancati. Tabella delle tre prove.
 
+Cinquantacinquesimo testo,
+[`2026-12-13-chi-non-ce.md`](2026-12-13-chi-non-ce.md). Le persone di
+cui si parla e che non parlano. Atti riferiti, parole citate e
+interpretazioni di chi racconta vanno in tre posti diversi. La misura
+di un atto mancato è ciò che la stessa persona fa con gli altri e
+faceva prima.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
