@@ -1,7 +1,7 @@
-# Glossario dei capitoli 28–48
+# Glossario dei capitoli 28–53
 
 > **Statuto.** Non è un capitolo. Raccoglie i termini che i capitoli
-> da 28 a 48 usano con un senso preciso, nella definizione rivista, e
+> da 28 a 53 usano con un senso preciso, nella definizione rivista, e
 > dice dove ciascuno è definito. Serve a chi scrive il capitolo
 > successivo. Due revisioni indipendenti hanno trovato una ventina di
 > cose rifatte senza citare chi le aveva già. Prima di introdurre un
@@ -28,6 +28,9 @@
 | **Lista dei candidati** | Ciò che le sorgenti offrono per un vuoto. Quello in uso più gli altri, che sono il debito | 42, §4 |
 | **Debito di ricerca** | Di una lettura riuscita. Le letture non tentate perché la prima è andata bene | 46, §1 |
 | **Resto** | Una parola piena rimasta senza posto in una lettura che ha soddisfatto l'obbligo | 46, §2 |
+| **Misura** | La scelta, a ogni uso, di un punto della lista dei candidati. Non è una proprietà dello schema formato | 50, §1 |
+| **Passo mancante** | Una premessa rimasta vuota e un fatto rimasto senza uso, detti della stessa cosa. Il legame fra i due è il più piccolo fatto che chiuderebbe la derivazione | 53, §1 |
+| **Risposta condizionale** | Nominare il passo mancante come condizione. Non mette in uso niente, e per questo non è un uso a credito | 53, §3 |
 
 ## Il giro
 
@@ -45,6 +48,9 @@
 | **Residuo di una ricerca** | Dove una ricerca interrotta si è fermata. Un luogo aperto | 32, §2.1 |
 | **Ordine e filtro** | Un ordine può solo ritardare. Un filtro esclude. L'esperienza può ordinare e non deve filtrare | 32, §3.1 |
 | **Compilazione** | Conservare una derivazione con i ruoli aperti. Senza debiti propri solo se usa regole e fatti positivi | 32, §5 |
+| **Esito che paga** | Un esito favorevole paga solo i debiti senza i quali la risposta non sarebbe stata sostenuta, cioè di grado uno. Per gli altri vale un uso riuscito | 49, §5.2 |
+| **Resoconto che obbliga** | Un esito contrario a un'attesa che una mia risposta aveva aperto. L'obbligo è dire che cosa non regge più | 51, §4.2 |
+| **Titolo a offrire** | Dire ciò che non è stato chiesto ha titolo quando riguarda qualcosa dell'altro che cade e non si rimette | 51, §4.2 |
 | **Scala della regia** | Che cosa l'interlocutore ha dovuto fornire, da 5 a 1. I gradi non stanno su un solo piano | 31, §6 |
 
 ## L'altro
@@ -56,6 +62,9 @@
 | **Ponte** | L'atto che fa valere in un contesto ciò che sta in un altro. Ha un inizio e una fine | 43, §3 |
 | **Carico** | Per una forma e un lettore, la somma dei tempi in cui i luoghi aperti dalla lettura restano aperti, pesati | 33, §3 |
 | **Occasione di scelta** | Due forme che rendono lo stesso contenuto. Il termine è del ventiduesimo testo | 22, §8. 33, §4 |
+| **Ciò che uno dice** | Entra nel suo contesto come cosa sostenuta, e nel mondo del sistema come episodio che sostiene il contenuto con origine quella persona | 49, §5.1 |
+| **Identità proposta** | Un ponte fra due menzioni che restano distinte. Ha origine e si ritira. Chiede più bit del logaritmo delle cose a cui la menzione potrebbe riferirsi | 52, §2–3 |
+| **Dominanza** | Ciò che cade con un errore contiene ciò che cade con l'altro. Si decide senza pesi, e viene prima della reversibilità | 47, §3. 51, §4.1 |
 | **Posta** | Che cosa cade, fra gli impegni dell'altro, con un esito, e se si può rimettere | 47, §1–2 |
 | **Secondo indirizzo** | La ritrovabilità di una lettura a partire dal suo contenuto. È ciò che rende dicibile uno schema letto | 48, §1 |
 
