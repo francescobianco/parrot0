@@ -469,6 +469,12 @@ Quanto costa un esito a qualcuno si legge, nel suo contesto, da che
 cosa cade con esso e da se si può rimettere. Quando ciò che cade con
 un errore contiene ciò che cade con l'altro si decide senza pesi.
 
+Quarantottesimo testo,
+[`2026-12-13-dire-e-riempire.md`](2026-12-13-dire-e-riempire.md). Uno
+schema letto diventa dicibile quando è ritrovabile a partire da ciò
+che dice. Le sorgenti di una forma, e perché si riprendono le parole
+dell'altro. Il tono come debito delle forme fuse.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
