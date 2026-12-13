@@ -6,7 +6,8 @@
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
 > a sei fasi è nel [capitolo 27, Stop and go](2026-12-13-stop-and-go.md).
 > I capitoli 28–37 sono stati corretti dopo due revisioni
-> indipendenti, e ciascuno elenca che cosa è cambiato.
+> indipendenti, e ciascuno elenca che cosa è cambiato. I termini sono
+> raccolti nel [glossario](2026-12-13-glossario.md).
 
 > **Che cos'è questo file.** Il resoconto vivo di una sessione di lavoro, tenuto
 > aggiornato mentre procede. Richiesta di F.: studiare il progetto e fare gli
