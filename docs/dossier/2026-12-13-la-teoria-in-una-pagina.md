@@ -186,7 +186,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Undici capitoli scritti dopo questa pagina riprendono
+**Seguito.** Dodici capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -230,6 +230,9 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   coincidono. Su ciò che non è stato chiesto no.
 - Il [capitolo 52](2026-12-13-e-la-stessa-cosa.md) dà una regola per
   l'identità fra menzioni, che la seconda prova aveva trovato scoperta.
+- Il [capitolo 53](2026-12-13-il-passo-che-manca.md) dice che cosa fa
+  un sistema a cui manca un passo di senso comune. Lo nomina, e
+  risponde in forma condizionale.
 
 La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
 

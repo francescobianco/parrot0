@@ -503,6 +503,13 @@ ritira, non una fusione. Servono più bit del logaritmo delle cose a
 cui la menzione potrebbe riferirsi. Una contraddizione fra menzioni
 legate è prima un dubbio sul legame.
 
+Cinquantatreesimo testo,
+[`2026-12-13-il-passo-che-manca.md`](2026-12-13-il-passo-che-manca.md).
+Un passo mancante è una premessa rimasta vuota più un fatto rimasto
+senza uso. Un anello si trova, due di fila no. La risposta
+condizionale, e perché ogni condizionale detto è una richiesta di
+lezione.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
