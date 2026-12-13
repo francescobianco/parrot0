@@ -1,18 +1,17 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 13 dicembre 2026 · capitoli 58–65 · `e3d43d27`**
+> **Punto di ripresa · 13 dicembre 2026 · capitoli 58–66 · `6b06a37d`**
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
 > Che cosa basta per concludere? Quale alternativa potrebbe cambiare
 > la decisione? Se cambia una premessa, dove deve tornare l'attenzione?
 >
-> **Domanda proposta per il capitolo 66**
+> **Domanda proposta per il capitolo 67**
 >
-> Quando nessuna relazione semplice separa i casi riusciti da quelli falliti
-> e una composizione di relazioni sì, come può parrot0 costruirla da sé? Che
-> cosa limita le composizioni da provare, e quante occasioni servono per
-> crederne una?
+> Quando una regolarità si vede soltanto a una certa grana delle classi,
+> come sceglie parrot0 la grana a cui descrivere i casi? Come forma una
+> classe che ancora non possiede, e quante occasioni servono per crederla?
 
 ## Missione
 
@@ -41,8 +40,9 @@ teoria avrebbe dovuto spiegare.
 5. [64 · Scegliere fra due modi di imparare](docs/dossier/2026-12-13-scegliere-come-imparare.md),
    §§I, III, V e «Dove resta una scelta di chi scrive».
 6. [65 · La dimensione che mancava](docs/dossier/2026-12-13-la-dimensione-che-mancava.md),
-   §§II–III, §VI.3 e «Dove resta una scelta di chi scrive». Qui comincia
-   il problema aperto.
+   §§II–III, §VI.3 e «Dove resta una scelta di chi scrive».
+7. [66 · La fila](docs/dossier/2026-12-13-la-fila.md), §§III–V e «Dove
+   resta una scelta di chi scrive». Qui comincia il problema aperto.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -122,8 +122,8 @@ riconoscerla in un problema con oggetti e nomi diversi.
 - [ ] Mostrare come una successione di revisioni possa produrre una nuova
   distinzione utile su casi futuri. Cercare anche una variazione che renda
   inaffidabile quella distinzione.
-  *Fatto per le relazioni semplici nel capitolo 65, §§II–IV. Restano le
-  composizioni di relazioni.*
+  *Fatto per le relazioni semplici nel capitolo 65, §§II–IV, e per la
+  catena e la fila nel capitolo 66. Resta la formazione delle classi.*
 
 Per risalire dalla KB, confrontare le prove e le assenze di
 [derivation.p0](kb/core/derivation.p0), le ragioni di esclusione di
@@ -251,35 +251,64 @@ La regola della fila in [contact.p0](kb/core/contact.p0), righe 151–170,
 è una composizione scritta dall'autore
 (la regola sta alle righe 173–179).
 
-### Lavoro aperto per il capitolo 66
+### Esito del capitolo 66
 
-Il banco è il caso del capitolo 65, §VI.3. Il generatore trova dove
-guardare e una condizione che separa due casi. La forma generale, una
-fila di parole dello stesso genere, l'ha data chi scriveva.
+Il [capitolo 66](docs/dossier/2026-12-13-la-fila.md) lavora sul banco
+della regola della fila.
 
-- [ ] **Che cosa segnala che serve una composizione.** Distinguere
-  «nessuna relazione semplice separa» da «la regola non decide sempre»
-  e da «il campo non contiene la causa».
-- [ ] **Quali composizioni.** Ricavare un repertorio chiuso dalle due
-  operazioni del nucleo. Ripetere una relazione finché una condizione
-  regge. Comporre due relazioni attraverso un'occorrenza comune.
-- [ ] **Che cosa le limita.** Contare le composizioni per profondità e
-  applicare il costo di nominare del capitolo 36. Dire a quale
-  profondità le occasioni necessarie superano quelle che un'esposizione
-  umana può dare.
-- [ ] **Sostegno ed esclusione.** Quale coppia di casi distingue una
-  composizione dalla relazione semplice che l'approssima.
-- [ ] **Che cosa resta in memoria.** Se la composizione è una vista
-  ricavata dalle occasioni o una voce nuova del vocabolario, e che cosa
-  cambia per la revisione.
-- [ ] **Risalita.** Confrontare la costruzione con la regola delle righe
-  151–170 e con un secondo caso scritto a mano, se esiste.
-- [ ] **Trasferimento.** Una composizione in un piano, per esempio «tutti
-  i passi fra a e b lasciano fermo c».
+- [x] **Che cosa segnala che serve una composizione.** Le correzioni
+  successive si incatenano: ciascuna ha per capo ciò che la precedente
+  ha introdotto (§I).
+- [x] **Quali composizioni.** La catena e la fila, dalle due operazioni
+  e dal rientro (§II). Non è mostrato che siano le sole, e la fila
+  allarga la voce del rientro.
+- [x] **Che cosa le limita.** Per chi cerca alla cieca le catene
+  finiscono a profondità uno o due. La fila costa come una catena corta
+  (§II).
+- [x] **Sostegno ed esclusione.** I pezzi della fila si fissano con
+  quattro frasi del banco, o due scelte. L'estensione senza limite non si esclude mai e
+  si sceglie per economia (§IV).
+- [x] **Che cosa resta in memoria.** Una vista sulle occasioni, e una
+  voce del generatore solo dopo aver previsto in più di un luogo (§VI).
+- [x] **Risalita.** In `contact.p0` ci sono a mano una lunghezza fissa,
+  una ripetizione senza guardia e una fila con guardia (§VII).
+- [x] **Trasferimento.** Il legame causale di un piano, con i suoi
+  limiti (§VIII).
 
-**Il capitolo avanza se** la costruzione produce la fila a partire dai
-due casi del capitolo 65, §VI.3, e da quanti altri ne servono, senza
-riceverne la forma.
+**Risultato da ricontrollare per primo.** La Proposizione 1 del §III.
+Assume anelli indipendenti, un costo della forma scelto da chi scrive e
+un modo di contare le catene. La soglia «tre parole» è fragile.
+
+**Limite da tenere presente.** La ripetizione si vede solo alla grana
+«piena». A grana fine, aggettivo e nome, i due pezzi non coincidono.
+Il nome italiano è un'alternanza e sta fuori dalle due forme.
+
+### Lavoro aperto per il capitolo 67
+
+Il banco sono due classi. «Piena», che il lessico ricava per negazione
+(`contact_content`, riga 180). E le preposizioni che legano un nome
+italiano, che il lessico non distingue dalle altre funzionali.
+
+- [ ] **Che cosa segnala che la grana è sbagliata.** Distinguere «troppo
+  fine», dove nessuna ripetizione si vede, da «troppo larga», dove ogni
+  candidata separa per caso.
+- [ ] **Da dove vengono le classi candidate.** Unioni di classi note,
+  complementi, classi definite da una posizione. Contarle.
+- [ ] **Quanto costa una classe nuova.** Applicare il costo di nominare.
+  Una classe formata per unione di j note fra c.
+- [ ] **Sostegno ed esclusione per una classe.** Quale caso separa
+  «preposizione che lega un nome» da «funzionale».
+- [ ] **L'alternanza.** Se una terza forma, due guardie che si
+  alternano, si ricava come la fila o chiede altro.
+- [ ] **Che cosa resta in memoria.** Una classe formata per una guardia
+  serve altrove? Collegare al terzo filtro del capitolo 30.
+- [ ] **Risalita.** Come `lexicon.p0` e `contact.p0` formano oggi le
+  classi di parole, e quali sono scritte a mano.
+- [ ] **Trasferimento.** Una classe di passi in un piano, formata dai
+  loro effetti.
+
+**Il capitolo avanza se** la costruzione produce la classe che serve a
+leggere «punto di ebollizione», senza riceverla.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -293,7 +322,7 @@ ricerca. Cercare quali parti del circuito si riusano fra abilità diverse.
 | Ragionamento compositivo | Propagare effetti in avanti e condizioni dal fine alle premesse | Come nasce un sottoscopo quando manca una relazione già pronta? | [59](docs/dossier/2026-12-13-dal-ragionamento-alla-kb.md) |
 | Ragionamento causale | Variare una causa e ricostruire le conseguenze | Che cosa si può lasciare fermo quando i meccanismi sono conosciuti solo in parte? | [26](docs/dossier/2026-12-13-mondi-alternativi.md) |
 | Pianificazione e iniziativa | Ricavare la prima mossa dai seguiti ancora possibili | Come costruire le alternative pertinenti senza riceverne l'elenco? | [61](docs/dossier/2026-12-13-formare-il-prossimo-passo.md) |
-| Astrazione e trasferimento | Riunire casi equivalenti e ricavare una rappresentazione economica | Come scoprire che una distinzione deve essere ripristinata in un altro dominio? | [24](docs/dossier/2026-12-13-formazione-della-composizione.md), [62](docs/dossier/2026-12-13-scoprire-che-cosa-contare.md), [65](docs/dossier/2026-12-13-la-dimensione-che-mancava.md) |
+| Astrazione e trasferimento | Riunire casi equivalenti e ricavare una rappresentazione economica | Come scoprire che una distinzione deve essere ripristinata in un altro dominio? | [24](docs/dossier/2026-12-13-formazione-della-composizione.md), [62](docs/dossier/2026-12-13-scoprire-che-cosa-contare.md), [65](docs/dossier/2026-12-13-la-dimensione-che-mancava.md), [66](docs/dossier/2026-12-13-la-fila.md) |
 | Apprendimento e autocorrezione | Risalire dall'esito alle formazioni responsabili | Quale evidenza autorizza a cambiare il modo di imparare? | [31](docs/dossier/2026-12-13-correggere-il-modo-di-imparare.md), [63](docs/dossier/2026-12-13-ricordare-per-correggersi.md), [64](docs/dossier/2026-12-13-scegliere-come-imparare.md) |
 
 ## 4. Scheda da compilare per ogni circuito
@@ -326,7 +355,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–65 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–66 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 
