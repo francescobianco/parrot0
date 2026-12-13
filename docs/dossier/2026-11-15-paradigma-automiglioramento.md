@@ -463,6 +463,12 @@ Una lettura riuscita è una ricerca interrotta, e ha un debito di
 ricerca. Cinque segnali che una lettura sbagliata lascia comunque. Le
 eccezioni con più cause e le caratteristiche che sono rapporti.
 
+Quarantasettesimo testo,
+[`2026-12-13-che-cosa-importa-allaltro.md`](2026-12-13-che-cosa-importa-allaltro.md).
+Quanto costa un esito a qualcuno si legge, nel suo contesto, da che
+cosa cade con esso e da se si può rimettere. Quando ciò che cade con
+un errore contiene ciò che cade con l'altro si decide senza pesi.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
