@@ -65,16 +65,19 @@ sei. Di queste contano solo quelle in cui fatto e premessa sono detti
 della stessa cosa e sono della stessa specie. Uno stato con uno
 stato. Un atto con un atto. Di solito ne resta una, o nessuna.
 
-Il conto cresce in un modo solo. Se si ammettono passi doppi, cioè
-due legami mancanti di fila. Allora il termine di mezzo può essere
-qualunque cosa, e i candidati diventano quanti sono i concetti
-tenuti.
+Il limite non è nel numero degli anelli. Il legame proposto unisce
+direttamente il fatto senza uso alla premessa vuota, e può valere per
+una catena di più passi che il sistema non vede. Ruggine e cattiva
+lubrificazione sono forse legate così. Il limite è negli estremi.
 
-> **Un anello mancante si trova. Due di fila no.**
+> **Un vuoto si trova quando un capo è ancorato a un fatto del turno
+> e l'altro a una premessa di una regola tenuta. Non si trova quando
+> un capo non ha ancora.**
 
-È un limite netto, e utile da sapere. Dice fin dove un sistema che sa
-poco può ragionare in modo condizionale. Fin dove gli manca una cosa
-sola.
+Se nessuna regola tenuta conclude ciò che serve, non c'è premessa
+vuota a cui legarsi, e il termine mancante può essere qualunque cosa.
+Lì resta il «non lo so» senza forma. «Si trova» vuol dire poi che c'è
+un candidato. Non che sia quello vero.
 
 ## 3. Che cosa farne
 
@@ -88,18 +91,16 @@ Trovato il passo, le mosse sono quelle note. La posta sceglie.
 | Una decisione, e l'altro non può saperlo | Condizionale, con ciò che cade nei due casi | «Se è così, i denti non tornano. Vale la pena guardarli» |
 
 La risposta condizionale è la forma più precisa del «dire ciò che
-manca». Non dice «non lo so». Dice che cosa basterebbe sapere.
+manca». Non dice «non lo so». Dice che cosa basterebbe sapere. Il
+capitolo 49, §5.4, e il capitolo 29, §5.1, la contenevano in germe.
 
-Va distinta dall'uso a credito. In un uso a credito il sistema mette
-in uso un candidato e lo dichiara. Qui non mette in uso niente. Il
-passo non viene da nessuna sorgente. È soltanto la forma di ciò che
-chiuderebbe.
-
-Per questo il [capitolo 50](2026-12-13-le-misure-prima-dellesperienza.md)
-non si applica tale e quale. Non c'è una lista da cui scegliere
-un'estremità. Si può però dire quando il passo si può assumere senza
-dichiararlo. Mai. Un passo che nessuna sorgente sostiene non entra
-nella risposta se non come condizione.
+È parente stretta dell'uso a credito. Il passo proposto è una
+formazione da un arresto, uno «schema che spiega il residuo» del
+capitolo 42, e la derivazione è una sorgente. La differenza è di
+grado. Il candidato ha un sostegno solo, l'essere ciò che chiude, e
+nessun caso. La regola che ne tengo è un seme prudente. Un passo così
+entra in una risposta come condizione dichiarata. Per leggere, il
+capitolo 50 lascia metterlo in uso come ogni altro candidato.
 
 ## 4. Ogni condizionale detto è una richiesta di lezione
 
@@ -137,8 +138,12 @@ lettura riuscita del capitolo 46, senza debito di ricerca visibile.
 Ne segue una cosa che riguarda il confronto con un modello di
 frontiera.
 
-> **Chi sa molto non può dire quali passi ha usato. Chi sa poco può
-> dire quale gli manca.**
+> **Chi non registra i passi non può dire quali ha usato. Chi li
+> registra, e sa poco, può dire quale gli manca.**
+
+La differenza è nella registrazione, non nel sapere molto. Un sistema
+che sa molto e registra potrebbe dire quali passi ha usato. I lettori
+della prova non registrano.
 
 Non è una consolazione. È una differenza osservabile, e il
 [capitolo 37](2026-12-13-che-cosa-conta-come-paragonabile.md) la può
@@ -161,6 +166,19 @@ versi.
   dire che non lo sa», va letto così. Deve dire quale fatto gli manca.
 
 ## 7. Dove questo capitolo può essere sbagliato
+
+- Una revisione indipendente ha corretto il §2, che metteva il limite
+  nel numero degli anelli, il §3, che diceva «mai», e il §5.
+- L'esempio del §1 viene dal turno 4 della storia della bici, dove
+  non c'era un obbligo. «Fa arrivare la derivazione all'obbligo»
+  suppone una meta, e senza meta le premesse vuote non si contano.
+- Il capitolo chiede che i fatti di un turno rimasti senza uso siano
+  registrati. È una richiesta in più alla registrazione, che i
+  capitoli precedenti non facevano.
+- I cinquanta passi del §4 sono formazioni da un caso con robustezza
+  uno. Chiamarli imparati è troppo. Sono lezioni non ancora provate.
+- Che l'altro risponda a un condizionale era già nel capitolo 28, §7.
+  Se conosce la risposta ha l'occasione di darla.
 
 - Il §1 suppone che il fatto senza uso e la premessa vuota siano
   detti della stessa cosa. Stabilirlo è un'identità, con la soglia del

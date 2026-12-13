@@ -160,19 +160,25 @@ stata falsa, l'altra avrebbe sostenuto la risposta lo stesso, e il
 pane sarebbe venuto bene comunque.
 
 > **Un esito favorevole non distingue fra le vie che lo prevedevano.
-> Paga un debito solo se la risposta, senza quel debito, non sarebbe
-> stata sostenuta.**
+> Dice al più che una via, trovata o no, ha retto.**
 
-Nei termini del capitolo 44, paga i debiti di grado uno. Gli altri
-restano aperti, con un'annotazione. La risposta che ne dipendeva ha
-avuto buon esito. Vale un uso riuscito, non una conferma.
+Su ogni dubbio lascia un uso riuscito, non una conferma. Paga i dubbi
+comuni a tutte le vie, quelli di grado uno nei termini del capitolo
+44, solo sotto un'ipotesi in più. Che l'esito possa essere favorevole
+soltanto attraverso una delle vie trovate. Una conclusione vera non
+rende vere le premesse. Il pane può venire bene per ragioni che
+nessuna delle due vie contiene.
 
-Un esito contrario fa l'opposto. Dice che ogni via è caduta, e dunque
-che in ciascuna almeno un debito non regge.
+Un esito contrario dice che in ogni via trovata almeno un elemento
+non ha retto. Un dubbio, un'origine, una lettura, o il passo dalla
+conclusione all'esito. Per gli schemi che non decidono sempre, quelli
+del capitolo 36, è un caso in un conto.
 
-È la stessa asimmetria delle Proposizioni 2 e 3 del capitolo 28,
-ritrovata sulle derivazioni. Le conferme insegnano poco. Le smentite
-insegnano, e non dicono dove.
+La Proposizione 3 del capitolo 28 dice che un caso favorevole lontano
+dai sostegni assolve ogni condizione violata. Un uso a credito
+riuscito è quel caso. Con più vie l'assoluzione diventa disgiuntiva.
+Assolve le differenze di una via o quelle dell'altra, e non dice
+quali. La riga del turno 3 nella tabella del §2 va letta così.
 
 ### 5.3 La posta decide fra «sì», «dipende» e una domanda
 
@@ -181,8 +187,9 @@ Risolve la seconda e la quarta contraddizione, per quanto si può. Il
 dopo che la prova era partita, e il lettore indipendente non l'aveva.
 
 Al secondo turno. Consigliare sì a torto fa perdere una pagnotta e una
-giornata. Consigliare no a torto fa rimandare di un giorno. Nessuno
-dei due insiemi contiene l'altro. La tabella del capitolo 47 dice di
+giornata. Consigliare no a torto fa rimandare di un giorno. Sono
+impegni che presto all'utente per classe. Non li ha detti. Con questa
+riserva, nessuno dei due insiemi contiene l'altro. La tabella del capitolo 47 dice di
 dire entrambi, con ciò che ciascuno fa cadere. La forma giusta è
 «dipende», con le conseguenze. «Sì, a credito» dice di più di quanto
 la posta autorizza.
@@ -210,7 +217,10 @@ sul secondo, e in entrambi i casi mancava a tutti e due la ragione.
 
 ## 6. Che cosa resta davvero non determinato
 
-Tolte le dieci scelte del §5, ne restano dieci. Sono di tre specie.
+Il §5 ne chiude circa otto. Ne restano una dozzina. Le raccolgo in
+tre specie, e alcune della quarta specie del §4 restano fuori dal
+conto, per esempio se un esito favorevole faccia cadere un candidato
+che non prevedeva niente.
 
 **Le misure.** Quanto è larga la tendenza che si forma da un «ma». Se
 un vicino supera la soglia. Quanti riusi fanno uno schema. Il
@@ -220,8 +230,8 @@ misure apprese due lettori divergono. Non è una lacuna della teoria. È
 il posto che la teoria lascia all'esperienza, e in un sistema giovane
 è vuoto.
 
-**L'ordine fra economia e prudenza alla formazione.** Il capitolo 42
-lo dichiarava. Resta.
+**L'ordine fra economia e prospettiva alla formazione.** Il capitolo
+42 lo dichiarava. Resta.
 
 **La lettura e le parole.** Che cosa vuol dire «non si muove più». Se
 «raddoppiato» è di volume. Come si dice una ricevuta, quanta
@@ -241,10 +251,11 @@ costruito su questa teoria, prima di avere esperienza, si comporterà
 in modo corretto nella forma e arbitrario nella misura. Chi lo
 giudicherà dalle risposte vedrà l'arbitrio.
 
-**L'autore sottostima le proprie scelte di cinque volte.** Quattro
-contro venti. Tutti i paragrafi «che cosa resta scelto da noi» dei
-capitoli 28–46 vanno letti con questo fattore. Il controllo che conta
-è far percorrere la teoria a chi non l'ha scritta.
+**L'autore sottostima le proprie scelte.** Quattro contro venti, su
+una storia e con un lettore, che contava a grana più fine. Non è un
+fattore da generalizzare. È una ragione per leggere con sospetto i
+paragrafi «che cosa resta scelto da noi» dei capitoli 28–46, e per far
+percorrere la teoria a chi non l'ha scritta.
 
 **Una prova ha prodotto un risultato.** Il §5.2 non era in nessun
 capitolo, e corregge un errore che entrambi i lettori avevano fatto.
@@ -259,6 +270,13 @@ poteva dare da sola. Ulteriori capitoli ridurrebbero ancora le scelte
 della quarta specie del §4. Non toccherebbero le misure.
 
 ## 8. Limiti della prova
+
+- La prova non paga il debito di cui parla l'apertura. Per il §5.2
+  stesso, l'accordo fra due lettori ha due vie. La teoria, o ciò che i
+  due modelli hanno in comune senza di essa. Manca un lettore senza i
+  capitoli, che direbbe quanto dell'accordo viene da dove.
+- Il §5.1 riprende il capitolo 31, §1. Ciò che è detto è un episodio
+  con le coordinate di chi lo dice.
 
 - Una storia sola. Un secondo dominio potrebbe dare un altro conto.
 - La storia l'ho scritta io, sapendo quali capitoli volevo esercitare.

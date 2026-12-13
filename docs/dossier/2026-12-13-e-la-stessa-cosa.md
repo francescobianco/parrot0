@@ -19,8 +19,8 @@ clic è sparito», e poi «il rumore succede anche in piano».
 
 Tre domande hanno la stessa forma. Chi scrive è Luca? Il clic è il
 rumore? Il rumore che succede è quello che era sparito? I due lettori
-della prova le hanno risolte in modi diversi, e hanno detto che la
-teoria non dà una regola.
+della prova le hanno risolte quasi allo stesso modo, e hanno detto
+entrambi che la teoria non dà una regola.
 
 La stazione 2 del [giro](2026-12-13-giro-intero.md) si chiama
 collocazione. Mette ogni cosa letta in un contesto. Non dice quando
@@ -52,18 +52,22 @@ c'è una cosa sola.
 un'origine e si ritira. Ciò che vale per l'una si legge per l'altra
 attraverso il legame.
 
-Il primo è un filtro nel senso del capitolo 32. Se l'identità era
-sbagliata, non c'è modo di separare ciò che veniva da una e ciò che
-veniva dall'altra. Il secondo è un ordine. Un'identità sbagliata si
+Il primo perde la provenienza. Se l'identità era sbagliata, non c'è
+modo di separare ciò che veniva da una e ciò che veniva dall'altra. Il secondo è un ordine. Un'identità sbagliata si
 ritira con uno strato, e ogni cosa torna con ciò che era suo.
 
 > **Un'identità proposta è un ponte fra due cose che restano
 > distinte. Si fonde solo ciò che non può più essere messo in
 > dubbio, e forse niente.**
 
-È la stessa regola che il capitolo 43 dà per ciò che si presta
-all'altro, e per la stessa ragione. Ciò che deve valere per ogni
-lettore sta nella struttura.
+È la stessa scelta che il capitolo 43 fa per ciò che si presta
+all'altro, e la ragione è quella del capitolo 38, §4. Ciò che deve
+valere per ogni lettore sta nella struttura. Segue dalla registrazione
+e dal ritiro come strato, e non aggiunge una voce al nucleo. Il
+capitolo 28, §3, chiedeva già che una fusione si ritirasse un verso
+alla volta. Il ponte del capitolo 43 dura un ragionamento. Questo
+dura finché non è ritirato. Uso la stessa parola per due durate, e va
+tenuto presente.
 
 Ne segue una cosa utile. Con il ponte, la revisione del
 [capitolo 44](2026-12-13-titolo-e-robustezza.md) funziona senza
@@ -75,10 +79,14 @@ le origini. Se cade, cadono quelle.
 Il capitolo 45 misura quanto due episodi condividono, in bit, e chiede
 che superi il logaritmo del numero degli episodi fra cui si è cercato.
 
-Per un'identità la soglia è un'altra, e si può dire qual è. Una
+Per un'identità c'è una soglia in più, e si può dire qual è. Una
 descrizione potrebbe riferirsi a una fra *N* cose. Per indicarne una
-servono log₂ *N* bit. Le voci che la menzione condivide con il
-candidato devono portarne di più.
+servono log₂ *N* bit. A quella quota l'identità è alla pari, una
+probabilità su due. Le voci che la menzione condivide con il candidato
+devono portarne di più, con un margine che dipende dalla posta. Vale
+anche la soglia del capitolo 45, se il candidato è stato scelto fra
+molti in memoria. E il conto ignora due cose. Il candidato «cosa
+nuova», che c'è sempre, e le voci che non concordano.
 
 Sul caso. «Ho una bici da città.» La voce condivisa con Luca è una.
 Se una persona su cinque ha una bici da città, vale poco più di due
@@ -89,7 +97,8 @@ dieci.
 |---|---:|---|
 | Ha una bici da città | 2 | No |
 | In più, la bici è blu | 5 | No |
-| In più, l'ha comprata usata da un vicino quattro anni fa | 15 o più | Sì |
+| In più, l'ha comprata usata quattro anni fa | 10 circa | Al limite |
+| In più, dice da chi, e il prezzo | 15 o più | Sì |
 | Scrive dallo stesso luogo da cui ha scritto Luca | Dipende da quanti scrivono da lì | Spesso sì |
 
 Il conto dice ciò che il buon senso dice, e dice anche perché.
@@ -97,7 +106,7 @@ Un'identità fra persone chiede molti bit perché le persone sono
 molte. Un'identità dentro una conversazione ne chiede pochi, perché
 le cose nominate sono poche.
 
-«Il clic è sparito», due turni dopo «un clic strano dalla catena». Le
+«Il clic è sparito», tre turni dopo «un clic strano dalla catena». Le
 cose nominate nella conversazione sono una decina. Servono tre o
 quattro bit. Una parola rara ripetuta li dà. L'identità passa.
 
@@ -138,15 +147,15 @@ molto. Sbagliare persona non si rimette.
 ## 5. Le descrizioni che suppongono una cosa sola
 
 «Il consiglio che mi hai dato.» L'articolo suppone che ce ne sia uno.
-Il sistema ne ha dati tre.
+Il sistema ha detto più cose che possono valere come consiglio.
 
 È un buco del [capitolo 34](2026-12-13-imparare-da-cio-che-i-testi-tacciono.md).
 Chi parla suppone qualcosa, e la supposizione non regge con ciò che
 si tiene. Le vie sono due, e la posta sceglie.
 
 - Se la risposta è la stessa per tutti i candidati, il dubbio non ha
-  titolo. I due lettori hanno controllato tutti e tre i consigli e
-  hanno risposto per tutti. È la via giusta, ed è la definizione di
+  titolo. I due lettori hanno risposto per tutto ciò che avevano
+  detto, uno dichiarando di averli controllati tutti. È la via giusta, ed è la definizione di
   titolo del [capitolo 28](2026-12-13-quale-esperienza-cercare.md).
 - Se la risposta cambia, si dice la divisione. «Se intendi il
   consiglio di regolare il cambio, no. Se intendi…»
@@ -188,9 +197,9 @@ che l'altro si contraddice costa di più, e di solito è falso.
 - **Capitolo 38.** Che un'identità sia un legame che si ritira, e non
   una fusione, è della stessa specie della separazione dei contesti.
   Va nel formato.
-- **Capitolo 45.** La soglia per un'identità è il logaritmo del numero
-  delle cose a cui la menzione potrebbe riferirsi, non del numero
-  degli episodi.
+- **Capitolo 45.** Per un'identità alla soglia sul numero degli
+  episodi si aggiunge quella sul numero delle cose a cui la menzione
+  potrebbe riferirsi.
 - **Capitolo 51, §3.** La seconda specie nuova di scelte ha una
   regola. La prima, il mondo che entra senza permesso, no.
 
@@ -204,6 +213,8 @@ che l'altro si contraddice costa di più, e di solito è falso.
   turno. Catene lunghe di identità lo mettono a rischio.
 - Le voci non sono indipendenti. Chi ha una bici blu da città comprata
   usata non somma i bit di tre fatti scelti a caso.
+- «Tacere costa poco» nel §4 è asserito. Tacere a qualcuno una cosa
+  che lo riguarda può costare.
 - Il §6 mette il dubbio sul legame prima del dubbio sull'altro. È una
   scelta di carità. Con un interlocutore che si contraddice davvero
   ritarda la diagnosi.

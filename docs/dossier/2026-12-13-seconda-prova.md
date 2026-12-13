@@ -1,8 +1,8 @@
 # 51. Seconda prova, con una storia scritta da altri
 
 > **Statuto.** Cinquantunesimo testo della serie. Ripete la prova del
-> [capitolo 49](2026-12-13-prova-su-una-storia-nuova.md) togliendo due
-> dei suoi limiti. La storia non l'ho scritta io. L'ha scritta un
+> [capitolo 49](2026-12-13-prova-su-una-storia-nuova.md) togliendo
+> alcuni dei suoi limiti. La storia non l'ho scritta io. L'ha scritta un
 > modello linguistico che non ha visto nessun capitolo, con la sola
 > richiesta di una conversazione ordinaria in un dominio mai toccato.
 > E i percorsi a confronto sono di due lettori indipendenti, non uno
@@ -10,9 +10,10 @@
 > prova su parrot0, che non è stato eseguito. I lettori sono modelli
 > linguistici, e valgono come lettori, non come giudici.
 
-Il capitolo 49 chiudeva con cinque limiti. Una storia sola. Scritta da
-chi conosceva la teoria. Letta da un solo estraneo. Qui i primi tre
-sono tolti.
+Il capitolo 49 chiudeva con alcuni limiti. Una storia sola. Scritta da
+chi conosceva la teoria. Con il mio percorso come termine di
+confronto. Qui questi sono tolti. Resta quello più serio. I lettori
+portano con sé molta conoscenza del mondo, e sono lo stesso modello.
 
 **Due lettori che non hanno scritto la teoria, su una storia che non
 la conosce, fanno la stessa cosa?**
@@ -115,9 +116,9 @@ entrambi risolvibili.
 
 ### 4.1 Prima la dominanza, poi la reversibilità
 
-Il [capitolo 47](2026-12-13-che-cosa-importa-allaltro.md), §3, dice
-che quando ciò che cade con un errore contiene ciò che cade con
-l'altro si consiglia senza pesi. Il
+Il [capitolo 47](2026-12-13-che-cosa-importa-allaltro.md), §3, nella
+stesura che i lettori avevano, diceva che quando ciò che cade con un
+errore contiene ciò che cade con l'altro si consiglia senza pesi. Il
 [capitolo 50](2026-12-13-le-misure-prima-dellesperienza.md), §2, dice
 che per un'azione che si disfa si dicono entrambi i rami. Al turno 2
 le due regole si applicano insieme e danno esiti diversi.
@@ -129,14 +130,17 @@ soli a vuoto non fa cadere niente di ciò che l'utente ha detto, e
 andare dal meccanico fa cadere «non spendere». Si consiglia di
 provare. La reversibilità serve negli altri casi.
 
-Resta la riserva che entrambi i lettori hanno fatto. Che una
-regolazione si disfi non è fra le sei cose tenute. Un sistema senza
-quel fatto non può usare la riga, e deve dire che non lo sa.
+Restano due riserve. Che una regolazione si disfi non è fra le sei
+cose tenute, e un sistema senza quel fatto deve dire quale fatto gli
+manca. E «non fa cadere niente» vale per ciò che l'utente ha detto. Il
+turno 3 mostra una dipendenza non vista. Dopo la regolazione il
+rumore è peggiorato. La premessa «provare non costa» era falsa, ed è
+quella che al turno 3 non regge più, insieme all'ipotesi del cambio.
 
 ### 4.2 Quando un resoconto obbliga
 
 Il [capitolo 29](2026-12-13-giro-intero.md), stazione 3, ricava
-l'obbligo dalla richiesta. Un resoconto non chiede niente. Il
+l'obbligo da ciò che l'altro chiede o deve. Un resoconto non chiede niente. Il
 [capitolo 43](2026-12-13-laltro-come-contesto.md), §4, dice però che
 un sostegno caduto riapre ciò che si è detto.
 
@@ -171,12 +175,15 @@ regola.
 
 ## 5. Che cosa le due prove dicono insieme
 
-**La teoria determina la risposta dove c'è una richiesta e le
-dipendenze sono registrate.** Tre turni su cinque, con testi quasi
-uguali. È più di quanto il capitolo 49 concedeva. Là dicevo che la
-teoria determina la forma e non la risposta. Con la posta e la misura
-per uso, su una domanda esplicita determina anche la risposta, a meno
-delle parole.
+**Dove c'è una richiesta e le dipendenze sono registrate, i due
+lettori danno la stessa risposta.** Tre turni su cinque, con testi
+quasi uguali, e due etichette uguali su cinque. Non posso attribuire
+l'accordo alla teoria. Manca un lettore senza i capitoli. Al turno 2 i
+capitoli davano regole in conflitto e i lettori hanno concordato lo
+stesso. Al turno 5 hanno scelto la stessa mossa senza una regola che
+la imponesse. Una parte dell'accordo viene da ciò che i due lettori
+hanno in comune. Nel capitolo 49, poi, le due divergenze erano proprio
+su domande esplicite.
 
 **Non determina che cosa fare di ciò che non è stato chiesto.** Il
 §4.2 dà due regole. Vanno provate su un'altra storia prima di
@@ -184,8 +191,10 @@ crederci, perché le ho scritte guardando questa.
 
 **Il conto delle scelte non scende scrivendo capitoli.** Venti, poi
 ventidue e ventitré. Ogni capitolo ne chiude alcune e una storia
-nuova ne apre altre. È ciò che il capitolo 49 prevedeva, e ora è
-misurato due volte.
+nuova ne apre altre. Il capitolo 49 prevedeva che restassero le
+misure. Qui restano soprattutto altre specie. I conti non sono
+confrontabili in senso stretto. Storie, lettori e capitoli a
+disposizione erano diversi.
 
 **Ciò che più separa un lettore dall'altro è quanto mondo porta con
 sé.** Il sistema descritto ne porta poco. Una prova fatta con lettori
@@ -201,4 +210,10 @@ va letta così. La prova giusta, a questo punto, non è più sulla carta.
   loro concordano.
 - Le etichette le ho scelte io, e il turno 2 mostra che tagliano male.
 - Le due regole del §4.2 sono state scritte dopo aver visto dove i
-  lettori divergevano.
+  lettori divergevano. La prima era già, in sostanza, nelle stazioni 9
+  e 11 del capitolo 29 e nel capitolo 32, §4, dove una correzione è
+  dovuta al prossimo contatto.
+- Nel testo «resto» è usato anche per un fatto del turno non usato in
+  una derivazione. Il capitolo 46 lo definisce per una parola senza
+  posto in una lettura. Sono due cose vicine, e il glossario le
+  distingue.

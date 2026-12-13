@@ -13,7 +13,7 @@
 | Termine | Che cosa vuol dire | Dove |
 |---|---|---|
 | **Regole compatibili** | Le regole di una classe fissata che i casi visti lasciano in piedi | 28, §2 |
-| **Schema in uso** | La compatibile con cui si risponde. La sceglie l'economia fra i candidati | 28, §2. 42, §4 |
+| **Schema in uso** | La compatibile con cui si risponde, scelta a ogni uso. Fra i candidati ordinano l'economia e le sorgenti, e la posta | 28, §2. 42, §4. 50 |
 | **Debito** | I casi su cui lo schema in uso risponde e almeno un'altra compatibile risponde diversamente. Ha due specie. Ciò che lo schema ha lasciato cadere, e ciò che ha tenuto senza che un caso lo imponga | 28, §2 |
 | **Genitore prudente** | La più specifica delle generalizzazioni dei casi favorevoli. È il seme del sedicesimo testo. Anche preferirlo è una scommessa | 28, §2 |
 | **Uso a credito** | Un uso in cui le compatibili non concordano sul caso presente. È la condizione ordinaria di quasi ogni trasferimento | 28, §3 |
@@ -29,8 +29,9 @@
 | **Debito di ricerca** | Ciò che non è stato tentato perché una scelta per ordine o per risorsa è andata bene. Il capitolo 32 lo dice delle derivazioni, il 46 delle letture | 32, §5. 46, §1 |
 | **Resto** | Una parola piena rimasta senza posto in una lettura che ha soddisfatto l'obbligo | 46, §2 |
 | **Misura** | La scelta, a ogni uso, di un punto della lista dei candidati. Non è una proprietà dello schema formato | 50, §1 |
-| **Passo mancante** | Una premessa rimasta vuota e un fatto rimasto senza uso, detti della stessa cosa. Il legame fra i due è il più piccolo fatto che chiuderebbe la derivazione | 53, §1 |
-| **Risposta condizionale** | Nominare il passo mancante come condizione. Non mette in uso niente, e per questo non è un uso a credito | 53, §3 |
+| **Passo mancante** | Una premessa rimasta vuota e un fatto rimasto senza uso, detti della stessa cosa. Il legame fra i due è un candidato a chiudere la derivazione. Si trova solo se i due capi sono ancorati | 53, §1–2 |
+| **Risposta condizionale** | Nominare il passo mancante come condizione dichiarata. È un uso a credito di un candidato che ha un solo sostegno, l'essere ciò che chiude | 53, §3 |
+| **Fatto senza uso** | Un fatto del turno che nessuna derivazione ha usato. Vicino al resto, che è una parola senza posto in una lettura | 51. 53, §1 |
 
 ## Il giro
 
@@ -48,7 +49,7 @@
 | **Residuo di una ricerca** | Dove una ricerca interrotta si è fermata. Un luogo aperto | 32, §2.1 |
 | **Ordine e filtro** | Un ordine può solo ritardare. Un filtro esclude. L'esperienza può ordinare e non deve filtrare | 32, §3.1 |
 | **Compilazione** | Conservare una derivazione con i ruoli aperti. Senza debiti propri solo se usa regole e fatti positivi | 32, §5 |
-| **Esito che paga** | Un esito favorevole paga solo i debiti senza i quali la risposta non sarebbe stata sostenuta, cioè di grado uno. Per gli altri vale un uso riuscito | 49, §5.2 |
+| **Esito che paga** | Un esito favorevole dice al più che una via ha retto. Lascia un uso riuscito su ogni dubbio. Paga quelli di grado uno solo se l'esito può venire soltanto dalle vie trovate | 49, §5.2 |
 | **Resoconto che obbliga** | Un esito contrario a un'attesa che una mia risposta aveva aperto. L'obbligo è dire che cosa non regge più | 51, §4.2 |
 | **Titolo a offrire** | Dire ciò che non è stato chiesto ha titolo quando riguarda qualcosa dell'altro che cade e non si rimette | 51, §4.2 |
 | **Scala della regia** | Che cosa l'interlocutore ha dovuto fornire, da 5 a 1. I gradi non stanno su un solo piano | 31, §6 |
@@ -63,7 +64,7 @@
 | **Carico** | Per una forma e un lettore, la somma dei tempi in cui i luoghi aperti dalla lettura restano aperti, pesati | 33, §3 |
 | **Occasione di scelta** | Due forme che rendono lo stesso contenuto. Il termine è del ventiduesimo testo | 22, §8. 33, §4 |
 | **Ciò che uno dice** | Entra nel suo contesto come cosa sostenuta, e nel mondo del sistema come episodio che sostiene il contenuto con origine quella persona | 49, §5.1 |
-| **Identità proposta** | Un ponte fra due menzioni che restano distinte. Ha origine e si ritira. Chiede più bit del logaritmo delle cose a cui la menzione potrebbe riferirsi | 52, §2–3 |
+| **Identità proposta** | Un legame fra due menzioni che restano distinte. Ha origine, dura finché non è ritirato, e chiede più bit del logaritmo delle cose a cui la menzione potrebbe riferirsi, con un margine. Non è il ponte del capitolo 43, che dura un ragionamento | 52, §2–3 |
 | **Dominanza** | Uno dei due errori non fa cadere niente. Si decide senza pesi né frequenze, e viene prima della reversibilità. La sola inclusione ordina i costi e non decide | 47, §3. 51, §4.1 |
 | **Posta** | Che cosa cade, fra gli impegni dell'altro, per colpa di un consiglio sbagliato, e se si può rimettere | 47, §1–2 |
 | **Secondo indirizzo** | La ritrovabilità di una lettura a partire dal suo contenuto. È ciò che rende dicibile uno schema letto | 48, §1 |
