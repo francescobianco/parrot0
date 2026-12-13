@@ -181,10 +181,27 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md)
-li affronta. Li riduce al motore già descritto, per le formazioni che
-nascono da un arresto, e dichiara che cosa resta. L'arresto che non
-avviene, e il seme che dà una forma al vuoto.
+**Seguito.** Quattro capitoli scritti dopo questa pagina riprendono
+l'elenco.
+
+- Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
+  punti 1 e 2. Li riduce al motore già descritto, per le formazioni
+  che nascono da un arresto. Restano l'arresto che non avviene e il
+  seme che dà una forma al vuoto.
+- Il [capitolo 43](2026-12-13-laltro-come-contesto.md) affronta il
+  punto 3. L'altro è un contesto separato, e ciò che gli si
+  attribuisce per classe è un uso a credito.
+- Il [capitolo 44](2026-12-13-titolo-e-robustezza.md) affronta i
+  punti 4 e 5. Con derivazioni positive il titolo si legge dalle
+  dipendenze e coincide con la robustezza. Il ritiro costa uno e la
+  verifica la paga l'uso.
+- Il [capitolo 45](2026-12-13-somiglianze-senza-nome.md) affronta il
+  punto 6. La somiglianza fra cose che la lettura ha collocato si
+  ottiene per conto, dagli episodi conservati. Quella fra cose mai
+  collocate resta fuori.
+
+Il punto 7 non è stato ripreso. La tabella del §3 e quella del §2
+vanno lette con queste aggiunte.
 
 ## 6. Che cosa farebbe cadere la teoria
 

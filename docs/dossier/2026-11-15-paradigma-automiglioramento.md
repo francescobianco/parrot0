@@ -444,6 +444,19 @@ Il modello dell'interlocutore come contesto separato. Attribuire per
 classe è un prestito, cioè un uso a credito. Un prestito smentito
 ritira anche le frasi scelte contando su di esso.
 
+Quarantaquattresimo testo,
+[`2026-12-13-titolo-e-robustezza.md`](2026-12-13-titolo-e-robustezza.md).
+Con derivazioni positive, un insieme di dubbi conta se colpisce tutte
+le derivazioni della risposta, e il più piccolo di questi insiemi è la
+robustezza. Il controllo non è esponenziale. Il ritiro costa uno e la
+verifica la paga l'uso.
+
+Quarantacinquesimo testo,
+[`2026-12-13-somiglianze-senza-nome.md`](2026-12-13-somiglianze-senza-nome.md).
+Per un caso che nessuno schema prende, ogni episodio conservato offre
+un antenato. La somiglianza si misura in bit condivisi e si cerca
+dalle voci rare. Riduce la rigidità dei primi tempi e non la chiude.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
