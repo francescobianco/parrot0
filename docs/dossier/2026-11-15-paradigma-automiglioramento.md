@@ -476,6 +476,13 @@ schema letto diventa dicibile quando è ritrovabile a partire da ciò
 che dice. Le sorgenti di una forma, e perché si riprendono le parole
 dell'altro. Il tono come debito delle forme fuse.
 
+Quarantanovesimo testo,
+[`2026-12-13-prova-su-una-storia-nuova.md`](2026-12-13-prova-su-una-storia-nuova.md).
+Una storia mai usata, percorsa dall'autore e da un lettore
+indipendente. Lo scheletro dei turni coincide, le risposte no. Venti
+scelte non determinate contro le quattro viste dall'autore. Un esito
+favorevole paga solo i debiti di grado uno.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
