@@ -4,25 +4,30 @@
 > e nessuna prova sul motore. Il principio è nato in un dialogo con F.
 > del 13 e 14 dicembre 2026. L'immagine del §II, la frase «per processo
 > e non per gradiente» e la correzione del §V sono sue. Tre mie
-> affermazioni di quel dialogo sono ritirate al §VII.
+> affermazioni di quel dialogo sono ritirate al §VII. Seconda stesura,
+> dopo una revisione indipendente. Le correzioni sono in fondo.
 >
-> **Che cosa viene da prima.** Che una lettura si assesti sotto molti
-> vincoli insieme è del
-> [tredicesimo testo](2026-11-15-inferenza-macroscopica.md), che lo
-> chiamava rilassamento. Il luogo aperto che resta con una forma è del
+> **Che cosa viene da prima.** Il principio non è nuovo nella serie.
+> [Ancoraggio, accoppiamento, scala](2026-11-15-ancoraggio-accoppiamento-scala.md)
+> diceva già che la comprensione è un rilassamento sotto vincoli e un
+> punto fisso. [Autoproblemi e grammatica](2026-11-15-autoproblemi-e-grammatica.md)
+> diceva che leggere una frase è lasciare che il campo si assesti, e al
+> §2.5 e al §6 che i punti fissi non sono unici e che ce n'è uno
+> coerente e sbagliato. Il luogo aperto che resta con una forma è del
 > capitolo 29 e una voce del nucleo
 > ([capitolo 38](2026-12-13-che-cosa-non-si-impara.md)). Le tre
 > differenze vere fra i due nuclei sono del
-> [capitolo 40, §3](2026-12-13-due-nuclei-a-confronto.md). Il punto
+> [capitolo 39, §3](2026-12-13-due-nuclei-a-confronto.md). Il punto
 > fisso minimo di un insieme di occasioni è del
 > [capitolo 64, §V](2026-12-13-scegliere-come-imparare.md). Sostegno ed
 > esclusione sono del
 > [capitolo 60](2026-12-13-quando-basta-una-parte.md).
 >
-> **Che cosa aggiunge.** Dice che cosa è una risposta, in un modo che
-> vale per i due sistemi. Toglie dalla lista delle differenze la scelta
-> per peso. Dà un criterio che si legge su un turno senza un termine di
-> paragone.
+> **Che cosa aggiunge.** Che lo stato fermo include ciò che è rimasto
+> aperto e ciò che è rimasto doppio. Tre condizioni perché i due
+> sistemi coincidano. Un criterio che si legge su un turno senza un
+> termine di paragone. Riduce il posto della scelta per peso fra le
+> differenze, senza toglierla.
 >
 > **Perché questo capitolo e non quello annunciato.** Il capitolo 66
 > chiedeva della grana delle classi. I capitoli dal 64 al 66 spiegano
@@ -33,7 +38,7 @@
 ## I. La domanda
 
 Perché un LLM sa fare una cosa e parrot0 no? Tre forme della domanda,
-una per ciascuna differenza del capitolo 40.
+vicine alle tre differenze del capitolo 39.
 
 1. Legge una frase costruita in un modo mai visto.
 2. Usa subito, in dieci variazioni, una regola ricevuta in una riga.
@@ -48,12 +53,19 @@ L'uscita di un LLM non è sfumata. È puntuale. Una parola o un'altra,
 mai una via di mezzo. Dentro c'è qualcosa di continuo. Fuori esce filo
 di ferro con una forma esatta.
 
-La continuità sta dunque nel calcolo e non nel risultato. E il
-risultato non è un gradiente sull'ingresso. È il termine di un
-processo. Ciò che esce ha due proprietà.
+La continuità sta dunque nel calcolo e non nel risultato. Ogni segno è
+esatto perché viene estratto da una distribuzione graduata, e una volta
+estratto rientra come ingresso. La risposta intera non è un gradiente
+sull'ingresso. È il termine di un processo. Quando l'LLM funziona, ciò
+che esce ha due proprietà.
 
-- **È stabile.** Rimesso dentro, non cambia.
+- **È stabile.** Ciò che il sistema ne ricava, applicando ancora ciò
+  che sa, è già lì.
 - **È chiuso sull'ingresso.** Rende conto di ogni suo pezzo.
+
+Questa è una descrizione dell'LLM quando funziona. Quando prende una
+lettura in silenzio, o chiude su niente, non lo descrive. Lo dico qui
+perché tutto il confronto che segue ne dipende.
 
 ## III. Il principio
 
@@ -65,11 +77,20 @@ Detto più piano. Ogni pezzo dell'ingresso agisce su ogni altro
 attraverso ciò che il sistema sa. Quando nessun pezzo ha più niente da
 cambiare negli altri, ciò che c'è è la risposta.
 
-Per parrot0 non è una novità di sostanza. Un insieme di regole senza
+Per parrot0 la definizione esiste. Un insieme di regole senza
 negazione, applicato a un insieme di fatti, ha un solo stato fermo
-minimo, e l'inferenza lo calcola. Il capitolo 64 lo usava per un altro
-scopo. Il principio dice che **quello** è la risposta, e non la prima
-derivazione che riesce.
+**minimo**. Ne ha anche altri, più grandi. Il capitolo 64 usava il
+minimo per un altro scopo.
+
+Il motore però non lo calcola. Cerca le prove di **un** obiettivo, in
+profondità, con tagli sui cicli e un bilancio. Trova una derivazione, e
+non l'insieme di ciò che è derivabile. Il principio dice che la
+risposta è lo stato minimo, e non la prima derivazione che riesce. La
+distanza fra le due cose è il lavoro da fare.
+
+«Minimo» ha un senso preciso. Lo stato minimo contiene soltanto ciò che
+ha una derivazione. Uno stato fermo più grande contiene cose coerenti
+con il resto e sostenute da niente. **Il sostegno è la minimalità.**
 
 Il liquido e la ricerca sono due modi di arrivarci. L'LLM ci arriva in
 un numero fisso di passi, tutto insieme. parrot0 ci arriva un luogo
@@ -79,19 +100,24 @@ alla volta.
 
 Tre limiti, da subito.
 
-**Le regole con negazione.** Con «non si deriva che» lo stato fermo può
-non essere unico o non esserci. Le clausole di parrot0 usano la
-negazione per fallimento ovunque. Il principio vale dove le regole sono
-stratificate, e altrove è un'aspirazione.
+**Le regole con negazione.** Con «non si deriva che» lo stato fermo
+minimo può non essere unico o non esserci. Le clausole di parrot0 usano
+la negazione per fallimento quasi ovunque, e niente nei documenti del
+progetto garantisce che siano stratificate. Il limite tocca questo
+stesso capitolo. Il residuo di un turno è ciò che **non** è stato
+letto, e «le letture sono due» è un conto. Le due condizioni del §IV
+chiedono dunque due strati. Sotto, le letture. Sopra, i fatti sulle
+letture.
 
 **L'LLM non itera fino a fermarsi.** Fa un numero fisso di strati per
 segno. La stabilità si vede lungo la generazione, e in modo
-approssimato. Il principio descrive ciò che fa quando funziona.
+approssimato.
 
 **Chiuso sull'ingresso non vuol dire vero.** Un'allucinazione è uno
-stato fermo, coerente con la domanda e con niente altro. Il principio
-non distingue. Lo fa il sostegno, che parrot0 porta su ogni pezzo e
-l'LLM no.
+stato fermo non minimo. È coerente con la domanda e sostenuta da
+niente. Autoproblemi e grammatica lo chiamava il punto fisso sbagliato.
+Il principio, senza «minimo», non distingue. parrot0 porta il sostegno
+su ogni pezzo e può distinguere. L'LLM no.
 
 ## IV. Tre condizioni
 
@@ -138,8 +164,9 @@ non c'è un «tutto il resto» da cui chiedere.
 Quando due letture reggono entrambe, che cosa fa un LLM?
 
 Avevo risposto che tira a sorte secondo la frequenza. È falso. Il
-sorteggio è sul prossimo segno. Sulla lettura, un LLM che funziona
-ricava che le letture sono due e lo dice. «Se intendi questo, allora.
+sorteggio è sul prossimo segno. Un segno estratto può anche impegnare
+una lettura, ed è così che a volte ne prende una in silenzio. Ma un LLM
+che funziona ricava che le letture sono due e lo dice. «Se intendi questo, allora.
 Se intendi quello, allora.»
 
 La dualità è dunque essa stessa uno stato fermo. «Su questo ingresso
@@ -158,25 +185,35 @@ dall'inferenza stessa.
 
 C'è un prezzo. «Sono esattamente due» è una conclusione che una
 conoscenza più ricca può smentire, perché domani le letture possono
-essere tre. È un'assenza, nel senso del capitolo 32, §2. Vale finché la
-ricerca è stata completa, e va detta con quel limite.
+essere tre. È un'assenza, nel senso del capitolo 32, §2. Se la ricerca
+è stata completa è la prima specie, e vale per la conoscenza di oggi.
+Se è stata tagliata è la seconda, e non autorizza a dire «due». Il
+motore distingue già i due casi nelle prove, con `aggregate` e
+`aggregate_incomplete`.
 
 ## VI. Che cosa resta della scelta per peso
 
-Il capitolo 40, §3.3, e il profilo del capitolo 37 prevedevano uno
-svantaggio dove la lettura giusta emerge da molti indizi nessuno dei
-quali decide. Il principio lo riduce senza toglierlo.
+Il capitolo 39, §3.3, prevedeva uno svantaggio dove la lettura giusta
+emerge da molti indizi nessuno dei quali decide. Il principio sposta il
+confine di quel caso. Non so di quanto.
 
-Dove ci sono molti vincoli, le letture che non chiudono con il resto
-cadono. È esclusione, e parrot0 la possiede. Venti vincoli deboli fanno
-il lavoro di uno forte se ciascuno esclude qualcosa. Non serve sommarli.
-Serve che agiscano tutti.
+Dove un indizio esclude qualcosa, anche poco, agisce come un vincolo.
+Le letture che non chiudono con il resto cadono. È esclusione, e
+parrot0 la possiede. Molti vincoli piccoli possono fare il lavoro di
+uno grande, se agiscono tutti. Due cautele vengono dai capitoli 60 e
+32. L'esclusione chiede di coprire tutte le vie, ed è il lato caro. E
+far cadere le letture una coppia alla volta non garantisce che ciò che
+resta sia coerente nell'insieme.
 
-Resta un caso. Indizi che non escludono niente e rendono soltanto una
-lettura più attesa di un'altra. Lì l'LLM ha una frequenza e parrot0 ha
-l'ordine che l'esperienza dà ai candidati (capitolo 32, §3.1). Quanto
-sia grande questo caso non lo so. Era l'intera differenza, nella mia
-prima risposta. Ora è un residuo, di misura ignota.
+Dove un indizio non esclude niente e rende soltanto una lettura più
+attesa, l'esclusione non ha presa. È questo il caso che il capitolo 39
+chiamava debole. Lì l'LLM ha una frequenza e parrot0 ha l'ordine che
+l'esperienza dà ai candidati (capitolo 32, §3.1).
+
+Nel dialogo avevo detto che la scelta per peso era ridotta a un
+residuo. Non l'ho mostrato. Può darsi che gli indizi che non escludono
+siano la parte maggiore. Una teoria nota della lettura, quella di Hobbs
+e colleghi, sceglie proprio la prova di costo minimo, e somma i costi.
 
 Avevo anche obiettato che una KB ricca soffoca. Più forme, più letture
 per frase. Con il principio l'obiezione cambia posto. Più letture non
@@ -202,8 +239,11 @@ accanto.
 3. **La risposta, rimessa dentro, viene letta come ciò che voleva
    dire?**
 
-La terza domanda è la stabilità. Una risposta che parrot0 non sa
-rileggere è filo che non ha prodotto lui.
+La terza domanda non è la stabilità del §II. Quella riguarda i fatti
+derivati. Questa è un giro di andata e ritorno fra dire e leggere. È
+una proprietà diversa, e più facile da controllare. La tengo perché una
+risposta che parrot0 non sa rileggere non è stata prodotta dalla stessa
+conoscenza con cui legge.
 
 Ciò che so delle clausole, da letture precedenti e senza averle
 ricontrollate per questo capitolo. In
@@ -212,8 +252,13 @@ come oggetto, ed è il materiale della prima domanda. Vale per una
 famiglia di costruzioni. La cessione del turno fra le facoltà è
 conoscenza, e decide chi risponde. `kb_derivation` espone le prove, e
 [conditional-plans.p0](../../kb/core/conditional-plans.p0) tiene due
-letture finché una sola è compatibile. Sono eccezioni. La regola del
-turno, per quanto ne so, è che una facoltà risponde e le altre tacciono.
+letture finché una sola è compatibile. Il revisore ha confermato questi
+punti e ne ha trovati altri della stessa specie, `turn_contact_ambiguous`
+nel contatto, `turn_language_ambiguous` negli arresti,
+`pending_disambiguation` nelle questioni. Sono eccezioni, una per
+costruzione. La regola del turno è che una facoltà risponde e le altre
+tacciono, e [MANTRA.md](../../MANTRA.md) lo dice della facoltà che
+vince perché è arrivata prima.
 
 ## IX. Dove questo capitolo può essere sbagliato
 
@@ -227,9 +272,11 @@ turno, per quanto ne so, è che una facoltà risponde e le altre tacciono.
    per la condotta.
 4. **Il residuo del §VI.** Se gli indizi che non escludono niente sono
    la maggior parte, la scelta per peso torna a essere la differenza.
-5. **L'LLM descritto qui è quello che funziona.** Quando prende una
-   lettura in silenzio, o chiude su niente, il principio non lo
-   descrive.
+5. **La frase costruita in un modo mai visto.** Il gorpo è una parola
+   ignota in una forma nota. La prima domanda del §I chiedeva di una
+   forma ignota, e non ha avuto risposta. È la somiglianza, che il
+   capitolo 39, §3.2, lasciava aperta. Resta aperta. Lo stesso vale per
+   la seconda domanda, la regola usata in dieci variazioni.
 
 ## Dove si è ridotta l'incertezza
 
@@ -239,15 +286,34 @@ turno, per quanto ne so, è che una facoltà risponde e le altre tacciono.
   calcola, se la si lascia finire.
 - Due condizioni si possono leggere su un turno. Nessun pezzo resta
   fuori. Ciò che è doppio si sa doppio.
-- La parola ignota e l'ambiguità non chiedono un meccanismo nuovo.
-  Chiedono il luogo aperto e le derivazioni come fatti, che il nucleo ha.
-- Resta il costo, e un residuo di scelta per attesa di cui non conosco
-  la misura.
+- La parola ignota e l'ambiguità non chiedono una voce nuova al nucleo.
+  Chiedono il luogo aperto e le derivazioni come fatti. Nelle clausole
+  ci sono, costruzione per costruzione, e non come regola del turno.
+- Il sostegno è la minimalità dello stato fermo. È ciò che parrot0 ha e
+  un LLM no.
+- Restano il costo, la forma mai vista, e la scelta per attesa, di cui
+  non conosco la misura.
 
 La prossima domanda è una lettura. **Lungo il percorso di un turno, dove
 esce un pezzo dell'ingresso senza diventare un luogo aperto, e dove una
 seconda lettura smette di essere calcolata?** È una domanda sulle
 clausole, e ha una risposta che si può controllare.
+
+## Che cosa è cambiato rispetto alla prima stesura
+
+- Il principio era presentato come nuovo. Due testi di novembre lo
+  avevano già, con i suoi primi limiti.
+- «L'inferenza lo calcola» era falso. Il motore cerca le prove di un
+  obiettivo.
+- Mancava «minimo», e con esso il legame fra sostegno e allucinazione.
+- Le due condizioni usano negazione e conti. Il limite sulla negazione
+  le riguarda.
+- Il §VI dava per mostrato che la scelta per peso fosse un residuo. Non
+  lo è.
+- La stabilità e il giro di rilettura erano confusi.
+- La prima e la seconda domanda del §I non hanno risposta, e non era
+  detto.
+- Il capitolo dei due nuclei è il 39.
 
 ## Precedenti e debiti
 
@@ -261,7 +327,8 @@ clausole, e ha una risposta che si può controllare.
   Collective Computational Abilities*, 1982. Il calcolo come discesa
   verso uno stato stabile.
 - Hobbs, Stickel, Appelt e Martin, *Interpretation as Abduction*, 1993.
-  Leggere una frase è trovare ciò che, con la conoscenza, la rende
-  conto per intero.
+  Leggere una frase è trovare ciò che, con la conoscenza, ne rende
+  conto per intero. La lettura scelta è la prova di costo minimo, con i
+  costi sommati. È una posizione contraria a quella del §VI.
 - de Kleer, *An Assumption-based TMS*, 1986, già citato nel capitolo
   64. Tenere insieme più contesti invece di sceglierne uno.
