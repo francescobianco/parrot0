@@ -13,7 +13,8 @@
 > Il [64](2026-12-13-scegliere-come-imparare.md) applica sostegno ed
 > esclusione alla scelta fra due modi di imparare. Il
 > [65](2026-12-13-la-dimensione-che-mancava.md) genera le relazioni
-> candidate quando tutte le rivali falliscono.
+> candidate quando tutte le rivali falliscono. Il
+> [66](2026-12-13-la-fila.md) costruisce una relazione ripetuta.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -298,6 +299,10 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   fermava. Partecipanti della via fallita, relazioni primitive, classi
   note. Chi cerca più lontano deve vedere più occasioni per credere.
   Le composizioni di relazioni restano fuori.
+- Il [capitolo 66](2026-12-13-la-fila.md) ne costruisce due, la catena
+  e la fila. Per conto le catene finiscono presto. La fila si ricava
+  dalle correzioni registrate e si crede con tre lunghezze. La grana
+  delle classi a cui guardare resta aperta.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

@@ -15,6 +15,8 @@
 > un modo di imparare dalla sua preferenza e dice che cosa può giudicarlo.
 > Il [capitolo 65](2026-12-13-la-dimensione-che-mancava.md) genera le
 > relazioni candidate quando la descrizione dei casi si rivela povera.
+> Il [capitolo 66](2026-12-13-la-fila.md) ricava una relazione ripetuta
+> dalle correzioni già fatte.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -613,6 +615,14 @@ anelli. Ciò che si guarda per primo si crede con meno occasioni. La
 dimensione si trasferisce come vocabolario, il valore al più come
 ordine. Allargare la descrizione svaluta i sostegni che non si possono
 rileggere.
+
+Sessantaseiesimo testo, [La fila](2026-12-13-la-fila.md). Una
+composizione si annuncia quando le correzioni successive si incatenano.
+Due forme, la catena e la fila, vengono dalle operazioni e dal rientro.
+La fila si ricava sovrapponendo una correzione a sé stessa. I suoi pezzi
+si fissano con un caso ciascuno. L'estensione senza limite non si
+esclude mai e si sceglie per economia. Si trasferisce la forma e non la
+guardia.
 
 ---
 
