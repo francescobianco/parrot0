@@ -10,6 +10,8 @@
 > Il [62](2026-12-13-scoprire-che-cosa-contare.md) costruisce una
 > rappresentazione breve della strategia. Il [63](2026-12-13-ricordare-per-correggersi.md)
 > distingue quanto serve a decidere da quanto serve a correggersi.
+> Il [64](2026-12-13-scegliere-come-imparare.md) applica sostegno ed
+> esclusione alla scelta fra due modi di imparare.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -283,6 +285,12 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   per la revisione. Risale dalle clausole alla formazione di un nuovo
   criterio di lettura e distingue la presenza di un indizio dalla sua
   influenza sul risultato.
+- Il [capitolo 64](2026-12-13-scegliere-come-imparare.md) separa l'uso
+  di un modo di imparare, che si regge a credito, dalla sua preferenza,
+  che resta un ordine finché manca la copertura. Il caso che divide le
+  rivali tace senza un giudizio indipendente dalla famiglia. Un modo
+  che dipende dall'ordine delle stesse esperienze si può escludere senza
+  esiti esterni.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

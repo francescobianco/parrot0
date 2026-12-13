@@ -10,7 +10,9 @@
 > Il [capitolo 62](2026-12-13-scoprire-che-cosa-contare.md) ricava
 > le unità della misura dagli esiti delle operazioni. Il
 > [capitolo 63](2026-12-13-ricordare-per-correggersi.md) segue la
-> revisione fino alle condizioni che cambiano come si impara.
+> revisione fino alle condizioni che cambiano come si impara. Il
+> [capitolo 64](2026-12-13-scegliere-come-imparare.md) separa l'uso di
+> un modo di imparare dalla sua preferenza e dice che cosa può giudicarlo.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -590,6 +592,15 @@ corrente. Nel circuito del contatto si distinguono la validità della
 lettura, i fatti che ne dipendono e il credito del modo di imparare.
 Una condizione può influire sulla lettura senza essere registrata dalla
 via ordinaria che ne attribuisce l'uso.
+
+Sessantaquattresimo testo,
+[Scegliere fra due modi di imparare](2026-12-13-scegliere-come-imparare.md).
+Usare un metodo in un caso e preferirlo per il futuro sono impegni
+diversi. Le rivali compatibili con gli stessi episodi si contano. Il
+caso che le separa non basta senza un giudizio indipendente dalla
+famiglia in gara. L'invarianza rispetto all'ordine delle esperienze
+esclude un modo di imparare senza chiedere esiti. Nelle clausole del
+contatto lo stato dipende dall'ordine di arrivo.
 
 ---
 
