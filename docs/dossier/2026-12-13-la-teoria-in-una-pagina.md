@@ -181,6 +181,11 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
+**Seguito.** Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md)
+li affronta. Li riduce al motore già descritto, per le formazioni che
+nascono da un arresto, e dichiara che cosa resta. L'arresto che non
+avviene, e il seme che dà una forma al vuoto.
+
 ## 6. Che cosa farebbe cadere la teoria
 
 Una teoria che non dice come può fallire non è stata finita. Cinque
