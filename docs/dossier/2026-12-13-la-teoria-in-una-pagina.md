@@ -186,7 +186,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Dodici capitoli scritti dopo questa pagina riprendono
+**Seguito.** Tredici capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -233,6 +233,13 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 - Il [capitolo 53](2026-12-13-il-passo-che-manca.md) dice che cosa fa
   un sistema a cui manca un passo di senso comune. Lo nomina, e
   risponde in forma condizionale.
+- Il [capitolo 54](2026-12-13-terza-prova.md) è la terza prova, su una
+  storia in cui si tratta di capire una persona. Ha la tabella delle
+  tre prove. Le scelte non determinate restano fra quattro e cinque
+  per turno. Manca la prova con un lettore senza i capitoli.
+
+I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
+Ciascuno dice che cosa è cambiato.
 
 La tabella del §3 e quella del §2 vanno lette con queste aggiunte.
 

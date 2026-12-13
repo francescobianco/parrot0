@@ -510,6 +510,14 @@ senza uso. Un anello si trova, due di fila no. La risposta
 condizionale, e perché ogni condizionale detto è una richiesta di
 lezione.
 
+Cinquantaquattresimo testo,
+[`2026-12-13-terza-prova.md`](2026-12-13-terza-prova.md). Una storia
+in cui non c'è niente da riparare: capire perché un amico non
+risponde. Due lettori concordano nella sostanza su sei turni su sei.
+Dove non sa niente del mondo il sistema descritto dice la struttura
+del ragionamento dell'altro. Mancano i contesti di chi non c'è e la
+lettura degli atti mancati. Tabella delle tre prove.
+
 ---
 
 ## 0. Conclusioni di alto livello, e un'autocritica
