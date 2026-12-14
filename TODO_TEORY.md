@@ -46,11 +46,17 @@
 > la stretta 11 e 1, quella di oggi nessuna. Solo un'esclusione
 > toglie una voce, e alla KB manca il passo per ricavarla.
 >
-> **[Prossima ripresa · capitolo 78](#lavoro-aperto-per-il-capitolo-78).**
-> **Quando lo stato resta plurale, quale domanda chiude più letture
-> con una sola risposta?** Sui coralli, con l'ipotesi del suffisso,
-> chiedere dei tunicati domina ogni altra domanda. La scelta nasce
-> senza l'ipotesi o con un candidato esterno.
+> **Cambio di direzione · 14 dicembre 2026, sera.** F. giudica che i
+> capitoli 75–77 abbiano speculato su singole specie di lettura. Sono
+> questioni che la soluzione generale raccoglierebbe da sola, o al più
+> requisiti per consolidare la KB viva. L'idea da sviluppare era
+> un'altra e c'era già: **i circuiti cognitivi mutano per ricerca in
+> un albero di mosse, dove parrot0 gioca contro l'ignoto sulla IR.**
+> La domanda sul capitolo 78 è sospesa.
+>
+> **[Prossima ripresa · il modello generale della ricerca](#lavoro-aperto-il-modello-generale-della-ricerca).**
+> Quali contatti teorici ha questa ricerca e come la si rende
+> efficiente sul problema intero, non su una frase?
 >
 > **[Appunti · campionare gli LLM per la funzione di valutazione](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)**
 > Conservati su richiesta di F. Riguardano chi valuta i seguiti di una
@@ -689,23 +695,47 @@ a escludere *fish*. Accomodamento e forme di Hearst erano già nel
 [capitolo 34](docs/dossier/2026-12-13-imparare-da-cio-che-i-testi-tacciono.md).
 Il capitolo è stato corretto dopo una revisione.
 
-### Lavoro aperto per il capitolo 78
+### Cambio di direzione, 14 dicembre 2026, sera
 
-- [ ] Ripartire dallo stato plurale della frase sui coralli, senza
-  l'ipotesi del suffisso e con i candidati esterni. Enumerare le
-  domande che parrot0 potrebbe fare e quante letture chiude ciascuna
-  risposta possibile. Confrontare con il [28](docs/dossier/2026-12-13-quale-esperienza-cercare.md), il [73, §IV](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md)
-  e il [74, §III](docs/dossier/2026-12-14-quale-legame-verificare.md).
-- [ ] Che cosa c'è già in KB per chiedere? Seguire la condotta per
-  ciò che resta aperto e la domanda di ritorno dopo una lezione.
-- [ ] Quando conviene non chiedere e rispondere con lo stato plurale?
-  Legare la scelta all'impegno della domanda ricevuta.
-- [ ] Leggere gli [appunti sul campionamento](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
-  solo per ciò che dicono sul valore di una domanda. Non aprire quel
-  programma qui.
+F. ha osservato che dal 75 al 77 la teoria ha inseguito specie di
+lettura, la virgola nel gruppo, la testa condivisa, *other*. Ciascuna
+è vera e nessuna avvicina la missione. Se la ricerca generale
+funzionasse le troverebbe da sé. I tre capitoli restano come casi di
+prova e come requisiti per la KB viva. Non sono la strada.
 
-**Criterio di risposta.** Una previsione leggibile su un turno. Dire
-chi ha scelto la domanda, la ricerca o l'autore. La fase resta teorica.
+Una regola in più per i capitoli da qui in avanti.
+
+- Un capitolo riguarda **il modello generale della ricerca**: stato,
+  mosse, avversario, valutazione, arresto, memoria. Una frase o una
+  specie entra solo come caso su cui il modello fa una previsione che
+  potrebbe fallire.
+
+### Lavoro aperto: il modello generale della ricerca
+
+Si riparte dal [71](docs/dossier/2026-12-14-il-confine-mobile.md),
+dal [72](docs/dossier/2026-12-14-il-generatore-delle-mosse.md), dal
+[73](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md) e dalla
+[ricerca profonda](docs/dossier/2026-12-14-ricerca-profonda.md).
+
+- [ ] **Scrivere il gioco una volta.** Che cos'è una posizione sulla
+  IR borderless, che cos'è una mossa di parrot0, che cos'è una mossa
+  dell'ignoto, quando la partita finisce, che cosa si vince.
+- [ ] **Contatti teorici.** Ricerca avversaria e ricerca contro la
+  natura, spazi delle versioni, apprendimento attivo, sintesi di
+  programmi guidata da controesempi, programmazione logica induttiva,
+  lunghezza minima di descrizione. Per ciascuno, che cosa dà già un
+  limite o un algoritmo, e dove il nostro caso differisce.
+- [ ] **Efficienza.** Che cosa rende la ricerca praticabile.
+  Potatura, ordinamento delle mosse, tabella delle posizioni già
+  viste, valutazione senza giocare fino in fondo. Qui entrano gli
+  [appunti sul campionamento](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md).
+- [ ] **Una previsione che può fallire.** Le specie dei capitoli
+  75–77 come banco. La ricerca, con le sole mosse del 72, deve
+  ritrovarne almeno una senza che l'autore indichi dove guardare.
+
+**Criterio di risposta.** Dire che cosa del modello è preso da una
+teoria esistente e che cosa è nuovo. Dare un costo. Finire con un
+esperimento che si possa perdere.
 
 ## 3. Mappa dei circuiti da studiare
 
