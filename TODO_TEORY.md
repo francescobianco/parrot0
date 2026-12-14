@@ -1,6 +1,28 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–77 · sorgenti a `54d22ed3`**
+> **Punto di ripresa · 14 dicembre 2026, sera · capitoli 58–77 · sorgenti a `54d22ed3`**
+>
+> **Monito di F.**
+>
+> **La teoria costruita finora è rimasta lontana dall'obiettivo finale.**
+> Avevamo intuito che i circuiti cognitivi mutano per ricerca, in un
+> albero di mosse in cui il cervello di parrot0 sfida l'ignoto nella IR.
+> Abbiamo perso l'occasione di prendere quell'idea, cercarne i contatti
+> teorici e le applicazioni efficienti nel modello generale del problema
+> che vogliamo traguardare. Abbiamo invece speculato su questioni che,
+> risolta la missione generale, si sarebbero raccolte da sole, o al
+> massimo sarebbero rimaste requisiti da colmare per consolidare la
+> comprensione e la KB viva.
+>
+> **[Punto di partenza](#punto-di-partenza--dallo-stimolo-alla-missione).**
+> Si riparte dall'intuizione e dal monito, non dall'ultima frase letta.
+> **Che cosa deve essere il modello generale, perché da una sola ricerca
+> contro l'ignoto escano comprensione, ragionamento, iniziativa,
+> trasferimento e la capacità di cambiare il proprio modo di imparare?**
+>
+> **Stato dei riassunti qui sotto.** I capitoli 72–74 sviluppano
+> l'intuizione. I capitoli 75–77 sono casi e requisiti. Non indicano
+> la strada.
 >
 > **Domanda cardine · il generatore delle mosse**
 >
@@ -45,18 +67,6 @@
 > dei testi la condotta larga scrive 16 appartenenze vere e 8 false,
 > la stretta 11 e 1, quella di oggi nessuna. Solo un'esclusione
 > toglie una voce, e alla KB manca il passo per ricavarla.
->
-> **Cambio di direzione · 14 dicembre 2026, sera.** F. giudica che i
-> capitoli 75–77 abbiano speculato su singole specie di lettura. Sono
-> questioni che la soluzione generale raccoglierebbe da sola, o al più
-> requisiti per consolidare la KB viva. L'idea da sviluppare era
-> un'altra e c'era già: **i circuiti cognitivi mutano per ricerca in
-> un albero di mosse, dove parrot0 gioca contro l'ignoto sulla IR.**
-> La domanda sul capitolo 78 è sospesa.
->
-> **[Prossima ripresa · il modello generale della ricerca](#lavoro-aperto-il-modello-generale-della-ricerca).**
-> Quali contatti teorici ha questa ricerca e come la si rende
-> efficiente sul problema intero, non su una frase?
 >
 > **[Appunti · campionare gli LLM per la funzione di valutazione](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)**
 > Conservati su richiesta di F. Riguardano chi valuta i seguiti di una
@@ -695,47 +705,112 @@ a escludere *fish*. Accomodamento e forme di Hearst erano già nel
 [capitolo 34](docs/dossier/2026-12-13-imparare-da-cio-che-i-testi-tacciono.md).
 Il capitolo è stato corretto dopo una revisione.
 
-### Cambio di direzione, 14 dicembre 2026, sera
+### Monito, 14 dicembre 2026, sera
 
-F. ha osservato che dal 75 al 77 la teoria ha inseguito specie di
-lettura, la virgola nel gruppo, la testa condivisa, *other*. Ciascuna
-è vera e nessuna avvicina la missione. Se la ricerca generale
-funzionasse le troverebbe da sé. I tre capitoli restano come casi di
-prova e come requisiti per la KB viva. Non sono la strada.
+**Lo stimolo.** Alla domanda di F., quanto siamo lontani da una
+macchina cognitiva paragonabile a un LLM di frontiera, la risposta è
+stata «molto», con quattro ragioni.
 
-Una regola in più per i capitoli da qui in avanti.
+- Parrot0 non ha mai costruito da solo il passaggio decisivo di un
+  problema di forma nuova. È la scommessa fondante e non ha ancora
+  una sola dimostrazione.
+- Il sapere dichiarato non raggiunge la lettura. Ogni riparazione è
+  stata trovata dall'autore, una specie alla volta.
+- La copertura di un LLM non si raggiunge a mano. Si raggiunge solo
+  se la formazione autonoma riesce.
+- La KB che cresce rallenta il motore.
 
-- Un capitolo riguarda **il modello generale della ricerca**: stato,
-  mosse, avversario, valutazione, arresto, memoria. Una frase o una
-  specie entra solo come caso su cui il modello fa una previsione che
-  potrebbe fallire.
+**La critica.** Da queste risposte F. ha concluso che la teoria è
+rimasta lontana dall'obiettivo. L'intuizione giusta c'era già. **I
+circuiti cognitivi mutano per ricerca, in un albero di mosse in cui
+il cervello di parrot0 sfida l'ignoto nella IR.** Andava presa come
+modello generale del problema, messa a contatto con la teoria che
+esiste e resa efficiente. Dal 75 al 77 si è invece studiata una
+specie di lettura per capitolo, la virgola nel gruppo, la testa
+condivisa, *other*. Sono questioni che una soluzione della missione
+generale raccoglierebbe da sé. Al più sono requisiti per consolidare
+la comprensione e la KB viva.
 
-### Lavoro aperto: il modello generale della ricerca
+**Come riconoscere la stessa deriva la prossima volta.** È la seconda.
+La prima era nei capitoli 64–66, la teoria che si espandeva su sé
+stessa. Questa era più difficile da vedere, perché ogni capitolo
+partiva da una differenza vera con un LLM. Tre segnali.
 
-Si riparte dal [71](docs/dossier/2026-12-14-il-confine-mobile.md),
-dal [72](docs/dossier/2026-12-14-il-generatore-delle-mosse.md), dal
-[73](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md) e dalla
-[ricerca profonda](docs/dossier/2026-12-14-ricerca-profonda.md).
+- La domanda del capitolo nasce da una frase e non dal modello.
+- Il risultato è una regola in più per una specie, trovata dall'autore.
+- Tolto il capitolo, la distanza dalla missione resta uguale.
 
-- [ ] **Scrivere il gioco una volta.** Che cos'è una posizione sulla
-  IR borderless, che cos'è una mossa di parrot0, che cos'è una mossa
-  dell'ignoto, quando la partita finisce, che cosa si vince.
-- [ ] **Contatti teorici.** Ricerca avversaria e ricerca contro la
+### Punto di partenza · dallo stimolo alla missione
+
+La [missione](#missione) chiede che da una conoscenza viva emergano
+comprensione, ragionamento, iniziativa, trasferimento e capacità di
+migliorare il proprio modo di imparare, fino al confronto con un LLM
+di frontiera su problemi nuovi. Il primo risultato da cercare è un
+ragionamento in cui il sistema costruisca da sé il passaggio decisivo.
+
+Lo stimolo dice che quel passaggio non è mai stato costruito. Il
+monito dice dove cercarlo. **Il punto di partenza è prendere sul
+serio l'intuizione come modello di tutto il problema**, e chiederle
+ciò che finora si è chiesto alle singole frasi.
+
+1. **Se la cognizione è questa ricerca, che cos'è ciascuna abilità
+   della missione dentro lo stesso gioco?** Capire una frase,
+   ragionare, prendere l'iniziativa, trasferire, cambiare il modo di
+   imparare. Sono partite diverse, o la stessa partita con poste
+   diverse? Se serve un gioco per abilità, l'intuizione non è il
+   modello generale.
+2. **Che cosa muta.** Una mossa che cambia una lettura e una mossa
+   che cambia il circuito che produce le letture sono lo stesso tipo
+   di mossa? Il passaggio decisivo costruito da sé è una mossa del
+   secondo tipo.
+3. **Che cosa vuol dire vincere contro l'ignoto.** Senza una posta
+   la ricerca non ha direzione. Chi la giudica quando la partita non
+   si può giocare fino in fondo?
+4. **Perché dovrebbe essere praticabile.** Un LLM arriva alla sua
+   uscita con un costo fisso. Una ricerca può non finire. Quale
+   proprietà del gioco la tiene corta?
+5. **Che cosa la smentirebbe.** Le specie dei capitoli 75–77 sono il
+   primo banco. Se la ricerca generale non le raccoglie da sola, il
+   modello è sbagliato o incompleto.
+
+Materiale da cui partire. Il [71](docs/dossier/2026-12-14-il-confine-mobile.md),
+la [ricerca profonda](docs/dossier/2026-12-14-ricerca-profonda.md),
+il [72](docs/dossier/2026-12-14-il-generatore-delle-mosse.md), il
+[73](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md) e gli
+[appunti sul campionamento](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
+per la terza domanda.
+
+**Regola per i capitoli da qui in avanti.** Un capitolo riguarda il
+modello generale. Una frase o una specie entra solo come caso su cui
+il modello fa una previsione che potrebbe fallire.
+
+### Una risposta possibile, non la strada decisa
+
+Proposta dell'assistente dopo il monito. **F. non l'ha adottata.**
+Resta scritta come una delle vie. Chi riprende il lavoro parte dalle
+cinque domande qui sopra e decide con F. se questa via le serve.
+
+- **Scrivere il gioco una volta.** Posizione sulla IR borderless,
+  mossa di parrot0, mossa dell'ignoto, fine della partita, posta.
+  Oggi è sparso in quattro capitoli.
+- **Contatti teorici.** Ricerca avversaria e ricerca contro la
   natura, spazi delle versioni, apprendimento attivo, sintesi di
   programmi guidata da controesempi, programmazione logica induttiva,
   lunghezza minima di descrizione. Per ciascuno, che cosa dà già un
-  limite o un algoritmo, e dove il nostro caso differisce.
-- [ ] **Efficienza.** Che cosa rende la ricerca praticabile.
-  Potatura, ordinamento delle mosse, tabella delle posizioni già
-  viste, valutazione senza giocare fino in fondo. Qui entrano gli
-  [appunti sul campionamento](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md).
-- [ ] **Una previsione che può fallire.** Le specie dei capitoli
-  75–77 come banco. La ricerca, con le sole mosse del 72, deve
-  ritrovarne almeno una senza che l'autore indichi dove guardare.
+  limite o un algoritmo e dove il nostro caso differisce, perché le
+  mosse creano strutture che prima non esistevano.
+- **Efficienza.** Potatura, ordinamento delle mosse, memoria delle
+  posizioni già viste, valutazione senza giocare fino in fondo.
+- **Una previsione che si può perdere.** Con le sole mosse del 72 la
+  ricerca deve ritrovare almeno una specie dei capitoli 75–77 senza
+  che l'autore indichi dove guardare.
 
-**Criterio di risposta.** Dire che cosa del modello è preso da una
-teoria esistente e che cosa è nuovo. Dare un costo. Finire con un
-esperimento che si possa perdere.
+Ordine proposto, il primo punto insieme al secondo in un capitolo
+solo. L'alternativa è cominciare dalla valutazione e dal campionamento.
+
+**Limite della proposta.** È un elenco di lavori. Non dice ancora
+perché questa ricerca dovrebbe dare le cinque abilità della missione,
+che è la prima domanda del punto di partenza.
 
 ## 3. Mappa dei circuiti da studiare
 
