@@ -1,16 +1,36 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–71 · sorgenti a `13d2d527`**
+> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–74 · sorgenti a `cf85f59d`**
 >
-> **Domanda cardine della prossima ripresa · capitolo 72**
+> **Domanda cardine · il generatore delle mosse**
 >
 > **Come modelliamo il generatore delle mosse sulla IR borderless, affinché possa enumerare anche le trasformazioni capaci di produrre strutture cognitive ancora inesistenti?**
 >
-> Il [compito della prossima ripresa](#lavoro-aperto-per-il-capitolo-72)
-> è dare una risposta teorica a questa domanda. **La scelta è l'uscita
-> della ricerca.** A ogni posizione la ricerca esplora una lista ordinata
-> di passi possibili. Occorre spiegare come nascono i passi che rendono
-> accessibile una struttura nuova.
+> **[72 · Una risposta costruttiva](docs/dossier/2026-12-14-il-generatore-delle-mosse.md).**
+> Separare due usi di uno stesso dato in un'ipotesi. Enumerare i legami
+> che possono riunirli. I posti condivisi con il resto della IR danno
+> gli argomenti di una nuova relazione. La relazione entra nella lista
+> delle mosse e può a sua volta essere modificata. **La scelta è
+> l'uscita della ricerca.** La garanzia del §VII riguarda frammenti
+> positivi, finiti e connessi.
+>
+> **[73 · La contromossa dell'ignoto](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md).**
+> Liberando un dato della prova si possono cercare i casi su cui le
+> regole rivali dissentono. Da *and* emergono anche *plus*, *or* e
+> *as well as*. L'ultima prova richiede che il posto del connettivo
+> possa diventare un intervallo.
+>
+> **[74 · Quale legame verificare per primo?](docs/dossier/2026-12-14-quale-legame-verificare.md)**
+> Nella frase sull'erosione, per capire il ruolo del danno può convenire
+> verificare prima quello dell'eutrofizzazione. Il §III ricava la scelta
+> dai seguiti. Se un sottopiano richiede una fonte inaccessibile cambia
+> la prima mossa. Il §IV distingue i giudizi ipotizzati da quelli disponibili.
+>
+> **[Prossima ripresa · capitolo 75](#lavoro-aperto-per-il-capitolo-75).**
+> **Come può la ricerca trasformare una correzione del confine in una
+> nuova mossa e ricavare da sé dove sia lecito riusarla?** Al §V del 74
+> il generatore ritrova *sediment-related damage* e tre volte include
+> una virgola nel gruppo. Cercare anche quando tagliare guasta il gruppo.
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
@@ -34,9 +54,6 @@
 > Una cella può ricevere legami prima di avere una definizione.
 > La potatura è ricorsiva e insegnabile. I comportamenti degli LLM
 > possono orientare la ricerca e suggerire come valutarne i seguiti.
->
-> Su *sump pump* il §III ricava cinque proposte sotto condizioni
-> esplicite. Le due operazioni disponibili erano già descritte nella KB.
 
 ## Missione
 
@@ -80,6 +97,12 @@ teoria avrebbe dovuto spiegare.
     in particolare la partita del §I e il contrasto del §III.
 13. [71 · Il confine mobile](docs/dossier/2026-12-14-il-confine-mobile.md),
     §§I–IV per le mosse, §§V–VI per la potatura e la valutazione.
+14. [72 · Il generatore delle mosse sulla IR borderless](docs/dossier/2026-12-14-il-generatore-delle-mosse.md),
+    §§II–V per la costruzione, §VI per l'archivio, §§VII–VIII per i limiti e il riuso.
+15. [73 · La contromossa dell'ignoto](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md),
+    §§I–IV per ricavare le prove dalle rivali, §§V–VI per tornare ai testi.
+16. [74 · Quale legame verificare per primo?](docs/dossier/2026-12-14-quale-legame-verificare.md),
+    §§II–III per la strategia, §§IV–V per le fonti e la formazione dei gruppi.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -456,39 +479,114 @@ nuove alternative prima di avere prove per escluderne qualcuna.
 Resta da valutare il seguito delle proposte. Rimane
 aperta la [fase 2](docs/dossier/2026-12-14-bilancio-e-roadmap.md).
 
-### Lavoro aperto per il capitolo 72
+### Esito del capitolo 72
 
-**Compito della prossima ripresa — rispondere alla domanda cardine sul
-generatore delle mosse.**
+Il [capitolo 72](docs/dossier/2026-12-14-il-generatore-delle-mosse.md)
+propone di enumerare anche le modifiche alla condivisione delle
+variabili. La KB rende leggibili le occorrenze delle clausole.
 
-- [ ] Descrivere quali elementi della IR e quali conoscenze della KB
-  permettono di enumerare le trasformazioni candidate. Mostrare come
-  una loro composizione possa produrre una struttura cognitiva assente
-  dalla posizione iniziale, senza fornirla al generatore come soluzione.
-- [ ] Ricavare dalla IR e dalla KB la lista dei passi applicabili.
-  Quali ricevute sopravvivono al turno? Come si aggiorna la lista
-  quando un ramo introduce un legame nuovo?
-- [ ] Usare la stessa procedura per *the sump pump*, *a flat plate
-  and a gnomon* e *a flat plate in the museum*. Generare più ipotesi
-  dalla KB senza fornire la parola o la relazione da cercare.
+- [x] **Formazione.** Derivare una relazione dal taglio di un frammento
+  e riusarla al passo successivo. Dodici occorrenze di una sequenza
+  nei sorgenti offrono otto controlli per uno stesso posto (§§II–III).
+- [x] **Meridiana.** Su quattro disposizioni una sola conserva il
+  soggetto e trova la piastra. Aggiungendo *in* come terzo punto di
+  partenza occorre spiegare perché scartare il museo. Le code *and a
+  gnomon* e *in the museum* cambiano proiezioni diverse (§§IV–V).
+- [x] **Dalla domanda alla memoria.** Seguire il ruolo mancante fino
+  alla coordinazione. Distinguere una soluzione con due proposizioni
+  da due soluzioni con una proposizione ciascuna. Nel secondo caso la
+  chiamata booleana può fermarsi alla prima (§V).
+- [x] **Archivio.** Su *sump pump* distinguere la superficie conservata
+  dalla parola richiesta dalla regola. Una ricostruzione condizionale
+  permette di ritrovare le cinque proposte del 71 (§VI).
+- [x] **Confine mobile.** Precisare quali composizioni sono enumerabili.
+  Su *grows mainly in* la mossa generata diventa a sua volta oggetto
+  di una modifica (§§VII–VIII).
 
-**Criterio di risposta.** Partire da una posizione esplicita, derivare
-i passi candidati e seguire almeno un ramo fino alla struttura nuova.
-Indicare quali operazioni ha fornito l'autore, quali legami ha generato
-la ricerca e quali ulteriori mosse diventano possibili grazie a quei
-legami. Se la derivazione si ferma, isolare il primo passo mancante.
+**Limite.** L'autore ha dato le operazioni, gli impegni e alcune
+preferenze d'ordine. Il ramo utile è raggiungibile nel modello. Non si
+è stabilito in quanto tempo emerga fra tutte le vie del profilo.
+Resta da costruire il passaggio generale dalle prove anche parziali
+alle varianti in competizione.
 
-**Controlli successivi sulla ricerca**
+### Esito del capitolo 73
 
-- [ ] Ordinare i passi e confrontare i loro seguiti. Invertire l'ordine
-  di visita a ricerca completa e poi con risorse limitate. Distinguere
-  costo, rami visitati e scelta restituita.
-- [ ] Individuare una prova che discrimini le ipotesi e una circostanza
-  in cui sia necessario tenerne aperte due. Controllare che la potatura
-  rispetti anche i sottopiani e si riapra al ritiro della sua ragione.
-- [ ] Distinguere la preferenza per una prima mossa dal valore del suo
-  seguito. Quale variazione di un turno d'archivio separa una richiesta
-  di informazione utile da una domanda superflua?
+Il [capitolo 73](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md)
+applica la stessa apertura di un posto alla ricerca delle contromosse.
+
+- [x] **Prove.** Da tre controlli ricavare quattro previsioni distinte
+  su dodici espressioni. Il caso *as well as* separa due regole che
+  nessun token singolo degli elenchi distingueva (§§I–III).
+- [x] **Trasferimento.** Conservando della prima modifica solo la
+  ricorrenza della variabile in tre premesse positive, il connettivo
+  entra fra le prime due terne su dodici nella seconda clausola.
+  La generalizzazione è una preferenza proposta dall'autore (§III).
+- [x] **Ricerca.** Con una fonte indipendente e quattro ipotesi
+  esaustive, tre consultazioni sono necessarie e sufficienti nel
+  caso peggiore. Invertire l'ordine a bilancio intero e ridotto.
+  Per costi fissi e probabilità note ricavare l'ordine che minimizza
+  il costo medio. La frequenza delle prime mosse di un LLM non dà
+  quelle probabilità (§IV).
+- [x] **Revisione.** Ritirare il giudizio su una prova riapre una
+  rivale. Distinguere la prima azione osservata sui libri dal costo
+  del chiarimento quando i luoghi coincidono (§VI).
+
+**Limite.** Le fonti reali hanno più differenze contemporanee. La
+tavola genera occasioni per distinguerle. Il giudizio su ciascuna
+variante e la copertura della famiglia restano assunzioni.
+
+### Esito del capitolo 74
+
+> Off-site effects include sedimentation of waterways and eutrophication
+> of water bodies, as well as sediment-related damage to roads and houses.
+
+Il [capitolo 74](docs/dossier/2026-12-14-quale-legame-verificare.md)
+parte dagli intervalli del [testo](tests/fixtures/prose/ladder/r420.txt).
+
+- [x] **Alternative.** In un modello di sette gruppi, 132 alberi danno
+  sette combinazioni dei due legami da cui dipende il ruolo del danno.
+  Tutte e sette ammettono *roads and houses* come destinatari (§§I–II).
+- [x] **Scelta e potatura.** Con una fonte affidabile che giudica un
+  legame per volta, due verifiche bastano e sono necessarie nel caso
+  peggiore. Escludere una consultazione nel seguito cambia le prime
+  mosse ottime. Ritirare il vincolo e ritirare un giudizio hanno
+  conseguenze diverse (§III).
+- [x] **Sostegno.** Le [domande 9](tests/fixtures/prose/ladder/r420.q#L9)
+  [e 49–52](tests/fixtures/prose/ladder/r420.q#L49) non danno quei
+  giudizi. Distinguere il complemento che si può trovare localmente
+  da quello salvato a partire da una proposizione già ammessa (§IV).
+- [x] **Trasferimento.** Ricavare il tratto di *sediment-related damage*
+  fra due indizi. Ripetere il calcolo sulla [meridiana](tests/fixtures/prose/ladder/r150.txt)
+  e sugli [orologi](tests/fixtures/prose/ladder/r464.txt) tenendo
+  separati antecedente, ruolo, inciso e portata di *possibly* (§V).
+
+**Limite.** La lettura nominale di *damage*, la divisione iniziale e
+le regole che propagano il ruolo restano ipotesi. La strategia è
+ricavata nel modello. Non è stato mostrato che parrot0 abbia una
+fonte capace di giudicare i legami decisivi.
+
+### Lavoro aperto per il capitolo 75
+
+- [ ] Ripartire da *water bodies,*, *a gnomon,* e *sundials,* del
+  §V del 74. Ricavare dai punti di disaccordo fra letture i candidati
+  a una trasformazione del confine. Quali di quei punti può vedere
+  parrot0 senza ricevere dall'autore la divisione corretta?
+- [ ] Ricavare anche le prove contrarie. Nel [testo sui coralli](tests/fixtures/prose/ladder/r300.txt)
+  le virgole separano più proprietà della stessa acqua. In quello
+  [sui satelliti](tests/fixtures/prose/ladder/r508.txt) `12,952`
+  contiene una virgola. Risalire al testo conservato, agli intervalli
+  e a ciò che la [domanda](tests/fixtures/prose/ladder/r300.q#L52)
+  richiede di conservare.
+- [ ] Confrontare la regola sul singolo caso con una generalizzazione
+  riusabile. Quale prova decide fra le due? Quale apprendimento cambia
+  l'ordine delle mosse e quale ne giustifica l'esclusione?
+- [ ] Verificare un trasferimento oltre la punteggiatura. Ritirare il
+  sostegno a una trasformazione conservando le prove indipendenti.
+
+**Criterio di risposta.** Distinguere i casi trovati dalla ricerca
+da quelli indicati dall'autore. Far vedere come cambia la lista
+ordinata alla prossima occasione, con le dipendenze che autorizzano
+la revisione. La fase resta teorica.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -535,7 +633,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–71 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–74 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 

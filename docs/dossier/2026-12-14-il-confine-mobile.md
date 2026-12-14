@@ -155,6 +155,10 @@ attuale. La [revisione](../../kb/core/reading-choices.p0#L148) cambia
 la memoria. La tabella mostra solo proposte e non dimostra che la
 quinta vinca.
 
+Il [capitolo 72, §VI](2026-12-14-il-generatore-delle-mosse.md#vi-lo-stesso-generatore-su-una-parola-rimasta-nellarchivio)
+controlla la premessa sui token. Nel passaggio al turno archiviato la
+superficie e la parola seguono vie diverse.
+
 ## IV. Dove si ferma la stessa costruzione sulla meridiana
 
 Il [testo originale](../../src/brain/99-registry.c#L7480) consente di
@@ -264,3 +268,7 @@ preferire una lettura, conservare quella attuale o tenere aperte due
 alternative? Un controllo utile è invertire l'ordine di visita e
 verificare se, a parità di rami valutati e con un unico esito migliore,
 la ricerca restituisce ancora la stessa scelta.
+
+Il [72](2026-12-14-il-generatore-delle-mosse.md) propone una costruzione
+per la lista. Il [73](2026-12-14-la-contromossa-dell-ignoto.md) applica
+il controllo sull'ordine a quattro regole compatibili con *and*.

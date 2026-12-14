@@ -32,6 +32,12 @@
 > una risposta parziale da una lettura parziale dello stesso testo.
 > Il [71](2026-12-14-il-confine-mobile.md) cerca una mossa a partire
 > da ciò che una scelta di lettura ha lasciato fuori.
+> Il [72](2026-12-14-il-generatore-delle-mosse.md) propone di separare
+> due usi di uno stesso dato per rendere possibile un legame nuovo.
+> Il [73](2026-12-14-la-contromossa-dell-ignoto.md) ricava dalle
+> stesse relazioni i casi su cui le regole possibili dissentono.
+> Il [74](2026-12-14-quale-legame-verificare.md) ricava dal confronto
+> dei seguiti quale legame verificare per primo.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -676,6 +682,27 @@ La scelta è l'uscita della ricerca sulla lista ordinata dei passi.
 Il testo distingue anche
 le ragioni della potatura ricorsiva da ciò che si può apprendere
 campionando le mosse osservabili degli LLM.
+
+Settantaduesimo testo, [Il generatore delle mosse sulla IR borderless](2026-12-14-il-generatore-delle-mosse.md).
+Una variabile può servire a due compiti diversi. Separarne gli usi e
+collegarli attraverso un frammento di prova permette alla ricerca
+di formare una relazione che prima le mancava. Gli argomenti sono
+i legami che attraversano il confine del frammento. Il §VII delimita
+la garanzia di enumerazione.
+
+Settantatreesimo testo, [La contromossa dell'ignoto](2026-12-14-la-contromossa-dell-ignoto.md).
+Aprendo un posto nella prova si trovano espressioni che distinguono
+quattro generalizzazioni di *and*. Una di esse, *as well as*, richiede
+di separare l'inizio dalla fine del connettivo. Il conto delle prove
+necessarie dipende da che cosa si vuole stabilire e da chi è in grado
+di giudicare le varianti.
+
+Settantaquattresimo testo, [Quale legame verificare per primo?](2026-12-14-quale-legame-verificare.md)
+Per sapere se il danno è fra gli effetti dell'erosione può convenire
+verificare prima come si lega l'eutrofizzazione. Il §III ricava due
+strategie ottime e mostra come cambia il primo passo se una fonte
+necessaria più avanti diventa inaccessibile. Il §V prova a generare
+anche un gruppo che il primo conto aveva ricevuto già formato.
 
 ---
 

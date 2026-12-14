@@ -13,6 +13,9 @@
 > spazio delle mosse con la IR borderless. La ricerca esplora una
 > lista ordinata di passi a ogni posizione e restituisce la scelta.
 > Può cambiare anche quali alternative l'ignoto è in grado di opporre.
+> Il [72](2026-12-14-il-generatore-delle-mosse.md) sviluppa il
+> generatore sulla meridiana. Il [73](2026-12-14-la-contromossa-dell-ignoto.md)
+> ricava dalle regole rivali le prove che possono distinguerle.
 
 ## I. Come gioca l'ignoto
 

@@ -1,8 +1,8 @@
 # Parrot0 e le capacità di frontiera
 
-> **Bilancio al 14 dicembre 2026, dopo il capitolo 71.** Sintesi del
+> **Bilancio al 14 dicembre 2026, dopo il capitolo 74.** Sintesi del
 > [programma di ricerca](../../TODO_TEORY.md), dei risultati del
-> dossier e delle letture statiche fino a `13d2d527`. I riscontri in
+> dossier e delle letture statiche fino a `cf85f59d`. I riscontri in
 > esecuzione citati qui sono quelli già documentati nel progetto.
 
 ## Il verdetto
@@ -18,7 +18,7 @@ Si possono separare tre domande.
 | Domanda | Quanto possiamo sostenere |
 |---|---|
 | Parrot0 può ricavare qualcosa che il maestro non gli ha detto esplicitamente? | Sì, in famiglie circoscritte. Può per esempio dedurre quale limite basta per decidere e quale informazione resta da chiedere. |
-| Può formare da sé il passaggio decisivo davanti a un problema di struttura nuova? | Abbiamo costruzioni teoriche per famiglie definite e meccanismi locali nella KB. Manca una spiegazione completa di come scelga le rappresentazioni e le alternative utili quando nessuno gliele ha indicate. |
+| Può formare da sé il passaggio decisivo davanti a un problema di struttura nuova? | Il modello del [72](2026-12-14-il-generatore-delle-mosse.md) può enumerare una famiglia di strutture assenti dalla posizione iniziale. Resta da spiegare come la ricerca riconosca la soluzione utile fra le rivali, con prove accessibili e a un costo sostenibile. |
 | Questo processo può sostenere dialogo, ragionamento e scrittura di qualità comparabile, a costi praticabili? | Questione aperta. Mancano sia la dimostrazione di scalabilità sia il confronto controllato per capacità. |
 
 Per la [scommessa del progetto](../../PRINCIPLES.md) ci sono due
@@ -84,11 +84,25 @@ Questi casi mettono alla prova la stessa capacità. **Il sistema deve
 ricavare dalla richiesta che cosa manca alla propria risposta.**
 È qui che comprensione, ragionamento e iniziativa si incontrano.
 
+**5. Un modo di generare le mosse e le obiezioni.** Due usi di uno
+stesso dato possono essere separati nella IR. La ricerca prova
+collegamenti, raccoglie quelli costruiti in una relazione e può usare
+la relazione in un'altra mossa. Il [capitolo 72](2026-12-14-il-generatore-delle-mosse.md)
+dimostra l'enumerabilità di frammenti positivi finiti e connessi,
+con forme di partenza delimitate ed esplorazione equa. Il
+[73](2026-12-14-la-contromossa-dell-ignoto.md) applica la stessa
+apertura a una prova riuscita e ricava i casi su cui quattro regole
+compatibili con *and* dissentono. Giudicare quei casi richiede
+sostegni indipendenti. Il [74](2026-12-14-quale-legame-verificare.md)
+ricava quale legame verificare per primo quando una fonte può
+giudicarne uno alla volta. Un vincolo sulla seconda verifica può
+cambiare il valore della prima.
+
 ## La roadmap che stiamo seguendo
 
 L'ordine è quello del [capitolo 27](2026-12-13-stop-and-go.md).
 Il giudizio aggiorna la [sintesi del capitolo 41](2026-12-13-la-teoria-in-una-pagina.md)
-alla luce dei capitoli 57–71. Le fasi indicano dipendenze fra risultati.
+alla luce dei capitoli 57–74. Le fasi indicano dipendenze fra risultati.
 Alcuni pezzi delle fasi successive esistono già.
 
 | Fase | Stato | Che cosa autorizza a passare oltre |
@@ -112,11 +126,10 @@ Il §III espone il rischio di potare proprio le mosse generative.
 
 Il [capitolo 71](2026-12-14-il-confine-mobile.md) colloca la partita
 nella IR borderless. La scelta emerge dalla ricerca su una lista
-ordinata di passi. Date due ricevute di lettura, le regole della KB
-propongono cinque modifiche. Resta da confrontarne i seguiti e
-ricavare la lista nelle posizioni successive. I §§V–VI distinguono le norme insegnabili che
+ordinata di passi. I §§V–VI distinguono le norme insegnabili che
 giustificano una potatura dalle preferenze di ricerca che si potrebbero
-imparare osservando LLM reali.
+imparare osservando LLM reali. Il §VI del 72 precisa a quali condizioni
+le cinque proposte su *sump pump* sono ricostruibili dall'archivio.
 
 Propongo di usare un solo episodio per decidere quando passare dalla
 fase 2 alla 3. Nel caso della meridiana conosciamo già la risposta,
@@ -136,12 +149,21 @@ parrot0 ha trovato una risposta plausibile e nessuno lo ha corretto.
    ritirata. Stabilire quali operazioni e lezioni siano riutilizzabili
    in una famiglia ancora inedita.
 
-**Il punto di arresto dello studio su questo episodio** è una derivazione
-in cui si veda chi genera il passo 3. Se lo sceglie chi scrive, il
-problema resta aperto. Se il procedimento lo ricava e spiega entrambe
-le variazioni, si può motivare il passaggio alla costruzione per
-questa famiglia. Ogni altro caso di studio dovrebbe servire a separare
-due spiegazioni ancora compatibili. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
+**Dove siamo sul passo 3.** Il §V del 72 ricava due proiezioni diverse
+per le due code. La domanda può lasciare aperto il posto dell'oggetto.
+L'autore ha ancora risolto il pronome, fornito le letture nominali e
+richiesto l'elenco completo. Il §IV del 73 mostra quanto costa
+distinguere le rivali quando i giudizi sono disponibili. Resta da
+ricavare quali prove li giustificano nel turno intero.
+
+Il [74](2026-12-14-quale-legame-verificare.md) mostra che nel
+[testo sull'erosione](../../tests/fixtures/prose/ladder/r420.txt)
+persino attribuire al danno le strade e le case lascia aperta la
+questione se il danno sia elencato fra gli effetti. Il §V prova
+a formare i gruppi che entrano in quel conto. Sulla meridiana
+recupera *a flat plate* ma anche *a gnomon,* con la virgola.
+Il prossimo passo è ricavare una correzione che regga anche dove
+una virgola interna appartiene al gruppo. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
 mostra quanto facilmente il lettore possa supplire alla teoria.
 
 ## Quanto manca alla frontiera

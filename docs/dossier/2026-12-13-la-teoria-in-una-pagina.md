@@ -1,6 +1,6 @@
 # 41. La teoria in una pagina
 
-> **Per riprendere lo studio.** Dopo il capitolo 71 si vedano
+> **Per riprendere lo studio.** Dopo il capitolo 74 si vedano
 > il [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
 > e la [proposta di F. sulla ricerca profonda](2026-12-14-ricerca-profonda.md).
 >
@@ -27,6 +27,12 @@
 > accorgersi che la risposta è incompleta.
 > Il [71](2026-12-14-il-confine-mobile.md) studia come la ricerca
 > possa muovere il confine della IR a partire da una lettura parziale.
+> Il [72](2026-12-14-il-generatore-delle-mosse.md) costruisce una
+> relazione che diventa a sua volta modificabile. Il
+> [73](2026-12-14-la-contromossa-dell-ignoto.md) mostra come generare
+> i casi in cui due proposte portano a risposte diverse. Il
+> [74](2026-12-14-quale-legame-verificare.md) ricava quali verifiche
+> conviene fare per prime e a quali condizioni i loro esiti bastano.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -342,6 +348,23 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   La ricerca confronta i seguiti per scegliere insieme il confine e
   l'operazione. Una mossa frequente nei dialoghi degli
   LLM può orientare la ricerca. Il suo valore va giudicato sul seguito.
+- Il [capitolo 72](2026-12-14-il-generatore-delle-mosse.md) propone
+  di modificare la condivisione fra due usi della stessa variabile.
+  Sulla meridiana si separa il nodo del verbo dal punto da cui cercare
+  l'oggetto. Un frammento con i suoi argomenti al confine diventa
+  disponibile per un'altra mossa. La garanzia di enumerazione riguarda
+  frammenti positivi, finiti e connessi. Resta aperto il costo.
+- Il [capitolo 73](2026-12-14-la-contromossa-dell-ignoto.md) libera
+  un dato di una prova riuscita e cerca i valori per cui le regole
+  rivali divergono. Tre confronti bastano nel caso peggiore fra quattro
+  regole, se si può ottenere un giudizio indipendente. I testi
+  sull'erosione e sugli orologi mostrano cosa manca a quel giudizio.
+- Il [capitolo 74](2026-12-14-quale-legame-verificare.md) segue la
+  dipendenza di un ruolo da due legami in una famiglia di 132 alberi.
+  Due verifiche sono necessarie e sufficienti nel caso peggiore con
+  una fonte che giudica un legame per volta. Se cade l'accesso a una
+  fonte nel seguito, una prima mossa può perdere il suo vantaggio.
+  Le domande sul testo non forniscono da sole quei giudizi.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
