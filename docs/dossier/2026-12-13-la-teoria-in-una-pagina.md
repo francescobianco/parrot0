@@ -1,6 +1,10 @@
 # 41. La teoria in una pagina
 
-> **Per riprendere lo studio.** I capitoli [58](2026-12-13-teoria-a-livelli.md)
+> **Per riprendere lo studio.** Dopo il capitolo 71 si vedano
+> il [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
+> e la [proposta di F. sulla ricerca profonda](2026-12-14-ricerca-profonda.md).
+>
+> I capitoli [58](2026-12-13-teoria-a-livelli.md)
 > e [59](2026-12-13-dal-ragionamento-alla-kb.md) rivedono l'ordine del
 > lavoro proposto al §7. Prima di costruire, occorre stabilire quali
 > circuiti richieda un'abilità e fin dove la KB li realizzi già.
@@ -16,7 +20,13 @@
 > candidate quando tutte le rivali falliscono. Il
 > [66](2026-12-13-la-fila.md) costruisce una relazione ripetuta. Il
 > [67](2026-12-14-lo-stato-fermo.md) dà un principio per il confronto
-> con un LLM.
+> con un LLM. Il [68](2026-12-14-due-nomi-una-risposta.md) lo applica
+> a un turno con due oggetti. Il [69](2026-12-14-quale-fatto-risponde.md)
+> chiede che cosa autorizzi a usare un fatto per rispondere.
+> Il [70](2026-12-14-dove-si-perde-lo-gnomone.md) chiede come
+> accorgersi che la risposta è incompleta.
+> Il [71](2026-12-14-il-confine-mobile.md) studia come la ricerca
+> possa muovere il confine della IR a partire da una lettura parziale.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -309,6 +319,29 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   torna alla missione. La risposta è uno stato fermo. La differenza con
   un LLM non è fra sfumato ed esatto. Sta nell'esistenza dello stato
   fermo per ogni ingresso, nel tenere le letture doppie, e nel costo.
+- Il [capitolo 68](2026-12-14-due-nomi-una-risposta.md) distingue due
+  perdite. La ricerca di un solo testo può fermarsi prima della seconda
+  risposta. A monte, le stesse due definizioni sono accessibili sia
+  quando servono entrambe sia quando ne serve una sola. Per sapere dove
+  fermarsi occorre conservare il ruolo di ciascun nome nella domanda.
+- Il [capitolo 69](2026-12-14-quale-fatto-risponde.md) segue un fatto
+  che descrive la composizione di un oggetto. Per la domanda sulla
+  funzione può servire a ritrovare la frase che ne indica lo scopo.
+  Per rispondere occorre ancora giustificare il passaggio dal fine di
+  un'azione sul contenuto alla funzione dell'oggetto intero.
+- Il [capitolo 70](2026-12-14-dove-si-perde-lo-gnomone.md) mostra
+  che due letture parziali possono coprire lo stesso numero di parole
+  e lasciare aperti compiti diversi. La [ricerca profonda contro
+  l'ignoto](2026-12-14-ricerca-profonda.md) propone di cercare una
+  situazione compatibile che faccia cadere la risposta e di costruire
+  il passo che serve a distinguerla. Il [bilancio](2026-12-14-bilancio-e-roadmap.md)
+  aggiorna il giudizio sulle sei fasi del §4.
+- Il [capitolo 71](2026-12-14-il-confine-mobile.md) distingue la
+  nascita di alternative prima inesprimibili dalla loro esclusione.
+  Su *sump pump* ricava da due ricevute una lista di cinque passi.
+  La ricerca confronta i seguiti per scegliere insieme il confine e
+  l'operazione. Una mossa frequente nei dialoghi degli
+  LLM può orientare la ricerca. Il suo valore va giudicato sul seguito.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

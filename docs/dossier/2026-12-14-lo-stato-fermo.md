@@ -282,8 +282,10 @@ vince perché è arrivata prima.
 
 - La differenza fra i due sistemi non è fra sfumato ed esatto. Tutti e
   due producono cose esatte.
-- Una risposta è uno stato fermo. Per parrot0 è ciò che l'inferenza già
-  calcola, se la si lascia finire.
+- Lo stato fermo è il criterio proposto per la risposta. Il
+  [capitolo 68, §V](2026-12-14-due-nomi-una-risposta.md) corregge qui
+  la sintesi alla luce del §III. La ricerca può finire al primo testo
+  anche quando rimane una seconda richiesta.
 - Due condizioni si possono leggere su un turno. Nessun pezzo resta
   fuori. Ciò che è doppio si sa doppio.
 - La parola ignota e l'ambiguità non chiedono una voce nuova al nucleo.

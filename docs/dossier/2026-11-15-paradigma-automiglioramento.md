@@ -1,6 +1,11 @@
 # Dossier — il paradigma di automiglioramento (sessione del 15 novembre 2026)
 
-> **Da dove riprendere.** Il [capitolo 58](2026-12-13-teoria-a-livelli.md)
+> **Da dove riprendere.** Il [bilancio e la roadmap](2026-12-14-bilancio-e-roadmap.md)
+> collocano il lavoro nella fase 2. La [ricerca profonda contro
+> l'ignoto](2026-12-14-ricerca-profonda.md) prende forma nella
+> [IR borderless](2026-12-14-il-confine-mobile.md).
+>
+> Il [capitolo 58](2026-12-13-teoria-a-livelli.md)
 > ordina la teoria per livelli di concretezza, dalle abilità cognitive
 > manifeste alla conoscenza prolog-like. Il [capitolo 59](2026-12-13-dal-ragionamento-alla-kb.md)
 > scende lungo i livelli e risale dalle clausole già presenti in parrot0.
@@ -18,7 +23,15 @@
 > Il [capitolo 66](2026-12-13-la-fila.md) ricava una relazione ripetuta
 > dalle correzioni già fatte. Il
 > [capitolo 67](2026-12-14-lo-stato-fermo.md) torna alla domanda della
-> missione e dice che cosa è una risposta.
+> missione e dice che cosa è una risposta. Il
+> [capitolo 68](2026-12-14-due-nomi-una-risposta.md) segue una domanda
+> su due oggetti e individua dove si perde la seconda richiesta.
+> Il [capitolo 69](2026-12-14-quale-fatto-risponde.md) segue un fatto
+> che descrive la composizione quando si chiede la funzione.
+> Il [capitolo 70](2026-12-14-dove-si-perde-lo-gnomone.md) distingue
+> una risposta parziale da una lettura parziale dello stesso testo.
+> Il [71](2026-12-14-il-confine-mobile.md) cerca una mossa a partire
+> da ciò che una scelta di lettura ha lasciato fuori.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -632,6 +645,37 @@ sotto la conoscenza, e include ciò che è rimasto aperto e ciò che è
 rimasto doppio. Tre condizioni perché i due sistemi coincidano. Lo stato
 fermo esiste sempre, contiene le proprie alternative, costa poco. Le
 prime due si leggono su un turno.
+
+Sessantottesimo testo, [Due nomi, una risposta](2026-12-14-due-nomi-una-risposta.md).
+Il lettore trova le parole di entrambi i nomi anche quando si chiede la
+funzione di un solo oggetto. Nel passaggio ai temi perde il rapporto fra
+i nomi. Il piano si ferma al primo testo prioritario. Il contabile della
+fonte può fermarsi ancora prima. Un secondo caso mostra come un
+controesempio richiesto possa riaprire una lettura sospesa.
+
+Sessantanovesimo testo, [Quale fatto risponde?](2026-12-14-quale-fatto-risponde.md).
+La stessa regola ammette l'attività del cuore e la composizione
+dell'estintore. La frase di origine conserva un indizio sullo scopo
+e una limitazione che il fatto ha perso. La domanda sulla fonte può
+rinviare alla voce di un altro oggetto nominato nello stesso turno.
+
+Settantesimo testo, [Dove si perde lo gnomone?](2026-12-14-dove-si-perde-lo-gnomone.md).
+Il banco sulla meridiana accetta anche una sola delle due parti.
+La quantità di testo rimasto fuori dalla prova può segnalare
+un'omissione. Due finali della stessa lunghezza mostrano che serve
+ancora ricavare quale parte della risposta meriti una seconda lettura.
+
+Il [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
+e la [nota sulla ricerca profonda](2026-12-14-ricerca-profonda.md)
+inquadrano la proposta di F. per la fase 2.
+
+Settantunesimo testo, [Il confine mobile](2026-12-14-il-confine-mobile.md).
+Una cella può essere già collegata alla prova e ancora priva di una
+definizione. Su *sump pump* si ricavano cinque proposte da due ricevute.
+La scelta è l'uscita della ricerca sulla lista ordinata dei passi.
+Il testo distingue anche
+le ragioni della potatura ricorsiva da ciò che si può apprendere
+campionando le mosse osservabili degli LLM.
 
 ---
 

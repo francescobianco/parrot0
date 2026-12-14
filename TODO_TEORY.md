@@ -1,6 +1,16 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–67 · `dd8f02f0`**
+> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–71 · sorgenti a `13d2d527`**
+>
+> **Domanda cardine della prossima ripresa · capitolo 72**
+>
+> **Come modelliamo il generatore delle mosse sulla IR borderless, affinché possa enumerare anche le trasformazioni capaci di produrre strutture cognitive ancora inesistenti?**
+>
+> Il [compito della prossima ripresa](#lavoro-aperto-per-il-capitolo-72)
+> è dare una risposta teorica a questa domanda. **La scelta è l'uscita
+> della ricerca.** A ogni posizione la ricerca esplora una lista ordinata
+> di passi possibili. Occorre spiegare come nascono i passi che rendono
+> accessibile una struttura nuova.
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
@@ -12,12 +22,21 @@
 > La risposta è lo stato fermo dell'ingresso sotto la conoscenza. Quello
 > stato include ciò che è rimasto aperto e ciò che è rimasto doppio.
 >
-> **Domanda proposta per il capitolo 68**
+> **[Bilancio e roadmap verso la frontiera](docs/dossier/2026-12-14-bilancio-e-roadmap.md) · fase 2 di 6**
 >
-> Lungo il percorso di un turno di parrot0, dove esce un pezzo
-> dell'ingresso senza diventare un luogo aperto, e dove una seconda
-> lettura smette di essere calcolata? Quali circuiti rendono viva la KB
-> a ogni turno, e fin dove le clausole li possiedono già?
+> Risultati costruttivi per famiglie circoscritte. Manca il ciclo in cui
+> parrot0 genera da sé la distinzione decisiva e la usa su un caso nuovo.
+>
+> **[71 · Il confine mobile](docs/dossier/2026-12-14-il-confine-mobile.md)**
+>
+> F. propone la IR borderless come spazio delle mosse della
+> [ricerca profonda contro l'ignoto](docs/dossier/2026-12-14-ricerca-profonda.md).
+> Una cella può ricevere legami prima di avere una definizione.
+> La potatura è ricorsiva e insegnabile. I comportamenti degli LLM
+> possono orientare la ricerca e suggerire come valutarne i seguiti.
+>
+> Su *sump pump* il §III ricava cinque proposte sotto condizioni
+> esplicite. Le due operazioni disponibili erano già descritte nella KB.
 
 ## Missione
 
@@ -50,7 +69,17 @@ teoria avrebbe dovuto spiegare.
 7. [66 · La fila](docs/dossier/2026-12-13-la-fila.md), §§III–V e «Dove
    resta una scelta di chi scrive».
 8. [67 · Lo stato fermo](docs/dossier/2026-12-14-lo-stato-fermo.md),
-   per intero. È corto. Qui comincia il problema aperto.
+   per intero. Il §III va letto con la precisazione del capitolo 68, §V.
+9. [68 · Due nomi, una risposta](docs/dossier/2026-12-14-due-nomi-una-risposta.md),
+   §§I–IV e VII–VIII. Il §VI ricostruisce la revisione per contatto.
+10. [69 · Quale fatto risponde?](docs/dossier/2026-12-14-quale-fatto-risponde.md),
+    §§I–IV e VII. I §§V–VI seguono il ritorno alla frase di origine.
+11. [70 · Dove si perde lo gnomone?](docs/dossier/2026-12-14-dove-si-perde-lo-gnomone.md),
+    §§III–VII. Separare perdita in lettura, in risposta e nella valutazione.
+12. [Cercare la struttura che manca](docs/dossier/2026-12-14-ricerca-profonda.md),
+    in particolare la partita del §I e il contrasto del §III.
+13. [71 · Il confine mobile](docs/dossier/2026-12-14-il-confine-mobile.md),
+    §§I–IV per le mosse, §§V–VI per la potatura e la valutazione.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -329,36 +358,137 @@ non ha avuto risposta. La scelta per attesa non è mostrata piccola. La
 terza condizione, il costo, è fuori dal capitolo. La tesi di F., che a KB viva e ricca non resti differenza,
 è una scommessa non misurata.
 
-### Lavoro aperto per il capitolo 68
+### Esito del capitolo 68
 
-Cinque circuiti rendono viva la KB. I primi tre scattano a ogni turno.
-Il dossier ha studiato quasi soltanto il quinto.
+Il [capitolo 68](docs/dossier/2026-12-14-due-nomi-una-risposta.md)
+segue una via del piano universale. Sono deduzioni condizionali.
 
-1. Dal residuo alla domanda. Ciò che non è letto resta un luogo aperto
-   e diventa una domanda a chi parla.
-2. Il rientro dentro il turno. Ciò che è derivato torna ingresso finché
-   niente cambia.
-3. Le derivazioni come fatti. La KB vede le proprie prove.
-4. Il ritiro per strato.
-5. La formazione di forme nuove.
+- [x] **Dal testo alla risposta.** In [F 32–42](kb/core/function-questions.p0#L32)
+  e [`words_in_turn`](kb/core/causal-questions.p0#L34) si cercano parole
+  senza posizione. Il rapporto fra i nomi resta fuori dalla prova (§II).
+- [x] **Arresti.** Il [registro](src/brain/99-registry.c#L5748) chiede
+  un testo prioritario. Prima ancora, alla riga 6090, il contabile della
+  fonte può fermarsi al primo tema. Cessioni e limiti hanno origini
+  diverse (§§III–IV).
+- [x] **I cinque circuiti.** Il §V segue residuo e domanda, rientro nel
+  turno, derivazioni come fatti, ritiro per strato e formazione. L'idea
+  che i primi tre si chiudano a ogni turno resta un requisito da spiegare.
+- [x] **Costo.** Due testimoni diversi bastano per provare la pluralità.
+  La rappresentazione separata delle alternative risparmia il prodotto
+  quando i compiti sono indipendenti. Nessuna misura di latenza (§VII).
+- [x] **Una prova per «viva».** Il §VI ricava dal
+  [banco sull'ambiguità](docs/labs/l3/I2/ambiguita.p0t#L10) come una
+  correzione richiesta riapra la via ad Ajaccio. La stessa lezione
+  spontanea produrrebbe lo stesso effetto.
 
-- [ ] **Seguire un turno sulle clausole.** Lettura statica, dal testo
-  alla risposta. Segnare ogni punto in cui una parola dell'ingresso
-  esce senza lasciare un luogo aperto.
-- [ ] **Dove la seconda lettura si perde.** Segnare ogni punto in cui il
-  primo successo ferma il calcolo. Distinguere dove è una scelta della
-  KB (la cessione fra facoltà) e dove è del motore.
-- [ ] **Che cosa possiede già il circuito 1.** Residuo del contatto,
-  quasi-contatto, domande dallo spazio negativo. Per quali costruzioni
-  valgono e che cosa manca perché valgano per ogni turno.
-- [ ] **Il costo.** Che cosa costa calcolare tutte le letture, e che
-  cosa lo limita senza tornare al primo successo.
-- [ ] **Una prova per «viva».** La stessa frase, detta due volte con una
-  battuta di insegnamento in mezzo chiesta da parrot0, viene letta in
-  due modi. Dire su carta che cosa deve valere perché riesca.
+**Risultato da ricontrollare per primo.** La coppia B/C del §I scambia
+i nomi. La proiezione sui temi resta uguale, l'oggetto richiesto cambia.
+Verificare quale altro lettore possa ancora usare le posizioni.
 
-**Il capitolo avanza se** indica, con le righe, almeno un punto in cui
-un turno perde un pezzo dell'ingresso e uno in cui perde una lettura.
+**Limite.** La divisione in compiti è di chi scrive. Il capitolo
+localizza la perdita in una via. Resta da stabilire chi prenderebbe
+davvero il turno nel profilo completo.
+
+### Esito del capitolo 69
+
+Il [capitolo 69](docs/dossier/2026-12-14-quale-fatto-risponde.md)
+segue due domande sullo stesso oggetto. Le conclusioni sulle clausole
+sono condizionali.
+
+- [x] **Dal soggetto al fatto.** A [F 76–83](kb/core/function-questions.p0#L76)
+  arrivano soggetto e lingua. Per il cuore e per l'estintore vale lo
+  stesso criterio di ammissione (§II).
+- [x] **Funzione e composizione.** Con *consist of* cade F. La domanda
+  può imporre la relazione per altre vie. Due letture della stessa
+  sequenza portano a `made_of` e `consist` (§III).
+- [x] **Due soggetti.** Ripetere *fire* apre la via al fatto in A e
+  lascia D invariata. In F manca già il legame dei due gruppi alla
+  domanda. La via delle definizioni resta disponibile (§IV).
+- [x] **Fonte.** Dal [fatto](kb/machinery/fact-provenance.p0#L479)
+  si risale alla frase e a *typically*. Dal [tema registrato](kb/core/source-questions.p0#L30)
+  si può risalire alla voce dell'altro oggetto (§V).
+
+**Risultato da ricontrollare per primo.** In A+ seguire insieme il fatto
+usato per la risposta e il tema a cui rimanda *that*. Il loro accordo
+con un solo oggetto non discrimina le due spiegazioni.
+
+**Limite.** Tornare alla frase perché manca una prova dello scopo è
+una scelta dell'autore. Resta da stabilire quale via vinca il turno.
+
+### Esito del capitolo 70
+
+Il [capitolo 70](docs/dossier/2026-12-14-dove-si-perde-lo-gnomone.md)
+distingue il quattro su quattro di `4217a247` dalle vie attuali.
+
+- [x] **Frase e riferimento.** Separare la relativa può lasciare intatti
+  entrambi i nomi. Il riferimento di *it* dipende dal discorso. L'inciso
+  resta accessibile nel testo esterno (§II).
+- [x] **Lettura.** Il confine *and* può lasciare tre parole fuori dal
+  fatto. La preposizione *of* blocca la via ordinaria alla coordinazione.
+  La riserva produce ruoli di forma diversa da quella attesa (§§III–IV).
+- [x] **Risposta.** A parità di valori trovati, la via per parola può
+  dire l'elenco, quella per sintagma può sceglierne uno (§V).
+- [x] **Valutazione.** Il banco accetta una delle parti. Altrove la KB
+  sa già riconoscere una lettura parziale. Due code di pari lunghezza
+  possono richiedere revisioni diverse (§§VI–VII).
+
+**Limite.** Senza la traccia del turno storico non si può attribuire
+l'omissione a un solo lettore. Il ruolo da riesaminare è stato indicato
+dall'autore.
+
+### Esito del capitolo 71
+
+Il [capitolo 71](docs/dossier/2026-12-14-il-confine-mobile.md) sviluppa
+la proposta di F. sulla IR borderless. La ricerca può rendere visibili
+nuove alternative prima di avere prove per escluderne qualcuna.
+
+- [x] Distinguere il testo recuperabile dal tratto usato nella prova.
+  Sulle due code della meridiana individuare la prima corrispondenza
+  ancora da costruire nella via preposizionale.
+- [x] Esplicitare posizione, mosse e arresto locale. Mostrare quando
+  l'ignoto può smentire ogni risposta singola nel caso dei due libri.
+- [x] Variare la richiesta e ritirare la prova della piastra. Separare
+  potatura funzionale, norme di condotta e stime da trascrizioni reali.
+- [x] Su [*sump pump*](tests/p0t/language/l2_reading_choices.p0t#L12)
+  enumerare chiusure ed estensioni lasciando libera la ricevuta.
+
+**Limite.** L'autore ha fornito due relazioni e un ordine illustrativo.
+Resta da valutare il seguito delle proposte. Rimane
+aperta la [fase 2](docs/dossier/2026-12-14-bilancio-e-roadmap.md).
+
+### Lavoro aperto per il capitolo 72
+
+**Compito della prossima ripresa — rispondere alla domanda cardine sul
+generatore delle mosse.**
+
+- [ ] Descrivere quali elementi della IR e quali conoscenze della KB
+  permettono di enumerare le trasformazioni candidate. Mostrare come
+  una loro composizione possa produrre una struttura cognitiva assente
+  dalla posizione iniziale, senza fornirla al generatore come soluzione.
+- [ ] Ricavare dalla IR e dalla KB la lista dei passi applicabili.
+  Quali ricevute sopravvivono al turno? Come si aggiorna la lista
+  quando un ramo introduce un legame nuovo?
+- [ ] Usare la stessa procedura per *the sump pump*, *a flat plate
+  and a gnomon* e *a flat plate in the museum*. Generare più ipotesi
+  dalla KB senza fornire la parola o la relazione da cercare.
+
+**Criterio di risposta.** Partire da una posizione esplicita, derivare
+i passi candidati e seguire almeno un ramo fino alla struttura nuova.
+Indicare quali operazioni ha fornito l'autore, quali legami ha generato
+la ricerca e quali ulteriori mosse diventano possibili grazie a quei
+legami. Se la derivazione si ferma, isolare il primo passo mancante.
+
+**Controlli successivi sulla ricerca**
+
+- [ ] Ordinare i passi e confrontare i loro seguiti. Invertire l'ordine
+  di visita a ricerca completa e poi con risorse limitate. Distinguere
+  costo, rami visitati e scelta restituita.
+- [ ] Individuare una prova che discrimini le ipotesi e una circostanza
+  in cui sia necessario tenerne aperte due. Controllare che la potatura
+  rispetti anche i sottopiani e si riapra al ritiro della sua ragione.
+- [ ] Distinguere la preferenza per una prima mossa dal valore del suo
+  seguito. Quale variazione di un turno d'archivio separa una richiesta
+  di informazione utile da una domanda superflua?
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -405,7 +535,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–67 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–71 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 
