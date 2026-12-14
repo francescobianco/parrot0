@@ -365,6 +365,18 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   una fonte che giudica un legame per volta. Se cade l'accesso a una
   fonte nel seguito, una prima mossa può perdere il suo vantaggio.
   Le domande sul testo non forniscono da sole quei giudizi.
+- Il [capitolo 75](2026-12-14-dove-finisce-il-gruppo.md) confronta
+  la fine di una parola con quella del suo ultimo token. Due usi dello
+  stesso estremo vanno separati quando i valori che accettano sono
+  disgiunti. La stessa separazione si ritrova in un letterale senza
+  punteggiatura. La politica d'ordine resta dell'autore.
+- Il [capitolo 76](2026-12-14-di-chi-e-l-ultima-parola.md) conta le
+  letture di un elenco che finisce con due parole. Il prefisso che si
+  può togliere sostiene una voce come modificatore, il plurale dentro
+  una sequenza la esclude. Sul testo dei coralli la seconda prova
+  decide due elenchi su cinque. La prima dà solo sostegno. I conti
+  dipendono dall'ipotesi che le voci compiute precedano quelle che
+  condividono la testa.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

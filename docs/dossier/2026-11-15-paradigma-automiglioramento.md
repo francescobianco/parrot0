@@ -38,6 +38,10 @@
 > stesse relazioni i casi su cui le regole possibili dissentono.
 > Il [74](2026-12-14-quale-legame-verificare.md) ricava dal confronto
 > dei seguiti quale legame verificare per primo.
+> Il [75](2026-12-14-dove-finisce-il-gruppo.md) forma una mossa da una
+> correzione del confine e ne ricava la condizione di riuso.
+> Il [76](2026-12-14-di-chi-e-l-ultima-parola.md) cerca nel testo le
+> prove che più voci di un elenco condividono la parola che lo chiude.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -703,6 +707,21 @@ verificare prima come si lega l'eutrofizzazione. Il §III ricava due
 strategie ottime e mostra come cambia il primo passo se una fonte
 necessaria più avanti diventa inaccessibile. Il §V prova a generare
 anche un gruppo che il primo conto aveva ricevuto già formato.
+
+Settantacinquesimo testo, [Dove finisce il gruppo?](2026-12-14-dove-finisce-il-gruppo.md)
+Il gruppo *a gnomon* finisce a 76 e la ricerca di *which* chiede 77.
+Servono due estremi. Il §I trova 19 punti di disaccordo fra parola e
+token senza ricevere la divisione in gruppi. Il §V ricava quando due
+usi dello stesso estremo vanno separati. Il §VI riusa la separazione
+su *50perc*, dove non c'è punteggiatura.
+
+Settantaseiesimo testo, [Di chi è l'ultima parola?](2026-12-14-di-chi-e-l-ultima-parola.md)
+*Warm, shallow, clear, sunny, and agitated water* e *fish, mollusks,
+worms, …* hanno la stessa forma. Per le classi dichiarate non si
+distinguono. Fra due regolarità contate sul testo, quella del plurale
+decide due elenchi su cinque. L'altra sostiene senza escludere.
+*Warm* resta doppio. Le eccezioni alla regola del plurale indicano
+tre sequenze formate male.
 
 ---
 

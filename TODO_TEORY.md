@@ -1,6 +1,6 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–74 · sorgenti a `cf85f59d`**
+> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–76 · sorgenti a `aad023d3`**
 >
 > **Domanda cardine · il generatore delle mosse**
 >
@@ -26,11 +26,25 @@
 > dai seguiti. Se un sottopiano richiede una fonte inaccessibile cambia
 > la prima mossa. Il §IV distingue i giudizi ipotizzati da quelli disponibili.
 >
-> **[Prossima ripresa · capitolo 75](#lavoro-aperto-per-il-capitolo-75).**
-> **Come può la ricerca trasformare una correzione del confine in una
-> nuova mossa e ricavare da sé dove sia lecito riusarla?** Al §V del 74
-> il generatore ritrova *sediment-related damage* e tre volte include
-> una virgola nel gruppo. Cercare anche quando tagliare guasta il gruppo.
+> **[75 · Dove finisce il gruppo?](docs/dossier/2026-12-14-dove-finisce-il-gruppo.md)**
+> Dal dissenso fra parola e token escono 19 punti senza ricevere la
+> divisione in gruppi. Due usi dello stesso estremo si separano quando
+> i valori che accettano sono disgiunti. La mossa si riusa su *50perc*,
+> dove i token tacciono.
+>
+> **[76 · Di chi è l'ultima parola?](docs/dossier/2026-12-14-di-chi-e-l-ultima-parola.md)**
+> In *warm, shallow, clear, sunny, and agitated water* nessuna delle
+> cinque parole ha oggi il ruolo che ha nella frase. Due prove contate
+> sul testo, il prefisso che si può togliere e il plurale dentro una
+> sequenza. La seconda decide due elenchi su cinque. La prima sostiene
+> e non esclude. *Warm* resta doppio.
+>
+> **[Prossima ripresa · capitolo 77](#lavoro-aperto-per-il-capitolo-77).**
+> **Come si conserva nella lettura il posto aperto di *other*, e come
+> si cercano i suoi candidati fra le voci vicine e il tema del brano?**
+> La KB dichiara per la parola un insieme di confronto e nessuno lo
+> consuma nell'elenco. La domanda 57 sui coralli accetta soprattutto
+> la lettura che il testo non sostiene.
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
@@ -103,6 +117,10 @@ teoria avrebbe dovuto spiegare.
     §§I–IV per ricavare le prove dalle rivali, §§V–VI per tornare ai testi.
 16. [74 · Quale legame verificare per primo?](docs/dossier/2026-12-14-quale-legame-verificare.md),
     §§II–III per la strategia, §§IV–V per le fonti e la formazione dei gruppi.
+17. [75 · Dove finisce il gruppo?](docs/dossier/2026-12-14-dove-finisce-il-gruppo.md),
+    §§I–II per il conto e la mossa, §V per la condizione di riuso.
+18. [76 · Di chi è l'ultima parola?](docs/dossier/2026-12-14-di-chi-e-l-ultima-parola.md),
+    §§I–III per le classi di oggi e le due prove, §IV per ciò che resta doppio.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -565,28 +583,84 @@ le regole che propagano il ruolo restano ipotesi. La strategia è
 ricavata nel modello. Non è stato mostrato che parrot0 abbia una
 fonte capace di giudicare i legami decisivi.
 
-### Lavoro aperto per il capitolo 75
+### Esito del capitolo 75
 
-- [ ] Ripartire da *water bodies,*, *a gnomon,* e *sundials,* del
-  §V del 74. Ricavare dai punti di disaccordo fra letture i candidati
-  a una trasformazione del confine. Quali di quei punti può vedere
-  parrot0 senza ricevere dall'autore la divisione corretta?
-- [ ] Ricavare anche le prove contrarie. Nel [testo sui coralli](tests/fixtures/prose/ladder/r300.txt)
-  le virgole separano più proprietà della stessa acqua. In quello
-  [sui satelliti](tests/fixtures/prose/ladder/r508.txt) `12,952`
-  contiene una virgola. Risalire al testo conservato, agli intervalli
-  e a ciò che la [domanda](tests/fixtures/prose/ladder/r300.q#L52)
-  richiede di conservare.
-- [ ] Confrontare la regola sul singolo caso con una generalizzazione
-  riusabile. Quale prova decide fra le due? Quale apprendimento cambia
-  l'ordine delle mosse e quale ne giustifica l'esclusione?
-- [ ] Verificare un trasferimento oltre la punteggiatura. Ritirare il
-  sostegno a una trasformazione conservando le prove indipendenti.
+Il [capitolo 75](docs/dossier/2026-12-14-dove-finisce-il-gruppo.md)
+riparte dalle virgole inglobate nel §V del 74.
 
-**Criterio di risposta.** Distinguere i casi trovati dalla ricerca
-da quelli indicati dall'autore. Far vedere come cambia la lista
-ordinata alla prossima occasione, con le dipendenze che autorizzano
-la revisione. La fase resta teorica.
+- [x] **Punti di disaccordo.** Confrontando la fine della parola con
+  quella del suo ultimo token, cinque frasi danno 19 differenze e 232
+  intervalli con due fini. *Water bodies*, *a gnomon* e *sundials* si
+  ritrovano senza gli indizi dati nel 74 (§I).
+- [x] **Dalla correzione alla mossa.** Su quattro disposizioni dei due
+  estremi una sola conserva la ricevuta e ritrova *which*. Il frammento
+  `fine` incontra 14 delle 19 differenze (§II).
+- [x] **Prove contrarie.** *12,952* e *warm, shallow,* separano quattro
+  regole rivali in due consultazioni. Su *25%* il taglio distrugge la
+  prova della percentuale (§§III–IV).
+- [x] **Riuso e revisione.** Due usi restano uniti se accettano un
+  valore comune. La lista ordinata cambia dopo la meridiana e torna
+  indietro ritirando l'episodio (§V).
+- [x] **Oltre la punteggiatura.** Su *50perc* i token tacciono e la
+  separazione viene dalla prova del valore (§VI).
+
+**Limite.** La politica d'ordine, la corrispondenza fra usi e il costo
+unitario sono dell'autore. Nelle vie lette manca il passo che confronta
+due richieste sullo stesso estremo.
+
+### Esito del capitolo 76
+
+> Most reefs grow best in warm, shallow, clear, sunny, and agitated water.
+
+Il [capitolo 76](docs/dossier/2026-12-14-di-chi-e-l-ultima-parola.md)
+confronta questo elenco con *fish, mollusks, worms, …* nello stesso
+[testo](tests/fixtures/prose/ladder/r300.txt).
+
+- [x] **Stato delle clausole.** *Shallow*, *clear*, *sunny* e *water*
+  sono nomi nudi per esclusione, *warm* e *agitated* forme verbali.
+  Per le classi dichiarate le due liste non si distinguono. La
+  lettura prevista è `grow(reefs, best)` (§I).
+- [x] **Letture.** Con l'ipotesi del suffisso un elenco di `n` voci
+  ha `n` letture. La domanda 52 dà il residuo per differenza e dice
+  quando il valore di `k` cambia la risposta (§II).
+- [x] **Due prove dal testo.** Il prefisso che si può togliere
+  sostiene, il plurale dentro una sequenza esclude. Le tre eccezioni
+  alla seconda sono sequenze che hanno inghiottito *first*, *ago* ed
+  *exist*. Sull'elenco dell'acqua niente è escluso, c'è sostegno
+  a `k ≤ 2` (§III).
+- [x] **Residuo.** *Warm* resta fra proprietà e luogo. La KB ha
+  `opposite(deep, shallow)` e nessuna coppia per *warm* (§IV).
+- [x] **Trasferimento.** *Support and protect the coral* ha già un
+  lettore in C che decide per forma. La sola forma sbaglierebbe due
+  elenchi di nomi su cinque (§V).
+
+**Risultato da ricontrollare per primo.** Scambiare *warm* e *shallow*
+chiude la lettura. La dipendenza dall'ordine viene dall'ipotesi del
+suffisso, che è dell'autore.
+
+**Limite.** Le classi sono approssimate dai fatti dichiarati e
+l'oggetto contato è più largo della sequenza del motore. Le due
+prove sono state cercate dall'autore. Non è mostrato che parrot0
+le formerebbe. Il capitolo è stato corretto dopo una revisione.
+
+### Lavoro aperto per il capitolo 77
+
+- [ ] Partire dalla [domanda 57](tests/fixtures/prose/ladder/r300.q#L57)
+  e da *tunicates and other cnidarians*. La KB ha
+  [`noun_feature(other, reference, contrast_set)`](kb/core/english-grammar/nominals.p0#L475).
+  Chi la legge oggi? Dove dovrebbe arrivare nella formazione dell'elenco?
+- [ ] Enumerare i candidati al termine di confronto. Le voci
+  dell'elenco, il soggetto della frase, il tema del brano. Quale
+  prova del testo sostiene ciascuno e quale lo esclude?
+- [ ] Cercare un caso in cui la lettura interna all'elenco è quella
+  giusta, per esempio *X, Y and other Z* con `X` e `Y` già noti come
+  `Z`. Che cosa distingue i due casi per chi ha solo il testo e la KB?
+- [ ] Verificare se la stessa apertura serve a *such*, *the same* e
+  *another*, o se ciascuna chiede un circuito proprio.
+
+**Criterio di risposta.** Una previsione leggibile su un turno per
+ciascuna lettura. Dire quale giudizio del banco confonde le due.
+La fase resta teorica.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -633,7 +707,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–74 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–76 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 

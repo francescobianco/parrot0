@@ -162,8 +162,14 @@ persino attribuire al danno le strade e le case lascia aperta la
 questione se il danno sia elencato fra gli effetti. Il §V prova
 a formare i gruppi che entrano in quel conto. Sulla meridiana
 recupera *a flat plate* ma anche *a gnomon,* con la virgola.
-Il prossimo passo è ricavare una correzione che regga anche dove
-una virgola interna appartiene al gruppo. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
+Il [75](2026-12-14-dove-finisce-il-gruppo.md) ricava quella
+correzione come separazione di due estremi e la mette alla prova
+su *12,952* e *25%*. Il [76](2026-12-14-di-chi-e-l-ultima-parola.md)
+passa dalla finestra al legame. Sull'elenco *warm, shallow, clear,
+sunny, and agitated water* due prove contate sul testo sostengono
+due letture senza escludere le altre, e le classi dichiarate oggi
+non ne sostengono nessuna.
+Il prossimo passo è il posto aperto di *other*. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
 mostra quanto facilmente il lettore possa supplire alla teoria.
 
 ## Quanto manca alla frontiera
