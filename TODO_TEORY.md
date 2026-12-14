@@ -1,6 +1,6 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026, sera · capitoli 58–77 · sorgenti a `54d22ed3`**
+> **Punto di ripresa · 14 dicembre 2026, sera · capitoli 58–78 · lettura a `56848290`**
 >
 > **Monito di F.**
 >
@@ -20,9 +20,27 @@
 > contro l'ignoto escano comprensione, ragionamento, iniziativa,
 > trasferimento e la capacità di cambiare il proprio modo di imparare?**
 >
+> **[78 · Quando la ricerca impara a cercare](docs/dossier/2026-12-14-quando-la-ricerca-impara.md).**
+> F. ha scelto di mettere al centro le cinque abilità e una previsione
+> falsificabile. L'ipotesi è riaprire anche la prova con cui si è
+> scelta un'esperienza. Una relazione formata su quella prova può
+> cambiare quale esperienza si cerca la volta dopo. Il §IV mostra
+> due verifiche che dividono le stesse tre ipotesi in due più una.
+> Una sola garantisce la risposta. Il §VII ricava lo stesso metodo
+> in quattro giudizi usando il confine della prova. Il §VIII cambia
+> la richiesta a prove invariate e ritira una lezione.
+> [Conti e risalita dalla KB](docs/dossier/2026-12-14-conti-del-78.md).
+>
+> **Domanda successiva.** Davanti a una risposta già sostenuta,
+> **come ricava la ricerca dal turno e dalla KB viva quale seguito
+> deve ancora garantire e dove trovare un giudizio indipendente?**
+> Nel 78 è l'autore a imporre che si sappia rispondere quando una
+> fonte non sarà più accessibile. È ancora lui a fornire il campo
+> di prove da rigiocare. La fase 2 resta aperta.
+>
 > **Stato dei riassunti qui sotto.** I capitoli 72–74 sviluppano
-> l'intuizione. I capitoli 75–77 sono casi e requisiti. Non indicano
-> la strada.
+> l'intuizione. I capitoli 75–77 sono casi e requisiti per mettere
+> alla prova il modello generale.
 >
 > **Domanda cardine · il generatore delle mosse**
 >
@@ -149,6 +167,10 @@ teoria avrebbe dovuto spiegare.
     §§I–III per le classi di oggi e le due prove, §IV per ciò che resta doppio.
 19. [77 · Altri rispetto a chi?](docs/dossier/2026-12-14-altri-rispetto-a-chi.md),
     §§II–IV per la presupposizione, il conto e l'esclusione.
+20. [78 · Quando la ricerca impara a cercare](docs/dossier/2026-12-14-quando-la-ricerca-impara.md),
+    §§I–II per il gioco, §§III–V per la formazione e il trasferimento,
+    §§VI–VIII per i limiti e la previsione. [Appendice B](docs/dossier/2026-12-14-conti-del-78.md#b-come-si-forma-il-criterio)
+    per controllare chi ha scelto il contrasto.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -221,15 +243,21 @@ riconoscerla in un problema con oggetti e nomi diversi.
   dai casi e dal vocabolario dei contesti. Il vocabolario resta dell'autore.*
 - [ ] Spiegare come scegliere fra più dipendenze aperte quando il tempo
   è limitato. Distinguere dare precedenza a una via dal poter escludere le altre.
+  *Nel 78, §VII, ordinare per il numero di comportamenti che possono
+  restare riduce i giudizi su un cammino finito. Resta il costo di
+  formare e confrontare le proposte sulla KB viva.*
 - [ ] Ricavare quali sostegni, impedimenti e condizioni di copertura
   debbano restare accessibili per riaprire solo il lavoro necessario.
   *Per la scelta di un metodo, capitolo 64, §§IV–V. L'occasione con il suo
-  contesto, anche quando non è stata colta.*
+  contesto, anche quando non è stata colta. Nel 78, §VIII, distinguere
+  il ritiro di una fonte, di un giudizio e di un metodo appreso.*
 - [ ] Mostrare come una successione di revisioni possa produrre una nuova
   distinzione utile su casi futuri. Cercare anche una variazione che renda
   inaffidabile quella distinzione.
   *Fatto per le relazioni semplici nel capitolo 65, §§II–IV, e per la
-  catena e la fila nel capitolo 66. Resta la formazione delle classi.*
+  catena e la fila nel capitolo 66. Nel 78, §§III–V, la nuova
+  distinzione cambia la prima verifica. Un caso con tre risposte
+  sovrapposte mette in difetto il controllo a coppie.*
 
 Per risalire dalla KB, confrontare le prove e le assenze di
 [derivation.p0](kb/core/derivation.p0), le ragioni di esclusione di
@@ -786,9 +814,9 @@ il modello fa una previsione che potrebbe fallire.
 
 ### Una risposta possibile, non la strada decisa
 
-Proposta dell'assistente dopo il monito. **F. non l'ha adottata.**
-Resta scritta come una delle vie. Chi riprende il lavoro parte dalle
-cinque domande qui sopra e decide con F. se questa via le serve.
+Proposta dell'assistente subito dopo il monito. **F. non l'ha adottata.**
+Resta scritta come una delle vie. La scelta successiva per il 78
+riguarda la domanda da mettere al centro.
 
 - **Scrivere il gioco una volta.** Posizione sulla IR borderless,
   mossa di parrot0, mossa dell'ignoto, fine della partita, posta.
@@ -812,6 +840,44 @@ solo. L'alternativa è cominciare dalla valutazione e dal campionamento.
 perché questa ricerca dovrebbe dare le cinque abilità della missione,
 che è la prima domanda del punto di partenza.
 
+### Esito del capitolo 78
+
+F. ha scelto la domanda sulle cinque abilità, con una previsione
+falsificabile. Il [78](docs/dossier/2026-12-14-quando-la-ricerca-impara.md)
+prende come oggetto della ricerca anche la prova che ha generato la
+scelta precedente. Il [quaderno dei conti](docs/dossier/2026-12-14-conti-del-78.md)
+permette di distinguere ciò che si ricava da ciò che è stato dato.
+
+- [x] **Una ricerca.** Seguire lo stesso posto aperto fino al caso
+  in cui il risultato rientra fra le premesse che scelgono la
+  prossima esperienza (§§I–II).
+- [x] **Formazione in un campo finito.** Da nove giudizi sui seguiti
+  restano due metodi indistinguibili su 1.836 tentativi. Rigiocare
+  la formazione dal riscontro scelto nella prima partita produce
+  il decimo giudizio che li separa (§III).
+- [x] **Trasferimento e smentita.** Su altre tre frasi, in nove
+  casi la prima verifica di un metodo basta e quella del rivale
+  no. In due testi gli stessi quattro ingressi impongono uscite
+  diverse. Una ricerca più profonda sui soli quattro valori non
+  può riuscire (§§IV–V).
+- [x] **Costo.** Raccogliendo il frammento che giudica i seguiti,
+  i posti da confrontare passano da 17 a quattro e i giudizi da
+  dieci a quattro. La provenienza resta consultabile (§VII).
+- [x] **Prova rivale.** A impegno diverso cambia quale consultazione
+  basta. Rifare tutti i seguiti può dare la stessa scelta. Per
+  attribuirla all'apprendimento deve cambiare anche il lavoro
+  richiesto dopo un ritiro mirato (§§VI–VIII).
+- [ ] **Origine della posta.** Ricavare dal turno quale seguito sia
+  dovuto anche quando la risposta presente è già giustificata.
+  Trovare pure la variazione in cui è giusto fermarsi subito.
+- [ ] **Origine del giudizio.** Dalle dipendenze della prova ricavare
+  dove cercare un riscontro che non ripeta l'ipotesi da controllare.
+  Distinguere il costo di scoprirlo da quello di usarlo.
+
+**Limite.** I campi di variazione, le risorse e i giudici sono
+espliciti e forniti dall'autore. Il capitolo ha un esempio di
+formazione sulla carta. Nessuna prova che parrot0 lo faccia da sé.
+
 ## 3. Mappa dei circuiti da studiare
 
 Le righe sono ipotesi di ricerca. Per ciascuna ricostruire come il
@@ -825,7 +891,7 @@ ricerca. Cercare quali parti del circuito si riusano fra abilità diverse.
 | Ragionamento causale | Variare una causa e ricostruire le conseguenze | Che cosa si può lasciare fermo quando i meccanismi sono conosciuti solo in parte? | [26](docs/dossier/2026-12-13-mondi-alternativi.md) |
 | Pianificazione e iniziativa | Ricavare la prima mossa dai seguiti ancora possibili | Come costruire le alternative pertinenti senza riceverne l'elenco? | [61](docs/dossier/2026-12-13-formare-il-prossimo-passo.md) |
 | Astrazione e trasferimento | Riunire casi equivalenti e ricavare una rappresentazione economica | Come scoprire che una distinzione deve essere ripristinata in un altro dominio? | [24](docs/dossier/2026-12-13-formazione-della-composizione.md), [62](docs/dossier/2026-12-13-scoprire-che-cosa-contare.md), [65](docs/dossier/2026-12-13-la-dimensione-che-mancava.md), [66](docs/dossier/2026-12-13-la-fila.md) |
-| Apprendimento e autocorrezione | Risalire dall'esito alle formazioni responsabili | Quale evidenza autorizza a cambiare il modo di imparare? | [31](docs/dossier/2026-12-13-correggere-il-modo-di-imparare.md), [63](docs/dossier/2026-12-13-ricordare-per-correggersi.md), [64](docs/dossier/2026-12-13-scegliere-come-imparare.md) |
+| Apprendimento e autocorrezione | Risalire dall'esito alle formazioni responsabili | Quale evidenza autorizza a cambiare il modo di imparare? | [31](docs/dossier/2026-12-13-correggere-il-modo-di-imparare.md), [63](docs/dossier/2026-12-13-ricordare-per-correggersi.md), [64](docs/dossier/2026-12-13-scegliere-come-imparare.md), [78](docs/dossier/2026-12-14-quando-la-ricerca-impara.md) |
 
 ## 4. Scheda da compilare per ogni circuito
 
@@ -857,7 +923,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–77 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–78 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 

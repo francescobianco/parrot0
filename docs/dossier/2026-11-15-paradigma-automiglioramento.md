@@ -44,6 +44,10 @@
 > prove che più voci di un elenco condividono la parola che lo chiude.
 > Il [77](2026-12-14-altri-rispetto-a-chi.md) segue *other* fino alla
 > presupposizione che insegna un'appartenenza.
+> Il [78](2026-12-14-quando-la-ricerca-impara.md) riparte dal
+> [monito di F.](../../TODO_TEORY.md#monito-14-dicembre-2026-sera).
+> Quando la ricerca rilegge la prova che le ha fatto scegliere
+> un'esperienza, può cambiare come sceglierà la prossima.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -731,6 +735,16 @@ testi la parola compare 38 volte, 12 dopo un elenco. Oggi è scartata
 e le appartenenze presupposte non vengono imparate. Il conto confronta una condotta
 larga e una stretta. Sui coralli nessuna delle due è sicura e solo
 un'esclusione chiude la lettura.
+
+Settantottesimo testo, [Quando la ricerca impara a cercare](2026-12-14-quando-la-ricerca-impara.md).
+La stessa ricerca può aprire un posto nella lettura, nella prova
+di una conclusione e nella prova che ha scelto una consultazione.
+Il terzo uso permette di ricavare una regola per scegliere le
+esperienze successive. Due consultazioni separano entrambe tre
+ipotesi in due più una. Una sola lascia insieme le due ipotesi che
+autorizzano la stessa risposta. L'[appendice](2026-12-14-conti-del-78.md)
+riporta i conti, le sconfitte su altre fonti e il limite delle
+vie già presenti nella KB.
 
 Accanto ai capitoli, gli [appunti sul campionamento degli LLM](2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
 per ricavare una funzione di valutazione. Conservati su richiesta di

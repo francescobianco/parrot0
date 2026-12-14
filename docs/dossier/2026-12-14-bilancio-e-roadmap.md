@@ -1,8 +1,8 @@
 # Parrot0 e le capacità di frontiera
 
-> **Bilancio al 14 dicembre 2026, dopo il capitolo 74.** Sintesi del
+> **Bilancio al 14 dicembre 2026, dopo il capitolo 78.** Sintesi del
 > [programma di ricerca](../../TODO_TEORY.md), dei risultati del
-> dossier e delle letture statiche fino a `cf85f59d`. I riscontri in
+> dossier e delle letture statiche fino a `56848290`. I riscontri in
 > esecuzione citati qui sono quelli già documentati nel progetto.
 
 ## Il verdetto
@@ -102,7 +102,7 @@ cambiare il valore della prima.
 
 L'ordine è quello del [capitolo 27](2026-12-13-stop-and-go.md).
 Il giudizio aggiorna la [sintesi del capitolo 41](2026-12-13-la-teoria-in-una-pagina.md)
-alla luce dei capitoli 57–74. Le fasi indicano dipendenze fra risultati.
+alla luce dei capitoli 57–78. Le fasi indicano dipendenze fra risultati.
 Alcuni pezzi delle fasi successive esistono già.
 
 | Fase | Stato | Che cosa autorizza a passare oltre |
@@ -131,9 +131,16 @@ giustificano una potatura dalle preferenze di ricerca che si potrebbero
 imparare osservando LLM reali. Il §VI del 72 precisa a quali condizioni
 le cinque proposte su *sump pump* sono ricostruibili dall'archivio.
 
-Propongo di usare un solo episodio per decidere quando passare dalla
-fase 2 alla 3. Nel caso della meridiana conosciamo già la risposta,
-quindi è un caso di sviluppo. La parte interessante comincia quando
+**Dopo il [monito di F.](../../TODO_TEORY.md#monito-14-dicembre-2026-sera).**
+Il [78](2026-12-14-quando-la-ricerca-impara.md) segue una stessa
+ricerca fino al punto in cui cambia il modo di scegliere una prova.
+La regola ricavata può servire anche a cercare una nuova osservazione
+quando tutti i calcoli sui vecchi ingressi sono destinati a fallire.
+È un risultato condizionale. Occorre ancora ricavare dal turno quale
+seguito vada garantito e chi possa giudicarlo indipendentemente.
+
+**Un caso di sviluppo.** Sulla meridiana conosciamo già la risposta.
+La parte interessante comincia quando
 parrot0 ha trovato una risposta plausibile e nessuno lo ha corretto.
 
 1. Dalla domanda ricavare se basta una parte o si chiede la descrizione.
@@ -171,7 +178,9 @@ due letture senza escludere le altre, e le classi dichiarate oggi
 non ne sostengono nessuna.
 Il [77](2026-12-14-altri-rispetto-a-chi.md) segue il posto aperto
 di *other* e trova uno stato plurale che il testo non chiude.
-Il prossimo passo è la scelta della domanda da fare. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
+Il §VI del 78 mostra che, a testo fermo, cambiando la richiesta o
+la competenza della fonte cambia quale domanda può bastare.
+Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
 mostra quanto facilmente il lettore possa supplire alla teoria.
 
 ## Quanto manca alla frontiera

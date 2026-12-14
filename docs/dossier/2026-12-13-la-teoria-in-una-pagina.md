@@ -1,8 +1,10 @@
 # 41. La teoria in una pagina
 
-> **Per riprendere lo studio.** Dopo il capitolo 74 si vedano
-> il [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
-> e la [proposta di F. sulla ricerca profonda](2026-12-14-ricerca-profonda.md).
+> **Per riprendere lo studio.** Dopo il [monito di F.](../../TODO_TEORY.md#monito-14-dicembre-2026-sera)
+> il [78](2026-12-14-quando-la-ricerca-impara.md) riprende la
+> [ricerca profonda](2026-12-14-ricerca-profonda.md) come modello
+> delle cinque abilità. Nel [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
+> resta aperta la seconda.
 >
 > I capitoli [58](2026-12-13-teoria-a-livelli.md)
 > e [59](2026-12-13-dal-ragionamento-alla-kb.md) rivedono l'ordine del
@@ -33,6 +35,10 @@
 > i casi in cui due proposte portano a risposte diverse. Il
 > [74](2026-12-14-quale-legame-verificare.md) ricava quali verifiche
 > conviene fare per prime e a quali condizioni i loro esiti bastano.
+> Il [75](2026-12-14-dove-finisce-il-gruppo.md),
+> il [76](2026-12-14-di-chi-e-l-ultima-parola.md) e
+> il [77](2026-12-14-altri-rispetto-a-chi.md) forniscono casi
+> sui quali il 78 mette alla prova il modello.
 
 > **Statuto.** Quarantunesimo testo della serie. Non aggiunge teoria.
 > Raccoglie i capitoli da 28 a 40, dice che cosa è dimostrato, che
@@ -220,7 +226,7 @@ I primi due sono lo stesso problema visto da due lati. Finché non
 hanno una risposta sulla carta, un giro costruito funzionerebbe sulle
 storie che conosciamo e avrebbe bisogno di noi per le altre.
 
-**Seguito.** Ventidue capitoli scritti dopo questa pagina riprendono
+**Seguito.** I capitoli scritti dopo questa pagina riprendono
 l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
 
 - Il [capitolo 42](2026-12-13-da-dove-viene-la-mossa.md) affronta i
@@ -382,6 +388,14 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   termine di confronto apre la domanda se sia un `N`, con tre esiti.
   Accettare un candidato aperto è imparare un'appartenenza con la sua
   origine. Un candidato sostenuto altrove non toglie gli altri.
+- Il [capitolo 78](2026-12-14-quando-la-ricerca-impara.md) riapre la
+  prova che aveva fatto scegliere una consultazione. In un campo
+  finito ricava dai tentativi falliti la condizione che cambia la
+  prossima scelta. Si può lasciare insieme ciò che richiederà la
+  stessa risposta. Se la differenza necessaria è già accessibile
+  occorre farla arrivare alla decisione. Se manca, occorre cercare
+  una fonte. I [conti](2026-12-14-conti-del-78.md) distinguono
+  il costo di formare questa regola da quello di rifare il lavoro.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.
