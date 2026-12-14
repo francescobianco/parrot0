@@ -377,6 +377,11 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   decide due elenchi su cinque. La prima dà solo sostegno. I conti
   dipendono dall'ipotesi che le voci compiute precedano quelle che
   condividono la testa.
+- Il [capitolo 77](2026-12-14-altri-rispetto-a-chi.md) legge *other N*
+  come un'affermazione più una presupposizione. Ogni candidato al
+  termine di confronto apre la domanda se sia un `N`, con tre esiti.
+  Accettare un candidato aperto è imparare un'appartenenza con la sua
+  origine. Un candidato sostenuto altrove non toglie gli altri.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

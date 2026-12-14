@@ -169,7 +169,9 @@ passa dalla finestra al legame. Sull'elenco *warm, shallow, clear,
 sunny, and agitated water* due prove contate sul testo sostengono
 due letture senza escludere le altre, e le classi dichiarate oggi
 non ne sostengono nessuna.
-Il prossimo passo è il posto aperto di *other*. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
+Il [77](2026-12-14-altri-rispetto-a-chi.md) segue il posto aperto
+di *other* e trova uno stato plurale che il testo non chiude.
+Il prossimo passo è la scelta della domanda da fare. Il [controllo del capitolo 57](2026-12-13-dove-la-differenza-non-ce.md)
 mostra quanto facilmente il lettore possa supplire alla teoria.
 
 ## Quanto manca alla frontiera

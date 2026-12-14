@@ -1,6 +1,6 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–76 · sorgenti a `aad023d3`**
+> **Punto di ripresa · 14 dicembre 2026 · capitoli 58–77 · sorgenti a `54d22ed3`**
 >
 > **Domanda cardine · il generatore delle mosse**
 >
@@ -39,12 +39,22 @@
 > sequenza. La seconda decide due elenchi su cinque. La prima sostiene
 > e non esclude. *Warm* resta doppio.
 >
-> **[Prossima ripresa · capitolo 77](#lavoro-aperto-per-il-capitolo-77).**
-> **Come si conserva nella lettura il posto aperto di *other*, e come
-> si cercano i suoi candidati fra le voci vicine e il tema del brano?**
-> La KB dichiara per la parola un insieme di confronto e nessuno lo
-> consuma nell'elenco. La domanda 57 sui coralli accetta soprattutto
-> la lettura che il testo non sostiene.
+> **[77 · Altri rispetto a chi?](docs/dossier/2026-12-14-altri-rispetto-a-chi.md)**
+> *Other N* presuppone che il termine di confronto sia un `N`. Da lì
+> un testo insegna una tassonomia senza enunciarla. Su dodici elenchi
+> dei testi la condotta larga scrive 16 appartenenze vere e 8 false,
+> la stretta 11 e 1, quella di oggi nessuna. Solo un'esclusione
+> toglie una voce, e alla KB manca il passo per ricavarla.
+>
+> **[Prossima ripresa · capitolo 78](#lavoro-aperto-per-il-capitolo-78).**
+> **Quando lo stato resta plurale, quale domanda chiude più letture
+> con una sola risposta?** Sui coralli, con l'ipotesi del suffisso,
+> chiedere dei tunicati domina ogni altra domanda. La scelta nasce
+> senza l'ipotesi o con un candidato esterno.
+>
+> **[Appunti · campionare gli LLM per la funzione di valutazione](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)**
+> Conservati su richiesta di F. Riguardano chi valuta i seguiti di una
+> mossa. Non sono un capitolo e non sono verificati.
 >
 > **[Pilastro della risoluzione dei problemi](#0-come-un-problema-dirige-lattenzione) — sostegno, esclusione e revisione**
 >
@@ -121,6 +131,8 @@ teoria avrebbe dovuto spiegare.
     §§I–II per il conto e la mossa, §V per la condizione di riuso.
 18. [76 · Di chi è l'ultima parola?](docs/dossier/2026-12-14-di-chi-e-l-ultima-parola.md),
     §§I–III per le classi di oggi e le due prove, §IV per ciò che resta doppio.
+19. [77 · Altri rispetto a chi?](docs/dossier/2026-12-14-altri-rispetto-a-chi.md),
+    §§II–IV per la presupposizione, il conto e l'esclusione.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -643,24 +655,57 @@ l'oggetto contato è più largo della sequenza del motore. Le due
 prove sono state cercate dall'autore. Non è mostrato che parrot0
 le formerebbe. Il capitolo è stato corretto dopo una revisione.
 
-### Lavoro aperto per il capitolo 77
+### Esito del capitolo 77
 
-- [ ] Partire dalla [domanda 57](tests/fixtures/prose/ladder/r300.q#L57)
-  e da *tunicates and other cnidarians*. La KB ha
-  [`noun_feature(other, reference, contrast_set)`](kb/core/english-grammar/nominals.p0#L475).
-  Chi la legge oggi? Dove dovrebbe arrivare nella formazione dell'elenco?
-- [ ] Enumerare i candidati al termine di confronto. Le voci
-  dell'elenco, il soggetto della frase, il tema del brano. Quale
-  prova del testo sostiene ciascuno e quale lo esclude?
-- [ ] Cercare un caso in cui la lettura interna all'elenco è quella
-  giusta, per esempio *X, Y and other Z* con `X` e `Y` già noti come
-  `Z`. Che cosa distingue i due casi per chi ha solo il testo e la KB?
-- [ ] Verificare se la stessa apertura serve a *such*, *the same* e
-  *another*, o se ciascuna chiede un circuito proprio.
+Il [capitolo 77](docs/dossier/2026-12-14-altri-rispetto-a-chi.md)
+parte da *tunicates and other cnidarians* e da *earthworms, and
+other detritivores*.
 
-**Criterio di risposta.** Una previsione leggibile su un turno per
-ciascuna lettura. Dire quale giudizio del banco confonde le due.
-La fase resta teorica.
+- [x] **Dove si perde.** *Other* è una stopword. La KB ne dichiara
+  due letture, `contrast_set` e `additional`, senza consumatori.
+  *Another* è invece fra gli inneschi di presupposizione, che hanno
+  un lettore. Scartare *other* non scrive niente di falso. La perdita si vede
+  sulla domanda 57, dove la parola è una sottrazione (§I).
+- [x] **Candidati.** 38 occorrenze nei 31 testi, 12 a elenco. Una
+  lettura è il numero della prima voce che sta nell'insieme di
+  confronto, `n + 1` se nessuna (§III).
+- [x] **Sostegno ed esclusione.** Ogni candidato apre «è un `N`?»
+  con tre esiti. Un candidato esterno sostenuto non toglie quelli
+  interni. Solo un'esclusione toglie una voce (§§II, IV).
+- [x] **Il caso in cui la lettura interna è giusta.** Dieci su dodici
+  per intero, uno solo per l'ultima voce, *gut, Perlon or other
+  synthetic* (§III).
+- [x] ***Another*, *such*, *the same*.** *Another* in predicato
+  chiede lo stesso circuito con candidati dal discorso. Sugli altri
+  due c'è una congettura (§V).
+
+**Risultato da ricontrollare per primo.** La tabella delle due
+condotte. I valori di `k` sono letture dell'autore.
+
+**Limite.** I quattro requisiti del §V dicono che cosa serve e non
+dove scriverlo. La forma per insegnare un'incompatibilità esiste.
+Manca l'eredità lungo `is_a`, quindi due lezioni vere non bastano
+a escludere *fish*. Accomodamento e forme di Hearst erano già nel
+[capitolo 34](docs/dossier/2026-12-13-imparare-da-cio-che-i-testi-tacciono.md).
+Il capitolo è stato corretto dopo una revisione.
+
+### Lavoro aperto per il capitolo 78
+
+- [ ] Ripartire dallo stato plurale della frase sui coralli, senza
+  l'ipotesi del suffisso e con i candidati esterni. Enumerare le
+  domande che parrot0 potrebbe fare e quante letture chiude ciascuna
+  risposta possibile. Confrontare con il [28](docs/dossier/2026-12-13-quale-esperienza-cercare.md), il [73, §IV](docs/dossier/2026-12-14-la-contromossa-dell-ignoto.md)
+  e il [74, §III](docs/dossier/2026-12-14-quale-legame-verificare.md).
+- [ ] Che cosa c'è già in KB per chiedere? Seguire la condotta per
+  ciò che resta aperto e la domanda di ritorno dopo una lezione.
+- [ ] Quando conviene non chiedere e rispondere con lo stato plurale?
+  Legare la scelta all'impegno della domanda ricevuta.
+- [ ] Leggere gli [appunti sul campionamento](docs/dossier/2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
+  solo per ciò che dicono sul valore di una domanda. Non aprire quel
+  programma qui.
+
+**Criterio di risposta.** Una previsione leggibile su un turno. Dire
+chi ha scelto la domanda, la ricerca o l'autore. La fase resta teorica.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -707,7 +752,7 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–76 contengono teoria e letture statiche. La distanza da un
+I capitoli 58–77 contengono teoria e letture statiche. La distanza da un
 LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 

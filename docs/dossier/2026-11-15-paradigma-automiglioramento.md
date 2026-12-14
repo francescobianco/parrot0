@@ -42,6 +42,8 @@
 > correzione del confine e ne ricava la condizione di riuso.
 > Il [76](2026-12-14-di-chi-e-l-ultima-parola.md) cerca nel testo le
 > prove che più voci di un elenco condividono la parola che lo chiude.
+> Il [77](2026-12-14-altri-rispetto-a-chi.md) segue *other* fino alla
+> presupposizione che insegna un'appartenenza.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -722,6 +724,17 @@ distinguono. Fra due regolarità contate sul testo, quella del plurale
 decide due elenchi su cinque. L'altra sostiene senza escludere.
 *Warm* resta doppio. Le eccezioni alla regola del plurale indicano
 tre sequenze formate male.
+
+Settantasettesimo testo, [Altri rispetto a chi?](2026-12-14-altri-rispetto-a-chi.md)
+*Other N* presuppone che il termine di confronto sia un `N`. Nei 31
+testi la parola compare 38 volte, 12 dopo un elenco. Oggi è scartata
+e le appartenenze presupposte non vengono imparate. Il conto confronta una condotta
+larga e una stretta. Sui coralli nessuna delle due è sicura e solo
+un'esclusione chiude la lettura.
+
+Accanto ai capitoli, gli [appunti sul campionamento degli LLM](2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
+per ricavare una funzione di valutazione. Conservati su richiesta di
+F., non verificati.
 
 ---
 
