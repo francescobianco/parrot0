@@ -8,7 +8,8 @@
 > **Integrazione del 15 dicembre 2026.** Il
 > [79](2026-12-14-il-motore-della-volonta-interiore.md) e
 > l'[80](2026-12-15-come-avanza-la-frontiera.md) precisano la
-> domanda della seconda fase. La fase resta aperta.
+> domanda della seconda fase. L'[81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+> ricava una mossa e un'obiezione in un campo finito. La fase resta aperta.
 
 ## Il verdetto
 
@@ -107,7 +108,7 @@ cambiare il valore della prima.
 
 L'ordine è quello del [capitolo 27](2026-12-13-stop-and-go.md).
 Il giudizio aggiorna la [sintesi del capitolo 41](2026-12-13-la-teoria-in-una-pagina.md)
-alla luce dei capitoli 57–80. Le fasi indicano dipendenze fra risultati.
+alla luce dei capitoli 57–81. Le fasi indicano dipendenze fra risultati.
 Alcuni pezzi delle fasi successive esistono già.
 
 | Fase | Stato | Che cosa autorizza a passare oltre |
@@ -154,6 +155,16 @@ ricavato un indizio comune. Resta da spiegare come dai tentativi
 stessi si ricavi **quale collegamento costruire** quando la forma
 dell'intervento è nuova. Una prima mossa può mostrare il suo valore
 soltanto attraverso l'uso che ne farà un'altra.
+
+**Una prima costruzione.** Nell'[81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+un tentativo interrotto dà accesso a una premessa che un altro
+ramo avrebbe saputo usare. Lo scambio espone un caso che lo
+smentisce. Dei tre controlli trovati nelle clausole, uno solo
+separa i casi. Il [conto sui sorgenti](2026-12-15-conti-del-81.md)
+mostra il costo in soluzioni perse di una soglia troppo esigente.
+Restano da ricavare gli impegni che autorizzano il confronto e da
+prevedere quando cambiare il circuito convenga più che rifare la
+strada già nota, a parità di lavoro.
 
 **Un caso di sviluppo.** Sulla meridiana conosciamo già la risposta.
 La parte interessante comincia quando

@@ -1,6 +1,6 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 15 dicembre 2026 · capitoli 58–80 · lettura a `0eb9549e`**
+> **Punto di ripresa · 15 dicembre 2026 · capitoli 58–81 · lettura a `caca78ed`**
 >
 > **Monito di F.**
 >
@@ -20,6 +20,20 @@
 > contro l'ignoto escano comprensione, ragionamento, iniziativa,
 > trasferimento e la capacità di cambiare il proprio modo di imparare?**
 >
+> **[81 · Che cosa salvare di un tentativo fallito](docs/dossier/2026-12-15-che-cosa-salvare-di-un-tentativo.md).**
+> Un ramo possiede il dato che un altro avrebbe saputo usare.
+> Cambiare il seguito di una prova suggerisce sia un collegamento
+> sia un caso in cui quel collegamento invade una decisione già presa.
+> Il §VI ricava quale memoria basta per giudicare una famiglia di
+> correzioni e come cambia con i ritiri. I [conti](docs/dossier/2026-12-15-conti-del-81.md)
+> mostrano anche che cosa perderebbe una ricerca troppo selettiva.
+>
+> **Domanda successiva.** Quando conviene rifare una strada nota e
+> quando cambiare il circuito? Cercare nella traccia, prima di aver
+> pagato entrambe le strade, che cosa predice quante nuove occasioni
+> si sapranno risolvere a parità di lavoro. Includere il costo di
+> recuperare i tentativi e di cercare obiezioni. La fase 2 resta aperta.
+>
 > **[80 · Come avanza la frontiera della IR](docs/dossier/2026-12-15-come-avanza-la-frontiera.md).**
 > F. propone di cercare parte dell'ignoto nella IR ancora da battezzare
 > o con pochi collegamenti. Quando un nuovo legame entra nel circuito,
@@ -29,12 +43,12 @@
 > volta modificabile. I §§V–VI propongono come studiare il valore di
 > un passo che dà frutto solo dopo un altro.
 >
-> **Domanda successiva.** Quale traccia dei propri tentativi permette
+> **Domanda lasciata dall'80.** Quale traccia dei propri tentativi permette
 > a parrot0 di trovare dove si è persa una differenza, costruire il
 > collegamento che la rende utilizzabile e generare anche un'obiezione
 > alla propria mossa? Lasciare al sistema la scelta del punto e della
 > relazione. Il valore della frontiera è un'ipotesi da confrontare con
-> altre. La fase 2 resta aperta.
+> altre.
 >
 > **[79 · Il motore della volontà interiore](docs/dossier/2026-12-14-il-motore-della-volonta-interiore.md).**
 > Una rettifica può riaprire un giudizio sul quale qualcuno conta
@@ -197,6 +211,10 @@ teoria avrebbe dovuto spiegare.
 22. [80 · Come avanza la frontiera della IR](docs/dossier/2026-12-15-come-avanza-la-frontiera.md),
     §I per ciò che già cambia in parrot0, §§II–IV per la costruzione
     durante la ricerca, §§V–VI per il confronto proposto.
+23. [81 · Che cosa salvare di un tentativo fallito](docs/dossier/2026-12-15-che-cosa-salvare-di-un-tentativo.md),
+    §§II–V per la mossa e la sua obiezione, §VI per la memoria e i
+    ritiri, [appendice B](docs/dossier/2026-12-15-conti-del-81.md#b-unobiezione-al-criterio-di-ricerca)
+    per la perdita dovuta a un taglio.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -918,18 +936,32 @@ formazione sulla carta. Nessuna prova che parrot0 lo faccia da sé.
   [71](docs/dossier/2026-12-14-il-confine-mobile.md#la-frontiera-della-ir)
   la proposta di F. Un uso prima inaccessibile entra nella parte
   nota e può esporre nuove domande e obiezioni.
-- [ ] **Generazione.** Ricavare da tentativi anche falliti il punto
-  da riaprire, una trasformazione e un giudizio indipendente sui suoi
-  seguiti. Conservare una variazione in cui il legame precedente basta.
+
+La [bozza sui calcoli del 79](docs/labs/capitolo-79/README.md)
+è separata dalla KB attiva. F. ha rinviato la verifica a un incarico
+successivo.
+
+### Esito del capitolo 81
+
+- [x] **Generazione in una famiglia circoscritta.** Il
+  [conto sulle forme](docs/dossier/2026-12-15-conti-del-81.md#a-dove-si-può-tentare-uno-scambio)
+  trova i posti in cui scambiare una chiamata. Sotto due impegni
+  espliciti, la prova suggerisce un'obiezione e
+  [tre controlli](docs/dossier/2026-12-15-conti-del-81.md#dalla-differenza-al-controllo).
+  Solo uno separa i casi. Su un altro seguito il percorso precedente
+  basta e blocca quello nuovo.
+- [x] **Memoria della prova.** Il [§VI](docs/dossier/2026-12-15-che-cosa-salvare-di-un-tentativo.md#vi-quanta-traccia-basta)
+  separa le vie per esito e conserva i controlli riusciti insieme.
+  Il risultato sui ritiri vale quando possono solo togliere prove.
+- [ ] **Generazione nel ciclo completo.** Ricavare dal turno anche
+  quale impegno valga sui nuovi casi e quando ampliare la famiglia
+  delle trasformazioni, per esempio riaprendo più premesse. Nel
+  capitolo l'autore sceglie gli impegni e la famiglia.
 - [ ] **Valutazione.** Stabilire quali regolarità visibili prima della
   mossa permettano di prevedere un vantaggio in famiglie nuove a
   parità di lavoro.
   Distinguere il guadagno presente da quello che emerge dopo un'altra
   occasione di imparare.
-
-La [bozza sui calcoli del 79](docs/labs/capitolo-79/README.md)
-è separata dalla KB attiva. F. ha rinviato la verifica a un incarico
-successivo.
 
 ## 3. Mappa dei circuiti da studiare
 
@@ -976,8 +1008,9 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–80 contengono teoria e letture statiche. L'80 recupera
-anche due esperienze d'archivio. La distanza da un LLM di frontiera
+I capitoli 58–81 contengono teoria e letture statiche. L'80 recupera
+anche due esperienze d'archivio. I conti dell'81 riguardano i sorgenti
+e le conseguenze del modello. La distanza da un LLM di frontiera
 resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 

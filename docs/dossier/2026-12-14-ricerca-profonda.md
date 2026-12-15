@@ -22,6 +22,8 @@
 > Può mancare il collegamento necessario per costruire la prima
 > obiezione. Il [capitolo 80](2026-12-15-come-avanza-la-frontiera.md)
 > segue il passaggio da quella lacuna a una nuova mossa del circuito.
+> L'[81](2026-12-15-che-cosa-salvare-di-un-tentativo.md) cerca
+> fra i rami interrotti il materiale per costruirle entrambe.
 
 ## I. Come gioca l'ignoto
 

@@ -5,7 +5,9 @@
 > [ricerca profonda](2026-12-14-ricerca-profonda.md) come modello
 > delle cinque abilità. Il [79](2026-12-14-il-motore-della-volonta-interiore.md)
 > chiede come nasca uno scopo e l'[80](2026-12-15-come-avanza-la-frontiera.md)
-> come il circuito possa cambiare nel perseguirlo.
+> come il circuito possa cambiare nel perseguirlo. L'[81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+> cerca nella parte riuscita di un tentativo fallito una mossa e
+> un modo di metterla in dubbio.
 > Nel [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
 > resta aperta la seconda.
 >
@@ -409,6 +411,12 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   lacuna. A risposte attuali identiche, il valore della modifica può
   emergere da ciò che si impara al contatto successivo. La funzione
   proposta resta da valutare.
+- Il [capitolo 81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+  trasferisce i valori trovati da un ramo al seguito rimasto
+  inesplorato in un altro. La mossa può invadere una decisione
+  già presa. La sua prova suggerisce come costruire quel caso.
+  Per giudicare le correzioni occorre conservare quali controlli
+  sono riusciti insieme e quali fonti li sostengono.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

@@ -359,3 +359,7 @@ porta al primo uso, senza ricevere dall'autore né il punto da aprire
 né il nome della relazione. Quale traccia minima di un tentativo
 interrotto permetterebbe di generare, insieme alla mossa, anche
 l'obiezione che può farla scartare?
+
+Il [capitolo 81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+prova a ricavare entrambe cambiando il seguito a cui si consegna
+la parte riuscita di un tentativo.

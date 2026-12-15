@@ -4,8 +4,9 @@
 > collocano il lavoro nella fase 2. La [ricerca profonda contro
 > l'ignoto](2026-12-14-ricerca-profonda.md) prende forma nella
 > [IR borderless](2026-12-14-il-confine-mobile.md). Il
-> [capitolo 80](2026-12-15-come-avanza-la-frontiera.md) riprende
-> i casi in cui il circuito cambia mentre il ragionamento procede.
+> [capitolo 81](2026-12-15-che-cosa-salvare-di-un-tentativo.md)
+> chiede come due tentativi falliti possano suggerire sia una
+> soluzione sia un'obiezione a quella soluzione.
 >
 > Il [capitolo 58](2026-12-13-teoria-a-livelli.md)
 > ordina la teoria per livelli di concretezza, dalle abilità cognitive
@@ -54,6 +55,8 @@
 > da dove venga l'impegno a riaprire una ricerca già conclusa.
 > L'[80](2026-12-15-come-avanza-la-frontiera.md) segue una parte
 > della IR ancora senza nome o poco collegata fino a un nuovo uso.
+> L'[81](2026-12-15-che-cosa-salvare-di-un-tentativo.md) cerca quel
+> collegamento fra i passaggi riusciti di rami interrotti.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -764,6 +767,14 @@ Che cosa si è formato fra i due tentativi? Dai dialoghi d'archivio
 alla costruzione del 72, il capitolo segue ciò che una mossa mette
 a disposizione della successiva. Propone di valutare il vantaggio
 anche dopo un'occasione di apprendimento tenuta fuori dalla formazione.
+
+Ottantunesimo testo, [Che cosa salvare di un tentativo fallito](2026-12-15-che-cosa-salvare-di-un-tentativo.md).
+Un ramo arriva a un dato, un altro si ferma prima di poterlo usare.
+Riunendoli si risolvono sei casi e si introducono due errori.
+Da dove può venire il controllo che li separa? Il capitolo ricava
+anche quali prove ricordare quando una fonte può essere ritirata.
+L'[appendice](2026-12-15-conti-del-81.md) distingue il conto sulle
+regole scritte dai seguiti costruiti sulla carta.
 
 Accanto ai capitoli, gli [appunti sul campionamento degli LLM](2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
 per ricavare una funzione di valutazione. Conservati su richiesta di
