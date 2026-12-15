@@ -4,6 +4,11 @@
 > [programma di ricerca](../../TODO_TEORY.md), dei risultati del
 > dossier e delle letture statiche fino a `56848290`. I riscontri in
 > esecuzione citati qui sono quelli già documentati nel progetto.
+>
+> **Integrazione del 15 dicembre 2026.** Il
+> [79](2026-12-14-il-motore-della-volonta-interiore.md) e
+> l'[80](2026-12-15-come-avanza-la-frontiera.md) precisano la
+> domanda della seconda fase. La fase resta aperta.
 
 ## Il verdetto
 
@@ -102,7 +107,7 @@ cambiare il valore della prima.
 
 L'ordine è quello del [capitolo 27](2026-12-13-stop-and-go.md).
 Il giudizio aggiorna la [sintesi del capitolo 41](2026-12-13-la-teoria-in-una-pagina.md)
-alla luce dei capitoli 57–78. Le fasi indicano dipendenze fra risultati.
+alla luce dei capitoli 57–80. Le fasi indicano dipendenze fra risultati.
 Alcuni pezzi delle fasi successive esistono già.
 
 | Fase | Stato | Che cosa autorizza a passare oltre |
@@ -138,6 +143,17 @@ La regola ricavata può servire anche a cercare una nuova osservazione
 quando tutti i calcoli sui vecchi ingressi sono destinati a fallire.
 È un risultato condizionale. Occorre ancora ricavare dal turno quale
 seguito vada garantito e chi possa giudicarlo indipendentemente.
+
+**Il circuito che cambia durante la ricerca.** Il
+[79](2026-12-14-il-motore-della-volonta-interiore.md) collega l'iniziativa
+a una conclusione ancora in uso. L'[80](2026-12-15-come-avanza-la-frontiera.md)
+prende sul serio l'idea di F. che parte dell'ignoto si incontri
+già nella IR, dove un tratto è ancora senza nome o ha pochi legami
+utilizzabili. La KB può già rileggere due tentativi dopo averne
+ricavato un indizio comune. Resta da spiegare come dai tentativi
+stessi si ricavi **quale collegamento costruire** quando la forma
+dell'intervento è nuova. Una prima mossa può mostrare il suo valore
+soltanto attraverso l'uso che ne farà un'altra.
 
 **Un caso di sviluppo.** Sulla meridiana conosciamo già la risposta.
 La parte interessante comincia quando

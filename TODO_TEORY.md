@@ -1,6 +1,6 @@
 # parrot0 — Da dove riprendere lo studio dell'intelligenza
 
-> **Punto di ripresa · 14 dicembre 2026, sera · capitoli 58–78 · lettura a `56848290`**
+> **Punto di ripresa · 15 dicembre 2026 · capitoli 58–80 · lettura a `0eb9549e`**
 >
 > **Monito di F.**
 >
@@ -20,6 +20,27 @@
 > contro l'ignoto escano comprensione, ragionamento, iniziativa,
 > trasferimento e la capacità di cambiare il proprio modo di imparare?**
 >
+> **[80 · Come avanza la frontiera della IR](docs/dossier/2026-12-15-come-avanza-la-frontiera.md).**
+> F. propone di cercare parte dell'ignoto nella IR ancora da battezzare
+> o con pochi collegamenti. Quando un nuovo legame entra nel circuito,
+> cambia ciò che il passo successivo può usare e ciò che può ancora
+> mettere in dubbio. Il §I recupera due dialoghi sulla KB completa.
+> I §§III–IV seguono una relazione appena formata che diventa a sua
+> volta modificabile. I §§V–VI propongono come studiare il valore di
+> un passo che dà frutto solo dopo un altro.
+>
+> **Domanda successiva.** Quale traccia dei propri tentativi permette
+> a parrot0 di trovare dove si è persa una differenza, costruire il
+> collegamento che la rende utilizzabile e generare anche un'obiezione
+> alla propria mossa? Lasciare al sistema la scelta del punto e della
+> relazione. Il valore della frontiera è un'ipotesi da confrontare con
+> altre. La fase 2 resta aperta.
+>
+> **[79 · Il motore della volontà interiore](docs/dossier/2026-12-14-il-motore-della-volonta-interiore.md).**
+> Una rettifica può riaprire un giudizio sul quale qualcuno conta
+> ancora. La medesima mancanza di informazioni può restare senza
+> conseguenze se è stato ritirato il piano.
+>
 > **[78 · Quando la ricerca impara a cercare](docs/dossier/2026-12-14-quando-la-ricerca-impara.md).**
 > F. ha scelto di mettere al centro le cinque abilità e una previsione
 > falsificabile. L'ipotesi è riaprire anche la prova con cui si è
@@ -31,12 +52,12 @@
 > la richiesta a prove invariate e ritira una lezione.
 > [Conti e risalita dalla KB](docs/dossier/2026-12-14-conti-del-78.md).
 >
-> **Domanda successiva.** Davanti a una risposta già sostenuta,
+> **Domanda lasciata dal 78.** Davanti a una risposta già sostenuta,
 > **come ricava la ricerca dal turno e dalla KB viva quale seguito
 > deve ancora garantire e dove trovare un giudizio indipendente?**
 > Nel 78 è l'autore a imporre che si sappia rispondere quando una
 > fonte non sarà più accessibile. È ancora lui a fornire il campo
-> di prove da rigiocare. La fase 2 resta aperta.
+> di prove da rigiocare.
 >
 > **Stato dei riassunti qui sotto.** I capitoli 72–74 sviluppano
 > l'intuizione. I capitoli 75–77 sono casi e requisiti per mettere
@@ -171,6 +192,11 @@ teoria avrebbe dovuto spiegare.
     §§I–II per il gioco, §§III–V per la formazione e il trasferimento,
     §§VI–VIII per i limiti e la previsione. [Appendice B](docs/dossier/2026-12-14-conti-del-78.md#b-come-si-forma-il-criterio)
     per controllare chi ha scelto il contrasto.
+21. [79 · Il motore della volontà interiore](docs/dossier/2026-12-14-il-motore-della-volonta-interiore.md),
+    §§II–V per l'origine e la durata dello scopo, §VIII per i due ritiri.
+22. [80 · Come avanza la frontiera della IR](docs/dossier/2026-12-15-come-avanza-la-frontiera.md),
+    §I per ciò che già cambia in parrot0, §§II–IV per la costruzione
+    durante la ricerca, §§V–VI per il confronto proposto.
 
 ## 0. Come un problema dirige l'attenzione
 
@@ -878,6 +904,33 @@ permette di distinguere ciò che si ricava da ciò che è stato dato.
 espliciti e forniti dall'autore. Il capitolo ha un esempio di
 formazione sulla carta. Nessuna prova che parrot0 lo faccia da sé.
 
+### Esito dei capitoli 79 e 80
+
+- [x] **Una ragione per riaprire la ricerca.** Il
+  [79](docs/dossier/2026-12-14-il-motore-della-volonta-interiore.md)
+  separa l'atto di dare un consiglio, la sua adozione e il permanere
+  di una prova sufficiente. I due ritiri sono previsioni del modello.
+- [x] **Dove cambia il circuito.** L'[80](docs/dossier/2026-12-15-come-avanza-la-frontiera.md)
+  recupera la rilettura di tentativi sospesi e l'ammissione di un
+  indizio per gli episodi futuri. Le distingue dalla costruzione
+  teorica di una relazione che la mossa successiva può modificare.
+- [x] **Frontiera mobile.** Integrata nel
+  [71](docs/dossier/2026-12-14-il-confine-mobile.md#la-frontiera-della-ir)
+  la proposta di F. Un uso prima inaccessibile entra nella parte
+  nota e può esporre nuove domande e obiezioni.
+- [ ] **Generazione.** Ricavare da tentativi anche falliti il punto
+  da riaprire, una trasformazione e un giudizio indipendente sui suoi
+  seguiti. Conservare una variazione in cui il legame precedente basta.
+- [ ] **Valutazione.** Stabilire quali regolarità visibili prima della
+  mossa permettano di prevedere un vantaggio in famiglie nuove a
+  parità di lavoro.
+  Distinguere il guadagno presente da quello che emerge dopo un'altra
+  occasione di imparare.
+
+La [bozza sui calcoli del 79](docs/labs/capitolo-79/README.md)
+è separata dalla KB attiva. F. ha rinviato la verifica a un incarico
+successivo.
+
 ## 3. Mappa dei circuiti da studiare
 
 Le righe sono ipotesi di ricerca. Per ciascuna ricostruire come il
@@ -923,8 +976,9 @@ chi, fra il sistema e l'autore della teoria, ha scelto il passaggio.
 
 Separare sempre **ipotesi**, **risultato dimostrato sotto condizioni**,
 **percorso ricostruito nelle clausole** e **comportamento osservato**.
-I capitoli 58–78 contengono teoria e letture statiche. La distanza da un
-LLM di frontiera resta da stabilire per abilità, trasferimento, costo e
+I capitoli 58–80 contengono teoria e letture statiche. L'80 recupera
+anche due esperienze d'archivio. La distanza da un LLM di frontiera
+resta da stabilire per abilità, trasferimento, costo e
 aiuto esterno necessario, secondo il [capitolo 37](docs/dossier/2026-12-13-che-cosa-conta-come-paragonabile.md).
 
 Prima di passare alla sperimentazione, precisare quale ipotesi potrebbe

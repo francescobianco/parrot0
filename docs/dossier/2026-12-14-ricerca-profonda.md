@@ -16,6 +16,12 @@
 > Il [72](2026-12-14-il-generatore-delle-mosse.md) sviluppa il
 > generatore sulla meridiana. Il [73](2026-12-14-la-contromossa-dell-ignoto.md)
 > ricava dalle regole rivali le prove che possono distinguerle.
+>
+> **15 dicembre 2026.** F. propone di cercare l'ignoto anche sulla
+> [frontiera della IR](2026-12-14-il-confine-mobile.md#la-frontiera-della-ir).
+> Può mancare il collegamento necessario per costruire la prima
+> obiezione. Il [capitolo 80](2026-12-15-come-avanza-la-frontiera.md)
+> segue il passaggio da quella lacuna a una nuova mossa del circuito.
 
 ## I. Come gioca l'ignoto
 

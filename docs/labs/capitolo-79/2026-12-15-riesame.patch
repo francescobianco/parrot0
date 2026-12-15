@@ -1,0 +1,634 @@
+diff --git a/kb/core/decisions.p0 b/kb/core/decisions.p0
+index 3274c553..6c7978bc 100644
+--- a/kb/core/decisions.p0
++++ b/kb/core/decisions.p0
+@@ -402,7 +402,8 @@ decision_reply($O, $Text) :- decision_verdict($O, $Cs, $Ms), current_language($L
+
+ % Sostegno di un requisito confermato: «ready is at least 10; the requirement
+ % is at least 9.» — stesse parole dell'ostacolo, senza il «No: ».
+-decision_support_render($L, status($R, bound($Op, $B), met($Value)), $Text) :- decision_value_shown($L, $Value, $Shown), words_of($R, $Name), concat_atoms($Name, $Shown, $A), decision_obstacle_suffix($L, $Op, $B, $C), concat_atoms($A, $C, $Text).
++decision_limit_report($L, report($R, bound($Op, $B), $Value), $Text) :- decision_value_shown($L, $Value, $Shown), words_of($R, $Name), concat_atoms($Name, $Shown, $A), decision_obstacle_suffix($L, $Op, $B, $C), concat_atoms($A, $C, $Text).
++decision_support_render($L, status($R, $Bd, met($Value)), $Text) :- decision_limit_report($L, report($R, $Bd, $Value), $Text).
+ decision_support_text($L, $Ss, $T) :- member(status($R, $Bd, met(limit($K, $V))), $Ss), dif($K, exact), decision_support_render($L, status($R, $Bd, met(limit($K, $V))), $T).
+ decision_support_texts($L, $Ss, $Ts) :- findall($T, decision_support_text($L, $Ss, $T), $Ts).
+ % Il residuo detto: «The transfer must be at most 1 to keep ready at most 11.»
+diff --git a/kb/core/episodes.p0 b/kb/core/episodes.p0
+index 79ecd5eb..12352e99 100644
+--- a/kb/core/episodes.p0
++++ b/kb/core/episodes.p0
+@@ -15,7 +15,14 @@ machinery(episode_shape). machinery(episode_expectation). machinery(episode_outc
+ % ── 1. LA REGISTRAZIONE, al momento del verdetto ───────────────────────────
+ episode_id($O, $N, $Id) :- concat_atoms("episode_", $O, $A), concat_atoms($A, "_", $B), concat_atoms($B, $N, $Id).
+ episode_exists($Id) :- episode($Id, $O, $N).
+-episode_note($O, $Cs, $Ms) :- turn_counter($N), episode_id($O, $N, $Id), naf(episode_exists($Id)), decision_shape($O, $Sh), episode_expect($Ms, $E), assert(episode, $Id, $O, $N), assert(episode_candidates, $Id, $Cs), assert(episode_moves, $Id, $Ms), assert(episode_shape, $Id, $Sh), assert(episode_expectation, $Id, $E).
++episode_note($O, $Cs, $Ms) :-
++    turn_counter($N), episode_id($O, $N, $Id), naf(episode_exists($Id)),
++    decision_statuses($O, $Ss), episode_record($Id, $Cs, $Ms, $Ss), assert(episode, $Id, $O, $N).
++episode_record($Id, $Cs, $Ms, $Ss) :-
++    decision_shape_in($Ss, $Sh), episode_expect($Ms, $E),
++    assert(episode_candidates, $Id, $Cs), assert(episode_moves, $Id, $Ms),
++    assert(episode_shape, $Id, $Sh), assert(episode_expectation, $Id, $E),
++    assert(episode_statuses, $Id, $Ss).
+ episode_note($O, $Cs, $Ms) :- turn_counter($N), episode_id($O, $N, $Id), episode_exists($Id).
+ episode_decided(cons(confirm, nil)). episode_decided(cons(explain, nil)).
+ episode_expect(cons(confirm, nil), success).
+@@ -30,7 +37,11 @@ status_shape(open($Res), open, residual).
+ status_shape(broken($W), broken, none).
+ status_shape(stuck, stuck, none).
+ shape_item($Ss, sh($Op, $Kind, $K)) :- member(status($R, bound($Op, $B), $S), $Ss), status_shape($S, $Kind, $K).
+-decision_shape($O, $Sh) :- decision_statuses($O, $Ss), findall($X, shape_item($Ss, $X), $Sh).
++% La forma serve al trasferimento. Per riesaminare proprio quel verdetto
++% servono anche i ruoli e i vincoli originari, gia' calcolati per la forma.
++machinery(episode_statuses).
++decision_shape_in($Ss, $Sh) :- findall($X, shape_item($Ss, $X), $Sh).
++decision_shape($O, $Sh) :- decision_statuses($O, $Ss), decision_shape_in($Ss, $Sh).
+
+ % ── 2. L'ESITO, detto parlando ────────────────────────────────────────────
+ outcome_name("i made it", met).        outcome_name("it worked", met).
+@@ -95,3 +106,5 @@ episode_suffix_lists($L, cons($P, $Ps), $Cs, $S) :- decision_role_words($L, cons
+ episode_suffix_lists($L, nil, cons($P, $Ps), $S) :- decision_role_words($L, cons($P, $Ps), $Names), caution_words($L, $W), concat_atoms($W, $Names, $A), caution_tail($L, $Tail), concat_atoms($A, $Tail, $S).
+ episode_append($T0, nil, $T0).
+ episode_append($T0, $S, $T) :- dif($S, nil), concat_atoms($T0, $S, $T).
++
++:- include(decision-review.p0).
+diff --git a/kb/core/decision-distinction.p0 b/kb/core/decision-distinction.p0
+new file mode 100644
+index 00000000..77afdf4f
+--- /dev/null
++++ b/kb/core/decision-distinction.p0
+@@ -0,0 +1,71 @@
++% Cap. 78, un frammento decidibile. Quale confronto, da solo, ha lo
++% stesso verdetto della CONGIUNZIONE dei residui, qualunque sia la
++% risposta? La famiglia dei confronti viene da decisions.p0. Nessuna
++% preferenza per il primo residuo, per il segno o per una soglia.
++:- file_attribute(machinery).
++
++% L'incognita puo' essere una somma ancora indivisa. Due incognite
++% distinte non si confrontano fra loro neppure a parita' di valore.
++review_term(need($R, $Op, $B), role($R), $Op, $B).
++review_term(need_sum($R, $Op, $B), sum($R), $Op, $B).
++review_axis($Ns, $Axis) :- member($N, $Ns), review_term($N, $Axis, $Op, $B).
++review_plan(cons($N, nil), decide($N)).
++review_plan(cons($A, cons($B, $Rest)), $G) :-
++    review_joint(cons($A, cons($B, $Rest)), $G).
++review_joint($Ns, $G) :-
++    findall($Axis, review_axis($Ns, $Axis), $Axes), review_on($Axes, $Ns, $G).
++review_on(cons($A, cons($B, $Rest)), $Ns, decide_all($Ns)).
++review_on(cons($Axis, nil), $Ns, $G) :-
++    review_table($Ns, $Rows), review_possible($Rows, $Possible),
++    review_search($Possible, $Ns, table($Axis, $Rows), $G).
++
++% Ogni soglia B divide la retta. cell(B, 0) e' B stesso, -1 e +1
++% denotano gli intervalli aperti ADIACENTI (nessun epsilon numerico).
++% Rispetto a un altro taglio T le tre celle sono tutte dalla stessa
++% parte. Fra due tagli nessun confronto della famiglia cambia valore.
++review_order(cell($B, $Side), $T, -1) :- lt($B, $T).
++review_order(cell($B, $Side), $T, 1) :- gt($B, $T).
++review_order(cell($B, $Side), $T, $Side) :- eq($B, $T).
++review_compare($Op, $Sign, yes) :- apply($Op, cons($Sign, cons(0, nil))).
++review_compare($Op, $Sign, no) :-
++    decision_opposite($Op, $Opp), apply($Opp, cons($Sign, cons(0, nil))).
++review_test($N, $Cell, $Y) :-
++    review_term($N, $Axis, $Op, $T), review_order($Cell, $T, $Sign), review_compare($Op, $Sign, $Y).
++review_all(nil, $Cell, yes).
++review_all(cons($N, $Rest), $Cell, $Y) :-
++    review_test($N, $Cell, $First), review_tail($First, $Rest, $Cell, $Y).
++review_tail(no, $Rest, $Cell, no).
++review_tail(yes, $Rest, $Cell, $Y) :- review_all($Rest, $Cell, $Y).
++% Ogni riga e' una prova autonoma. Concatenarle in una sola
++% derivazione esauriva la sostituzione del solver gia' con due
++% condizioni. Dopo l'aggregazione verifichiamo la copertura dei tagli.
++review_row($Ns, row($B, $L, $At, $R)) :-
++    member($N, $Ns), review_term($N, $Axis, $Op, $B),
++    review_all($Ns, cell($B, -1), $L), review_all($Ns, cell($B, 0), $At),
++    review_all($Ns, cell($B, 1), $R).
++review_table($Ns, $Rows) :-
++    findall($Row, review_row($Ns, $Row), $Rows), review_covers($Ns, $Rows).
++review_covers(nil, $Rows).
++review_covers(cons($N, $Rest), $Rows) :-
++    review_term($N, $Axis, $Op, $B), member(row($B, $L, $At, $R), $Rows),
++    review_covers($Rest, $Rows).
++
++% Esigere una prova su TUTTE le celle anche per l'impossibilita'.
++% Una ricerca senza risposta non e' mai una prova di incompatibilita'.
++review_possible(nil, no).
++review_possible(cons(row($B, no, no, no), $Rest), $Y) :- review_possible($Rest, $Y).
++review_possible(cons(row($B, $L, $At, $R), $Rest), yes) :-
++    dif(values($L, $At, $R), values(no, no, no)).
++review_search(no, $Ns, $Table, correct(incompatible($Ns))).
++review_search(yes, $Ns, $Table, $G) :-
++    findall($Q, review_equivalent($Table, $Q), $Qs), review_choice($Qs, $Ns, $G).
++review_equivalent(table($Axis, $Rows), $Q) :-
++    member(row($B, $L, $At, $R), $Rows), decision_opposite($Op, $Opp),
++    review_term($Q, $Axis, $Op, $B), review_agrees($Rows, $Q).
++review_agrees(nil, $Q).
++review_agrees(cons(row($B, $L, $At, $R), $Rest), $Q) :-
++    review_test($Q, cell($B, -1), $L), review_test($Q, cell($B, 0), $At),
++    review_test($Q, cell($B, 1), $R), review_agrees($Rest, $Q).
++review_choice(cons($Only, nil), $Ns, decide($Only)).
++review_choice(nil, $Ns, decide_all($Ns)).
++review_choice(cons($A, cons($B, $Rest)), $Ns, decide_all($Ns)).
+diff --git a/kb/core/decision-review.p0 b/kb/core/decision-review.p0
+new file mode 100644
+index 00000000..621c27d0
+--- /dev/null
++++ b/kb/core/decision-review.p0
+@@ -0,0 +1,163 @@
++% 15 dicembre 2026, capp. 78–79. «The trip takes 3 hours» cambiava lo
++% stato della verifica ma, anche dopo una conferma, produceva solo la
++% ricevuta. Chi conta ancora su quel giudizio? Quale prova gli serve ora?
++:- file_attribute(machinery).
++:- include(decision-distinction.p0).
++
++% 1. L'atto riguarda l'ultima verifica DI QUEL SOGGETTO. Un'altra domanda
++% non puo' diventare per caso il bersaglio dell'affidamento. Un esito chiude
++% l'episodio. Un atto successivo supera quello precedente senza cancellarlo.
++machinery(review_use).
++review_later_check($O, $N) :- episode($Other, $O, $M), gt($M, $N).
++review_finished($Id) :- episode_outcome($Id, $Out).
++review_confirmed($O, $Id) :-
++    episode($Id, $O, $N), naf(review_later_check($O, $N)),
++    episode_moves($Id, cons(confirm, nil)), episode_statuses($Id, cons($S, $Ss)),
++    naf(review_finished($Id)).
++review_later_use($O, $N) :- review_use($O, $M, $Act), gt($M, $N).
++review_reliance($O, $Id, $N) :-
++    review_use($O, $N, adopt($Id)), naf(review_later_use($O, $N)),
++    naf(review_finished($Id)).
++review_active($O, $Id) :- review_reliance($O, $Id, $N).
++review_adopt($O, $Id) :-
++    review_confirmed($O, $Id), turn_counter($N), assert(review_use, $O, $N, adopt($Id)).
++review_release($O, $Id) :-
++    review_active($O, $Id), turn_counter($N), assert(review_use, $O, $N, release($Id)).
++
++% Due limiti che bastavano a provare lo stesso requisito ne fanno uno solo.
++review_checked($Ss, check($R, $Bd)) :- member(status($R, $Bd, met($Proof)), $Ss).
++review_snapshot($Id, $Checks) :-
++    episode_statuses($Id, $Ss), findall($C, review_checked($Ss, $C), $Checks).
++review_scope($O, $Checks) :- review_active($O, $Id), review_snapshot($Id, $Checks).
++
++turn_form(review_adopt, 1, text("i am relying on your check for")).
++turn_form(review_adopt, 2, span(subject)).
++turn_form_slot_form(review_adopt, subject, atom).
++turn_form_view(review_adopt, said).
++turn_form_mood(review_adopt, statement).
++turn_form_priority(review_adopt, early).
++turn_form_act(review_adopt, "op(match, review_adopt, [subject, free])").
++turn_form_reply(review_adopt, review_adopted).
++turn_form_empty_reply(review_adopt, review_unconfirmed).
++response_template(review_adopted, "Understood. You rely on my check for {subject}.").
++response_template(review_unconfirmed, "I have no confirmed check for {subject} that you can rely on.").
++
++turn_form(review_release, 1, text("i am no longer relying on your check for")).
++turn_form(review_release, 2, span(subject)).
++turn_form_slot_form(review_release, subject, atom).
++turn_form_view(review_release, said).
++turn_form_mood(review_release, statement).
++turn_form_priority(review_release, early).
++turn_form_act(review_release, "op(match, review_release, [subject, free])").
++turn_form_reply(review_release, review_released).
++turn_form_empty_reply(review_release, review_inactive).
++response_template(review_released, "You no longer rely on my check for {subject}.").
++response_template(review_inactive, "I have no active check for {subject}.").
++
++% 2. Riesaminare una CONCLUSIONE. Per ogni requisito ancora in vigore si
++% riprovano tutte le vie di decisions.p0. Un nuovo requisito resta fuori
++% dal vecchio giudizio. Una ricerca senza stato non vale come un successo.
++review_status($O, $Checks, status($R, $Bd, $S)) :-
++    member(check($R, $Bd), $Checks), decision_req_status($O, status($R, $Bd, $S)).
++review_seen($Ss, check($R, $Bd)) :- member(status($R, $Bd, $S), $Ss).
++review_accounted($O, check($R, bound($Op, $B)), $Seen) :-
++    naf(decision_requirement($O, $R, $Op, $B)).
++review_accounted($O, $Check, $Seen) :- member($Check, $Seen).
++review_covered($O, nil, $Seen).
++review_covered($O, cons($C, $Rest), $Seen) :-
++    review_accounted($O, $C, $Seen), review_covered($O, $Rest, $Seen).
++review_statuses($O, $Id, $Ss) :-
++    episode($Id, $O, $N), review_snapshot($Id, $Checks),
++    findall($S, review_status($O, $Checks, $S), $Ss),
++    findall($C, review_seen($Ss, $C), $Seen), review_covered($O, $Checks, $Seen).
++
++% Un impedimento basta per correggersi. Se la prova si e' interrotta o
++% una formula e' rotta il suo silenzio non confuta nulla.
++review_failure($Ss, obstacle($R, $Bd, $P)) :- member(status($R, $Bd, unmet($P)), $Ss).
++review_gap($Ss, $W) :- member(status($R, $Bd, broken($W)), $Ss).
++review_gap($Ss, stuck($R)) :- member(status($R, $Bd, stuck), $Ss).
++review_need($Ss, $Res) :- member(status($R, $Bd, open($Res)), $Ss).
++review_needs($O, $Ns) :-
++    review_active($O, $Id), review_statuses($O, $Id, $Ss), findall($R, review_need($Ss, $R), $Ns).
++review_assessment($O, $Id, $G) :-
++    review_statuses($O, $Id, $Ss),
++    findall($F, review_failure($Ss, $F), $Fs), findall($W, review_gap($Ss, $W), $Ws),
++    findall($R, review_need($Ss, $R), $Ns), review_next($Fs, $Ws, $Ns, $G).
++review_next(cons($F, $Fs), $Ws, $Ns, correct(cons($F, $Fs))).
++review_next(nil, cons($W, $Ws), $Ns, repair(cons($W, $Ws))).
++review_next(nil, nil, nil, settled).
++review_next(nil, nil, $Ns, $G) :- review_plan($Ns, $G).
++review_goal($O, $G) :- review_active($O, $Id), review_assessment($O, $Id, $G), dif($G, settled).
++
++% Il debito e' di parrot0. Non si apre una domanda all'utente (max_qud)
++% solo perche' una verifica interna ha perso il sostegno.
++issue_topic(review($Id), $O) :- review_active($O, $Id).
++issue_owed_by(review($Id), parrot0) :-
++    review_active($O, $Id), review_assessment($O, $Id, $G), dif($G, settled).
++
++% 3. La preferenza per avvisare si insegna e si ritira con la grammatica
++% delle altre decisioni. Senza una scelta univoca lo scopo resta interno.
++decision_move_name("warning me", warn).
++decision_move_name("staying silent", silent).
++decision_condition_name("i rely on a check", reliance).
++decision_feature_in($Cs, reliance) :- member(cand(warn, reliance), $Cs).
++review_policy($Ms) :-
++    decision_moves_in(cons(cand(warn, reliance), cons(cand(silent, reliance), nil)), $Ms).
++review_action(cons(warn, nil), $G, warn) :- dif($G, settled).
++review_action(cons(warn, nil), settled, silent).
++review_action($Ms, $G, silent) :- dif($Ms, cons(warn, nil)).
++
++% Dopo le scritture del turno, conserva solo i cambiamenti. Anche la
++% chiusura e il silenzio contano: la stessa necessita' puo' tornare.
++machinery(review_event).
++review_later_event($Id, $N) :- review_event($Id, $M, $Choice), gt($M, $N).
++review_unchanged($Id, $Start, $Choice) :-
++    review_event($Id, $N, $Choice), ge($N, $Start), naf(review_later_event($Id, $N)).
++review_delta($Ms, change($Id, choice($G, $Act))) :-
++    review_reliance($O, $Id, $Start), review_assessment($O, $Id, $G),
++    review_action($Ms, $G, $Act), naf(review_unchanged($Id, $Start, choice($G, $Act))).
++review_note_all($N, nil).
++review_note_all($N, cons(change($Id, $Choice), $Rest)) :-
++    assert(review_event, $Id, $N, $Choice), review_note_all($N, $Rest).
++after_reply_observer(decision_review).
++turn_after_reply($T, decision_review) :-
++    review_use($O, $When, $Use), turn_counter($N), review_policy($Ms),
++    findall($D, review_delta($Ms, $D), $Ds), review_note_all($N, $Ds).
++turn_reply_follows($T, $Text) :-
++    turn_counter($N), review_event($Id, $N, choice($G, warn)), episode($Id, $O, $When),
++    current_language($L), review_message($L, $O, $G, $Text).
++
++% 4. La frase legge il risultato. Non sceglie quale dato chiedere.
++review_words(en, check, "My check for ").
++review_words(en, depends, " now depends on whether the ").
++review_words(en, open, " is open again. ").
++review_words(en, failed, " no longer holds. ").
++review_words(en, incompatible, " no longer holds. These conditions cannot hold together. ").
++review_words(en, repair, " needs revisiting. ").
++review_words(it, check, "La mia verifica per ").
++review_words(it, depends, " ora dipende dal fatto che il ").
++review_words(it, open, " è di nuovo aperta. ").
++review_words(it, failed, " non regge più. ").
++review_words(it, incompatible, " non regge più. Queste condizioni sono incompatibili. ").
++review_words(it, repair, " richiede un riesame. ").
++review_message($L, $O, $G, $Text) :-
++    review_words($L, check, $Prefix), words_of($O, $Name), concat_atoms($Prefix, $Name, $A),
++    review_body($L, $G, $Kind, $Body), review_words($L, $Kind, $Link),
++    concat_atoms($A, $Link, $B), concat_atoms($B, $Body, $Text).
++review_body($L, decide($Need), depends, $Text) :-
++    decision_need_words($L, $Need, $A), decision_is_words($L, $Is), concat_atoms($A, $Is, $B),
++    decision_need_bound($L, $Need, $Limit), concat_atoms($B, $Limit, $C), concat_atoms($C, ".", $Text).
++review_body($L, decide_all($Ns), open, $Text) :- review_details($L, $Ns, $Text).
++review_body($L, correct(cons($F, $Fs)), failed, $Text) :- review_details($L, cons($F, $Fs), $Text).
++review_body($L, correct(incompatible($Ns)), incompatible, $Text) :- review_details($L, $Ns, $Text).
++review_body($L, repair($Ws), repair, $Text) :- review_details($L, $Ws, $Text).
++review_details($L, $Items, $Text) :-
++    findall($T, review_detail($L, $Items, $T), $Ts), decision_join($L, $Ts, $Text).
++review_detail($L, $Items, $T) :-
++    member($R, $Items), decision_residual_head($L, $R, $A), concat_atoms($A, ".", $T).
++review_detail($L, $Items, $T) :-
++    member(obstacle($R, $Bd, $V), $Items), decision_limit_report($L, report($R, $Bd, $V), $A),
++    upcase_first($A, $T).
++review_detail($L, $Items, $T) :- member(stuck($R), $Items), decision_unresolved($L, $T).
++review_detail($L, $Items, $T) :- member(circular($R), $Items), decision_render($L, circular($R), $T).
++review_detail($L, $Items, $T) :- member(conflict($R, $Vs), $Items), decision_render($L, conflict($R, $Vs), $T).
+diff --git a/tests/p0t/reasoning/decision_reliance.p0t b/tests/p0t/reasoning/decision_reliance.p0t
+new file mode 100644
+index 00000000..691e8903
+--- /dev/null
++++ b/tests/p0t/reasoning/decision_reliance.p0t
+@@ -0,0 +1,41 @@
++# Il capitolo 79 parte da un atto: posso contare solo su una verifica
++# realmente conclusa per quel soggetto. La parafrasi non nomina la KB.
++[mock live]
++!set PARROT0_SESSION=
++!set PARROT0_PROFILE=kb/profiles/agi.p0
++!set PARROT0_LANG=en
++!reset
++
++[test anche un requisito soddisfatto non e' ancora una verifica data]
++!timeout 6
++> for ferry the fuel must be at least 3
++> the fuel of ferry is 4
++> I am relying on your check for ferry
++<~ no confirmed check
++!query! review_active(ferry, $Value)
++> can I complete ferry?
++<~ satisfied
++> for ferry the crew must be at least 6
++> for train the cargo must be at most 5
++> the cargo of train is 4
++> can I complete train?
++<~ satisfied
++
++[test l'affidamento nomina il soggetto e conserva il requisito di allora]
++!timeout 10
++> I trust your result for ferry
++!query! review_active(ferry, $Value)
++> I trust your result for x means I am relying on your check for x
++> I trust your result for ferry
++<~ rely on my check
++!query review_active(ferry, $Id)
++!mcp kb.match {"pred":"review_scope","args":["ferry",null]}
++!expect mcp bound(ge, 3)
++!expect! mcp crew
++!query! review_active(train, $Value)
++> I am no longer relying on your check for ferry
++<~ no longer
++!query! review_active(ferry, $Value)
++> forget that I trust your result for x means I am relying on your check for x
++> I trust your result for ferry
++!query! review_active(ferry, $Value)
+diff --git a/tests/p0t/reasoning/decision_review.p0t b/tests/p0t/reasoning/decision_review.p0t
+new file mode 100644
+index 00000000..57a23b3c
+--- /dev/null
++++ b/tests/p0t/reasoning/decision_review.p0t
+@@ -0,0 +1,107 @@
++# Capitoli 78–79. Verdetto, affidamento e avviso sono tre atti distinti.
++# Il banco insegna solo parlando. Le sonde leggono le scelte intermedie.
++[mock live]
++!set PARROT0_SESSION=
++!set PARROT0_PROFILE=kb/profiles/agi.p0
++!set PARROT0_LANG=en
++!reset
++
++[test il viaggio della conversazione di frontiera, prima senza affidamento]
++!timeout 6
++> prefer warning me to staying silent when I rely on a check
++<~ learned that conditional preference
++> I am relying on your check for trip
++<~ no confirmed check
++> tomorrow I have a meeting at 9 am
++<~ 09:00
++> I leave Rome at 7 by train and the trip takes 2 hours. Will I be on time?
++<~ satisfied
++> the trip takes 3 hours
++<~ trip takes 3 hours
++<! My check
++!query! review_active(trip, $Value)
++
++[test stessa rettifica senza domanda, con affidamento, poi con esito concluso]
++!timeout 6
++> the trip takes 2 hours
++> I am relying on your check for trip
++<~ rely on my check
++!query review_active(trip, $Id)
++> the trip takes 3 hours
++<~ trip takes 3 hours
++<~ My check for trip
++<~ Arrival reaches 10
++<~ at most 9
++<! What is
++!mcp kb.match {"pred":"review_goal","args":["trip",null]}
++!expect mcp correct(
++> the trip takes 3 hours
++<! My check
++> the trip takes 2 hours
++> I made it
++<~ matches my check on trip
++> the trip takes 3 hours
++<! My check
++!query! review_goal(trip, $Value)
++
++[test un limite sufficiente sopravvive alla perdita di una prova]
++!timeout 6
++> calculate entry by adding arrival and wait
++> wait is never below 0
++> wait is never above 15
++> wait is never above 5
++> prefer confirming the check to asking questions when a bound settles it
++> the departure of visit is 1040
++> the duration of visit is 20
++> for visit the entry must be less than 1080
++> can I complete visit?
++<~ satisfied
++> I am relying on your check for visit
++<~ rely on my check
++> the departure of visit is 1050
++<~ departure of visit is 1050
++<! My check
++!query! review_goal(visit, $Value)
++> forget that wait is never above 5
++<~ Forgotten
++<~ My check for visit
++<~ whether the wait is less than 10
++<! What is
++!query review_goal(visit, decide(need(wait, lt, 10)))
++!query answer_obligation(visit, parrot0)
++
++[test le premesse irrilevanti non ripetono la domanda e il confine e' stretto]
++!timeout 6
++> the cargo of visit is 3
++<! My check
++> the departure of ferry is 1055
++<! My check
++> the departure of visit is 1052
++<~ whether the wait is less than 8
++<! less than 10
++> the wait of visit is 8
++<~ My check for visit
++<~ Entry reaches 1080
++<~ less than 1080
++<! whether
++!mcp kb.match {"pred":"review_goal","args":["visit",null]}
++!expect mcp correct(
++> the wait of visit is at most 5
++!query! review_goal(visit, $Value)
++> the departure of visit is 1065
++<~ Entry is at least 1085
++<! whether
++> the departure of visit is 1050
++
++[test ritiro della sola adozione e poi dello stesso sostegno]
++!timeout 6
++> wait is never above 5
++> the wait of visit is at most 15
++> I am no longer relying on your check for visit
++<~ no longer
++> forget that wait is never above 5
++<~ Forgotten
++<! My check
++!query! review_goal(visit, $Value)
++> what remains for visit?
++<~ wait must be less than 10
+diff --git a/tests/p0t/reasoning/decision_review_search.p0t b/tests/p0t/reasoning/decision_review_search.p0t
+new file mode 100644
+index 00000000..5886f1dc
+--- /dev/null
++++ b/tests/p0t/reasoning/decision_review_search.p0t
+@@ -0,0 +1,93 @@
++# Scelta di una verifica per l'intero impegno. I due vincoli su ruoli
++# diversi non menzionano mai la domanda da cercare. Nessuna iniezione.
++[mock live]
++!set PARROT0_SESSION=
++!set PARROT0_PROFILE=kb/profiles/agi.p0
++!set PARROT0_LANG=en
++!reset
++
++[test un giudizio aperto o negativo non e' una conferma]
++!timeout 6
++> calculate load by adding cargo and packaging
++> calculate gross by adding packaging and tare
++> for parcel the load must be at most 11
++> for parcel the gross must be at least 5
++> the cargo of parcel is 7
++> the tare of parcel is 1
++> can I complete parcel?
++<~ packaging
++> I am relying on your check for parcel
++<~ no confirmed check
++> the packaging of parcel is 7
++> can I complete parcel?
++<~ load reaches 14
++> I am relying on your check for parcel
++<~ no confirmed check
++
++[test due residui diventano una domanda nuova, anche prima della norma di avviso]
++!timeout 6
++> the packaging of parcel is 4
++> can I complete parcel?
++<~ satisfied
++> I am relying on your check for parcel
++<~ rely on my check
++> the packaging of parcel is at most 12
++<~ at most 12
++<! My check
++!mcp kb.match {"pred":"review_needs","args":["parcel",null]}
++!expect mcp need(packaging, le, 4)
++!expect mcp need(packaging, ge, 4)
++!query review_goal(parcel, decide(need(packaging, eq, 4)))
++
++[test la regola di avviso cambia la condotta, non la prova]
++!timeout 6
++> prefer warning me to staying silent when I rely on a check
++<~ learned that conditional preference
++<~ My check for parcel
++<~ whether the packaging is exactly 4
++> forget that preference for warning me over staying silent when I rely on a check
++<~ withdrawn
++> the cargo of parcel is 6
++<! My check
++!mcp kb.match {"pred":"review_goal","args":["parcel",null]}
++!expect mcp decide_all(
++> prefer warning me to staying silent when I rely on a check
++<~ My check for parcel
++<~ packaging must be at most 5
++<~ packaging must be at least 4
++<! exactly
++
++[test una correzione rende impossibile il congiunto con due requisiti aperti]
++!timeout 6
++> the cargo of parcel is 8
++<~ My check for parcel
++<~ cannot hold together
++<! whether
++!mcp kb.match {"pred":"review_goal","args":["parcel",null]}
++!expect mcp correct(
++> the tare of parcel is 2
++<~ whether the packaging is exactly 3
++> the packaging of parcel is 3
++!query! review_goal(parcel, $Value)
++
++[test altro piano e limiti nello stesso verso, quello debole non basta]
++!timeout 6
++> the cargo of crate is 5
++> the tare of crate is 3
++> the packaging of crate is 1
++> for crate the gross must be at most 12
++> for crate the load must be less than 14
++> can I complete crate?
++<~ satisfied
++> I am relying on your check for crate
++<~ rely on my check
++> the packaging of crate is at least 0
++<~ My check for crate
++<~ whether the packaging is less than 9
++<! at most 9
++<! My check for parcel
++> the cargo of crate is 4
++<~ whether the packaging is at most 9
++<! less than
++> the packaging of crate is 9
++!query! review_goal(crate, $Value)
+diff --git a/tests/probes/decision_review_probe.py b/tests/probes/decision_review_probe.py
+new file mode 100644
+index 00000000..e11f3471
+--- /dev/null
++++ b/tests/probes/decision_review_probe.py
+@@ -0,0 +1,70 @@
++#!/usr/bin/env python3
++"""Bozza di controllo meccanico del riesame del capitolo 79. Eseguire dopo make build.
++
++Il banco interroga solo la relazione pura review_plan/2 sulla KB agi.
++Non insegna fatti. I dialoghi che producono i residui sono nei .p0t.
++"""
++import importlib.util
++import operator
++from collections import Counter
++from itertools import product
++from pathlib import Path
++
++
++ROOT = Path(__file__).resolve().parents[2]
++SPEC = importlib.util.spec_from_file_location("sq", ROOT / "scripts/self-questions.py")
++SQ = importlib.util.module_from_spec(SPEC)
++SPEC.loader.exec_module(SQ)
++OPS = dict(lt=operator.lt, le=operator.le, eq=operator.eq, ge=operator.ge, gt=operator.gt)
++
++
++def oracle(cuts):
++    # Calcolo indipendente su valori concreti. Fra due tagli consecutivi
++    # nessun confronto cambia valore. Un rappresentante per intervallo
++    # aperto e uno per singoletto, comprese le due semirette.
++    xs = [cuts[0] - 1, *cuts, cuts[-1] + 1]
++    xs.extend((a + b) / 2 for a, b in zip(cuts, cuts[1:]))
++    return {
++        f"need(reading, {name}, {b})": {x for x in xs if op(x, b)}
++        for name, op in OPS.items() for b in cuts
++    }
++
++
++def expected(needs, columns):
++    terms = "nil"
++    for r in reversed(needs):
++        terms = f"cons({r}, {terms})"
++    good = set.intersection(*(columns[r] for r in needs))
++    if not good:
++        return terms, f"correct(incompatible({terms}))"
++    for question, column in columns.items():
++        if good == column:
++            return terms, f"decide({question})"
++    return terms, f"decide_all({terms})"
++
++
++def main():
++    engine = SQ.Engine(str(ROOT))
++    counts = Counter()
++    errors = 0
++    try:
++        columns = oracle([-1, 0, 1.5])
++        for size in (1, 2, 3):
++            # Tutti gli ordini, comprese ripetizioni e soglie coincidenti.
++            for needs in product(columns, repeat=size):
++                terms, wanted = expected(needs, columns)
++                got = engine.match("review_plan", [terms, None])["bindings"]
++                if got != [wanted]:
++                    if errors < 8:
++                        print(f"{terms} -> {got}, atteso {wanted}", flush=True)
++                    errors += 1
++                counts[wanted.split("(")[0]] += 1
++            print(f"Fino a {size} condizioni, {sum(counts.values())} casi, {errors} errori", flush=True)
++    finally:
++        engine.close()
++    print(dict(counts))
++    return int(errors != 0)
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())

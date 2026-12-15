@@ -3,7 +3,9 @@
 > **Da dove riprendere.** Il [bilancio e la roadmap](2026-12-14-bilancio-e-roadmap.md)
 > collocano il lavoro nella fase 2. La [ricerca profonda contro
 > l'ignoto](2026-12-14-ricerca-profonda.md) prende forma nella
-> [IR borderless](2026-12-14-il-confine-mobile.md).
+> [IR borderless](2026-12-14-il-confine-mobile.md). Il
+> [capitolo 80](2026-12-15-come-avanza-la-frontiera.md) riprende
+> i casi in cui il circuito cambia mentre il ragionamento procede.
 >
 > Il [capitolo 58](2026-12-13-teoria-a-livelli.md)
 > ordina la teoria per livelli di concretezza, dalle abilità cognitive
@@ -48,6 +50,10 @@
 > [monito di F.](../../TODO_TEORY.md#monito-14-dicembre-2026-sera).
 > Quando la ricerca rilegge la prova che le ha fatto scegliere
 > un'esperienza, può cambiare come sceglierà la prossima.
+> Il [79](2026-12-14-il-motore-della-volonta-interiore.md) chiede
+> da dove venga l'impegno a riaprire una ricerca già conclusa.
+> L'[80](2026-12-15-come-avanza-la-frontiera.md) segue una parte
+> della IR ancora senza nome o poco collegata fino a un nuovo uso.
 > La [teoria in una pagina](2026-12-13-la-teoria-in-una-pagina.md)
 > (capitolo 41) riassume i capitoli 28–40, dice che cosa è dimostrato
 > e che cosa è assunto, e mette in ordine i problemi rimasti. Il piano
@@ -745,6 +751,19 @@ ipotesi in due più una. Una sola lascia insieme le due ipotesi che
 autorizzano la stessa risposta. L'[appendice](2026-12-14-conti-del-78.md)
 riporta i conti, le sconfitte su altre fonti e il limite delle
 vie già presenti nella KB.
+
+Settantanovesimo testo, [Il motore della volontà interiore](2026-12-14-il-motore-della-volonta-interiore.md).
+Una rettifica può mettere in dubbio un consiglio senza che nessuno
+ripeta la domanda. A parità di informazioni mancanti, se il piano è
+stato ritirato cambia la ragione per cercarle. Il capitolo distingue
+lo scopo di sapere, la scelta della fonte e l'atto di chiedere.
+
+Ottantesimo testo, [Come avanza la frontiera della IR](2026-12-15-come-avanza-la-frontiera.md).
+Un turno sull'acciaio permette di rileggere una frase su Einstein.
+Che cosa si è formato fra i due tentativi? Dai dialoghi d'archivio
+alla costruzione del 72, il capitolo segue ciò che una mossa mette
+a disposizione della successiva. Propone di valutare il vantaggio
+anche dopo un'occasione di apprendimento tenuta fuori dalla formazione.
 
 Accanto ai capitoli, gli [appunti sul campionamento degli LLM](2026-12-14-appunti-campionamento-funzione-di-valutazione.md)
 per ricavare una funzione di valutazione. Conservati su richiesta di

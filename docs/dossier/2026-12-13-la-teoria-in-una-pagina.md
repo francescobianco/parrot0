@@ -3,7 +3,10 @@
 > **Per riprendere lo studio.** Dopo il [monito di F.](../../TODO_TEORY.md#monito-14-dicembre-2026-sera)
 > il [78](2026-12-14-quando-la-ricerca-impara.md) riprende la
 > [ricerca profonda](2026-12-14-ricerca-profonda.md) come modello
-> delle cinque abilità. Nel [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
+> delle cinque abilità. Il [79](2026-12-14-il-motore-della-volonta-interiore.md)
+> chiede come nasca uno scopo e l'[80](2026-12-15-come-avanza-la-frontiera.md)
+> come il circuito possa cambiare nel perseguirlo.
+> Nel [bilancio delle sei fasi](2026-12-14-bilancio-e-roadmap.md)
 > resta aperta la seconda.
 >
 > I capitoli [58](2026-12-13-teoria-a-livelli.md)
@@ -396,6 +399,16 @@ l'elenco. I termini sono nel [glossario](2026-12-13-glossario.md).
   occorre farla arrivare alla decisione. Se manca, occorre cercare
   una fonte. I [conti](2026-12-14-conti-del-78.md) distinguono
   il costo di formare questa regola da quello di rifare il lavoro.
+- Il [capitolo 79](2026-12-14-il-motore-della-volonta-interiore.md)
+  distingue la perdita di una prova dalla perdita di una conclusione
+  su cui qualcuno conta ancora. Da questa seconda perdita può nascere
+  una domanda che nessuno ha rivolto al sistema.
+- Il [capitolo 80](2026-12-15-come-avanza-la-frontiera.md) situa
+  parte dell'ignoto sulla frontiera della IR. Un legame appena
+  costruito può raggiungere una premessa e rendere visibile un'altra
+  lacuna. A risposte attuali identiche, il valore della modifica può
+  emergere da ciò che si impara al contatto successivo. La funzione
+  proposta resta da valutare.
 
 I capitoli 38–53 sono stati corretti dopo tre revisioni indipendenti.
 Ciascuno dice che cosa è cambiato.

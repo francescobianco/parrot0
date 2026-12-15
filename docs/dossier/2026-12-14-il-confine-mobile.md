@@ -41,6 +41,29 @@ occorrenze che richiedono una spiegazione comune, come nel
 alla relazione candidata permette di discuterla. Per usarla come
 regola occorrerà ancora distinguerla dalle rivali su altri casi.
 
+### La frontiera della IR
+
+**Precisazione di F., 15 dicembre 2026.** Possiamo cercare l'ignoto
+anche nella parte della IR ancora da battezzare o con pochi collegamenti
+verso ciò che sappiamo usare. Combattere l'ignoto, in questo senso,
+significa incorporare una parte della frontiera nella conoscenza e
+raggiungere da lì un'altra frontiera.
+
+Nell'esempio del *naro*, appena si riconosce una seconda parte si
+può formulare una domanda sulla sua funzione. Se si stabilisce che
+proietta l'ombra, diventa possibile cercare quali sue proprietà
+determinino la posizione dell'ombra. Ogni passo cambia sia i legami
+disponibili sia le domande che il circuito è in grado di formare.
+La quantità di domande aperte può perfino aumentare.
+
+La scarsità di collegamenti può riguardare un uso preciso di una
+cosa altrimenti ben nota. Il [capitolo 80](2026-12-15-come-avanza-la-frontiera.md)
+segue un collegamento fin dentro la prova che sta cambiando. Propone
+di cercare regolarità in questi passaggi e di valutare una mossa
+anche per ciò che consente di imparare alla prossima occasione.
+È una possibile componente della valutazione. Rimane aperto quanto
+della ricerca possa spiegare.
+
 ## II. Che cosa cambia nella partita
 
 Per rendere esplorabile la IR propongo che una posizione comprenda la
